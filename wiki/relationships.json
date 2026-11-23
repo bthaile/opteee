@@ -2210,6 +2210,39 @@
   "target": "securities/spy",
   "weight": 5
  },
+ "concepts/conviction||concepts/position-sizing": {
+  "evidence": {
+   "timestamp": "37:45",
+   "video_id": "EMzsNLXZ1bc"
+  },
+  "label": "determines appropriate level of",
+  "relation": "drives",
+  "source": "concepts/conviction",
+  "target": "concepts/position-sizing",
+  "weight": 4
+ },
+ "concepts/conviction||securities/gme": {
+  "evidence": {
+   "timestamp": "14:23",
+   "video_id": "wB5s_9rthn4"
+  },
+  "label": "backs leveraged trading strategy in",
+  "relation": "drives",
+  "source": "concepts/conviction",
+  "target": "securities/gme",
+  "weight": 3
+ },
+ "concepts/conviction||strategies/long-dated-calls": {
+  "evidence": {
+   "timestamp": "01:51:24",
+   "video_id": "yjH-ap6hG0Q"
+  },
+  "label": "conviction justifies holding longer-dated",
+  "relation": "drives",
+  "source": "concepts/conviction",
+  "target": "strategies/long-dated-calls",
+  "weight": 3
+ },
  "concepts/correlation||concepts/hedging": {
   "evidence": {
    "timestamp": "00:00",
@@ -4343,6 +4376,17 @@
   "source": "concepts/delta",
   "target": "concepts/risk-management",
   "weight": 5
+ },
+ "concepts/delta||concepts/risk-reversal": {
+  "evidence": {
+   "timestamp": "01:18:12",
+   "video_id": "Xe32uys9v5s"
+  },
+  "label": "measures directional exposure in",
+  "relation": "measures",
+  "source": "concepts/delta",
+  "target": "concepts/risk-reversal",
+  "weight": 3
  },
  "concepts/delta||concepts/risk-reward": {
   "evidence": {
@@ -8116,6 +8160,17 @@
   "source": "concepts/gamma",
   "target": "concepts/risk-management",
   "weight": 5
+ },
+ "concepts/gamma||concepts/risk-reversal": {
+  "evidence": {
+   "timestamp": "",
+   "video_id": "Xe32uys9v5s"
+  },
+  "label": "measures convexity risk in",
+  "relation": "measures",
+  "source": "concepts/gamma",
+  "target": "concepts/risk-reversal",
+  "weight": 3
  },
  "concepts/gamma||concepts/settlement": {
   "evidence": {
@@ -13298,6 +13353,17 @@
   "target": "concepts/risk-premium",
   "weight": 5
  },
+ "concepts/position-sizing||concepts/risk-reversal": {
+  "evidence": {
+   "timestamp": "01:02:49",
+   "video_id": "Xe32uys9v5s"
+  },
+  "label": "determines capital allocation within",
+  "relation": "requires",
+  "source": "concepts/position-sizing",
+  "target": "concepts/risk-reversal",
+  "weight": 3
+ },
  "concepts/position-sizing||concepts/risk-reward": {
   "evidence": {
    "timestamp": "11:28",
@@ -18258,6 +18324,28 @@
   "source": "concepts/risk-premium",
   "target": "strategies/short-premium",
   "weight": 5
+ },
+ "concepts/risk-reversal||concepts/vega": {
+  "evidence": {
+   "timestamp": "",
+   "video_id": "Xe32uys9v5s"
+  },
+  "label": "exposes trader to volatility risk measured by",
+  "relation": "related-to",
+  "source": "concepts/risk-reversal",
+  "target": "concepts/vega",
+  "weight": 3
+ },
+ "concepts/risk-reversal||securities/spy": {
+  "evidence": {
+   "timestamp": "01:10:26",
+   "video_id": "Xe32uys9v5s"
+  },
+  "label": "alternative strategy to baseline holding of",
+  "relation": "related-to",
+  "source": "concepts/risk-reversal",
+  "target": "securities/spy",
+  "weight": 3
  },
  "concepts/risk-reward||securities/spx": {
   "evidence": {

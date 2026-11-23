@@ -1,0 +1,566 @@
+0.00s: What's up, Outliers? Today, we're going
+1.44s: to learn about expected moves in the
+3.28s: relationship with the straddle. The
+6.24s: video will be a little bit of a roller
+7.68s: coaster cuz we're going to start easy. I
+9.40s: am going to go into a little bit of math
+11.16s: simply because it's useful to understand
+13.52s: the concepts. It is not that important,
+15.48s: though. So, if we get to that, you're
+17.48s: like, "Damn, what is this, dog?" Don't
+19.44s: worry about it. Just skip through it.
+21.56s: And then at the end of the video, I have
+23.72s: a few concrete examples on how to use
+27.64s: this to make decisions. It's one of the
+30.04s: cool things that you have access to in
+31.84s: the options markets, and it's not
+34.72s: difficult to wrap your mind around. So,
+36.96s: let's dig right in.
+40.28s: Okay. What I did here is I took two
+43.20s: stocks, Johnson & Johnson and Nvidia,
+46.00s: and I scaled them to $100 just so that
+50.20s: they had the same price for this
+52.00s: example. So, they were scaled to $100,
+55.64s: and I took the at-the-money straddle in
+59.00s: both.
+60.08s: And you can see, even though that these
+62.32s: two stocks are the same price, you can
+65.52s: see that the size of the straddle is
+68.20s: very different. This is because of
+71.28s: volatility. The straddle is a good view
+75.40s: of what the market is pricing in with
+78.36s: respect to volatility. How much do we
+81.76s: think this thing is likely to move? So,
+85.16s: by the end of the video, you will be
+87.24s: able to look at this number off of any
+89.76s: chain and know what it holds. So, what
+93.76s: is this thing?
+95.76s: When we look at a straddle,
+97.92s: that's the market's pricing of a
+101.72s: potential spread of outcomes, not super
+106.00s: directional. There are other things in
+108.44s: the options chain that we can use to
+110.88s: glean directional artifacts. That's not
+113.96s: what this is.
+115.32s: When we're talking about the here, we're
+117.84s: simply saying what could possibly happen
+121.24s: from today until the expiry of this
+123.92s: option. And in general, the curve is
+127.52s: symmetric. The market itself, we know,
+130.48s: has tails. You'll see what that means in
+133.28s: a little bit.
+134.68s: So, expected move is a number that
+138.20s: summarizes the width at [snorts]
+141.52s: different points, specifically
+145.00s: we're going to talk about some standard
+146.24s: deviations in a minute.
+148.48s: So, let's continue.
+151.08s: This gives you an idea on what it
+154.24s: actually looks like in, again, a stock
+156.76s: that's worth 100 bucks, Johnson &
+158.28s: Johnson example. We can see what the
+160.60s: plus or minus range is, $4.57. So,
+163.72s: that's from today to expiration, the
+166.00s: market is currently pricing in the
+167.28s: possibility of this thing going up $4.57
+170.04s: or down $4.57. That's all. It is a band
+173.92s: around price. Remember, it's a range.
+177.36s: And it represents a standard deviation,
+180.36s: but it needs to be scaled, which you'll
+182.36s: see in a minute.
+184.04s: The reason why it's not based on
+185.96s: direction is because of the underlying
+187.72s: forces that are around this. Again,
+191.44s: you'll see it actually right now.
+194.48s: It has to do with the two sides of this
+196.44s: coin. The option is paid out, so the
+199.84s: straddle is paid out when the thing
+201.76s: moves outside of a break-even range,
+203.96s: either direction, just want it to move.
+206.44s: And the straddle pays the size of that
+209.44s: move. And the buyer needs it beyond
+213.00s: their break-evens, which is whatever
+215.40s: their strike is, plus or minus,
+217.96s: depending on which direction it goes,
+219.36s: the debit that you paid. So, it's up to
+222.32s: 104.57, down to 95.43
+225.48s: before it that's at expiration. Before
+228.52s: expiration, those break-evens are
+230.44s: actually closer, and it's scaled
+232.80s: appropriately.
+234.60s: And then sellers make money if the thing
+237.32s: sits inside that range. So, what's
+239.72s: happening is
+241.68s: people buy the straddle for a ton of
+244.20s: different reasons. We're just giving you
+245.36s: a couple ideas on one somebody on why
+247.48s: somebody might. Somebody might be
+248.72s: expecting a move and they're
+249.64s: speculating. It could be somebody's
+251.56s: hedging an instrument. They maybe have a
+253.80s: series of positions. They just need to
+255.84s: get paid if it moves either direction,
+258.24s: not necessarily one clean direction or
+260.48s: not. And then there is the
+261.96s: counterparties, the people that are
+263.04s: providing what this is and selling
+266.68s: effectively that type of insurance to
+269.28s: people.
+270.72s: So,
+272.12s: if we look at what happens in SPY and we
+276.12s: price the straddle, and this is going
+279.44s: back to '07 to 2026 and using 30-day
+283.76s: options.
+285.04s: I'm pricing the straddle and then I'm
+286.92s: tracking the realized move.
+288.96s: What you'll see is the mean price move
+291.92s: is 3.75%
+293.80s: and the mean realized move is 3.47%. 61%
+298.72s: of windows stay within that.
+302.04s: Why does this matter? Well, this is what
+304.16s: variance risk premium is in a nutshell.
+306.56s: It's the fact that on average that
+309.28s: straddle is a little expensive compared
+311.72s: to what actually ends up happening, and
+314.52s: this is actually
+316.24s: part of the compensation people get paid
+319.72s: for selling it because you can see there
+322.08s: are periods where it inverts kind of
+325.28s: significantly.
+328.00s: We need to talk about how we get here.
+330.56s: There's two ways. I'm going to show you
+333.20s: a mathematical way. This is easy, and
+335.68s: then I'll show you how to get it from
+336.76s: the options chain, which is also really
+339.00s: easy.
+340.52s: For the expected move in a one standard
+343.16s: deviation expectation, you just take
+345.80s: spot price, whatever that is, times the
+348.20s: vol of the term that you're looking at.
+350.92s: Notice I emphasize the term that you're
+352.52s: looking at. You could use the underlying
+354.76s: term vol, which is typically 30 days.
+357.84s: So, in this case, if we have a $100
+359.60s: stock, we're saying that vol is 20% and
+363.12s: then we scale that by the square root of
+366.56s: time over 365.
+369.60s: And the reason for doing this is it
+373.08s: gives you context on how this scales
+378.44s: with time and it's not linear.
+381.20s: This is exactly why moves
+384.04s: grow with the square root of time
+387.60s: because variances
+390.12s: add and moves do not.
+393.28s: So, this is a slightly more complicated
+396.84s: way of saying that there's a different
+399.08s: relationship with variance and moves and
+402.48s: this is why we scale by the square root
+406.00s: of time. That's all. And at the end of
+407.48s: the day, you don't really have to
+408.48s: understand this if it doesn't make
+409.48s: sense. Just know that with any sort of
+412.24s: annualized vol metric, you have to scale
+414.76s: it with the square root of time. That's
+416.52s: all.
+417.44s: Easy enough.
+419.68s: We know already that the straddle pays
+422.48s: you the size of the move. The reason why
+424.76s: this is important is because the payoff
+428.36s: relationship is what allows us to use
+431.84s: the straddle so cleanly for this exact
+435.80s: use case. Now, let's talk about finding
+437.28s: it in the options chain and then
+439.12s: depending on your broker, a lot of
+440.24s: brokers will also show it. But this is
+442.60s: showing spy on the 1st of April going to
+446.08s: the 1st of May, 30 days. And spot at the
+449.00s: time that I looked was 656.02. So, it
+452.12s: wasn't exactly 656. Now, if I'm being
+455.44s: honest, if I were doing this, I would
+457.20s: literally just use 656 and say that is
+459.84s: damn close. To give you a slightly more
+463.08s: complicated way to do it that's more
+464.72s: precise, and this is more applicable if
+467.20s: it's a little further in between and you
+469.72s: want to be really precise, you use two
+473.56s: strikes, you take the mids, and then you
+475.92s: divide them. You effectively create a
+477.48s: linear relationship between them.
+479.52s: Depending on how far away they are,
+481.68s: again, you can just pick the one that's
+482.88s: closest. That is completely fair enough.
+485.96s: The reason why we use the mid though and
+488.00s: not the ask
+489.72s: is because
+491.20s: if you use the ends of the quote, so the
+495.80s: bid or the ask, you're going to get a
+497.72s: number that's quite a bit different, and
+499.76s: it doesn't hold up. You want to use the
+501.84s: mids here, generally speaking, assuming
+504.68s: that the thing is broadly liquid. If
+506.56s: it's not, then, yeah, it could be a
+508.40s: little bit of a crapshoot.
+510.36s: This is where things get interesting.
+512.80s: I modeled
+514.24s: the one standard deviation move, and
+517.84s: then I looked at the straddle.
+520.36s: And you'll see a really interesting
+523.20s: relationship. Those gray dots represent
+525.96s: the model move.
+527.44s: The gold dots represent the straddle.
+530.44s: What do you notice between these?
+533.84s: There's a very, very curious propensity
+537.40s: that the straddle comes out to be about
+540.00s: 0.8
+541.88s: of every single one of these one
+543.92s: standard deviation moves on every single
+546.40s: expiration.
+547.96s: That's not a mistake.
+549.96s: The reason why this happens is from a
+552.44s: statistical relationship outside of
+555.28s: options.
+556.56s: And it's the relationship
+558.40s: between a standard deviation and mean
+563.12s: absolute deviation. Chris from Moon
+566.00s: Tower, the guy I do the options trench
+567.64s: podcast, has a fantastic, fantastic
+570.72s: article about the mad straddle that goes
+573.16s: through this in detail at a couple
+575.00s: different angles that's absolutely worth
+577.36s: going for.
+578.88s: But, the short version of that is the
+582.68s: mean absolute deviation, which is what
+585.52s: the straddle is primarily looking at, as
+588.56s: you can see here,
+590.36s: is volatility
+592.52s: times the square root of 2 over pi. So,
+596.08s: it gets a little math. We use 0.8 as a
+599.20s: shortcut. It's really like 0.797
+602.20s: something something. It's super close to
+604.12s: 0.8. That's why most of the time that
+606.00s: you'll see that.
+607.40s: That's not a random number. It has
+609.52s: everything to do with what's underneath
+611.64s: the surface of a bell curve and the
+614.68s: standard deviations.
+616.32s: Don't worry if this is a little weird or
+620.92s: doesn't directly connect. All you need
+623.32s: to know
+624.68s: is that the straddle is pricing in the
+626.80s: mean absolute deviation. There's a
+628.96s: slight difference between that and a
+630.96s: standard deviation.
+632.68s: We can normalize that, and you'll see
+635.88s: exactly how we do that using that 0.8
+639.56s: metric in a little bit.
+642.08s: What I wanted to show you to share like
+644.88s: expand on this point a bit more is that
+647.48s: theoretically it would be 0.8 on the
+649.44s: nose. And I looked at 7-day, 30-day,
+653.48s: 60-day terms from '07 to 2026, 30-day
+657.96s: still,
+659.00s: and I just want you to look at how
+660.44s: frequently that relationship holds. So,
+662.64s: the 7-day is like 0.808, 30-day is
+665.40s: 0.812, 60-day is 0.812. It's like really
+669.52s: really really consistent. It's not
+671.48s: perfect, but it's consistent. There's an
+674.20s: interesting relationship when we look at
+677.04s: indices versus constituents, which we'll
+679.24s: get to in a second.
+681.40s: But, I want to give you
+683.84s: the context on why the straddle looks
+687.64s: different than a standard deviation,
+689.92s: and And has to do with the way that
+691.20s: they're calculated. You don't have to
+692.64s: know this. There is no quiz. This is
+694.84s: just for your general consumption. But
+697.16s: standard deviations, they square the
+700.08s: terms and then they take an average.
+703.12s: That's how you end up with your standard
+704.24s: deviation later. Whereas the mean
+706.48s: absolute deviation doesn't do that. And
+709.48s: it just strips the sign off. And it
+712.08s: arrives at the metric
+715.44s: for mean absolute deviation. They're
+717.04s: looking at slightly different things, is
+718.44s: all.
+719.68s: We can skip this one.
+721.56s: And this is an important concept to be
+724.16s: aware of. Which is a straddle width
+727.96s: holds about 57.5%
+731.32s: inside the band of the bell curve. And a
+734.32s: one standard deviation is about 68.3%.
+739.84s: So the 68% figure, that belongs to,
+744.20s: again, just a standard one standard
+746.88s: deviation across any place that you're
+749.24s: looking when we're looking at a normal
+751.00s: bell curve,
+752.24s: that represents about 1.25 straddles,
+754.72s: which is the same as the 0.8. So you
+757.48s: either divide by 0.8 or multiply by
+759.00s: 1.25. It's the same exact thing.
+762.20s: Here's the curious stuff.
+763.74s: >> [snorts]
+764.84s: >> When we look at SPY,
+766.72s: there's a larger frequency
+770.60s: that it stays within the straddle, and
+775.60s: specifically 1.25 when we convert it out
+779.64s: as we need.
+781.72s: That's curious because it's above the
+784.88s: bell curve representation [snorts]
+786.72s: of that straddle of 57.5, but it's
+788.72s: inside the one standard deviation band,
+791.00s: which is 1.25 straddles.
+793.32s: And this is consistent across 7, 30, 60
+797.32s: days. What is the takeaway? The takeaway
+799.96s: is the band holds more often than it
+802.32s: should, and the price move is a little
+805.32s: too big sometimes.
+807.52s: That's why that relationship exists.
+811.92s: If we expand this to some individual
+814.08s: tickers, this is where things get a lot
+816.16s: more interesting.
+818.24s: 61% of the time SPY is inside the
+821.00s: straddle. If we look at things like
+823.32s: Apple and Microsoft, Apple's inside 51%
+826.48s: of the time, Microsoft is at 59, Exxon
+829.04s: Mobil's at 58, Johnson Johnson's at 61.
+832.72s: The curiosity here is there's a big
+835.16s: discrepancy between some of these
+837.64s: individual names and indices. The
+841.12s: takeaway from this slide is that when
+843.16s: you're evaluating volatility and
+844.92s: volatility ideas between indices and
+847.28s: individual constituents, you do have to
+849.04s: look at them differently.
+850.72s: That should be intuitive, but now we're
+853.76s: attaching actual information to support
+856.68s: that thesis versus it just being an
+858.92s: intuitive idea. You can clearly see
+862.92s: that that's generally speaking what's
+864.72s: going to happen. And a lot of times,
+866.96s: index premium will remain the fattest,
+869.20s: and single names are priced a lot more
+872.56s: fairly, which you'll see in a little
+873.76s: bit.
+875.32s: That has everything to do with the fat
+879.80s: tails.
+881.28s: What's happening here is different names
+885.20s: can have larger outsides moves, and the
+888.68s: market is pricing for that. That's part
+890.72s: of the reason why there is a variance
+894.24s: risk premium.
+896.24s: This is showing you
+898.52s: what the standard constant is, which is
+901.20s: .8. We talked about that before, the
+902.88s: relationship between mean absolute
+904.48s: deviation and a one standard deviation.
+908.00s: The part on the right-hand side is
+910.60s: actually looking at, depending on the
+912.96s: term that you're looking at, this is 30
+914.92s: days, there's a specific haircut that we
+918.96s: would apply versus that base number.
+922.40s: The reason why that matters is because
+925.24s: it tells you that some of this is a
+928.08s: little more specific to the underlying
+931.00s: that you're looking at.
+932.64s: The typical spy window here, 0.82
+937.04s: of the price move was realized.
+940.08s: The average is 0.95.
+942.76s: So, what's happening there is there's a
+945.04s: lot of really small moves and then a few
+947.56s: really big ones and then those tails
+950.20s: pull that average up. That's why the
+952.20s: average is so far away.
+954.64s: And realized beat the straddle on 39%
+960.24s: of the windows that we looked at. So,
+962.52s: what that tells you is selling straddles
+964.08s: is not free money. You are trading a
+966.28s: risk premium. Again, intuitive but now
+969.64s: there's numbers behind it.
+971.48s: The interesting thing here is that in
+973.56s: general index straddles carry a bigger
+975.48s: premium and that's because of more
+977.32s: hedging demand, larger demand for that
+981.52s: security that you can monetize.
+984.12s: Individual names, way harder to do this
+987.00s: in. And it's because a lot of times
+989.24s: they're actually priced pretty damn
+990.76s: fair. That's not always but very
+993.76s: frequently they're priced pretty fair.
+997.20s: And you can see that in things like
+998.76s: Apple which is underpriced.
+1001.12s: JP Morgan, a little bit underpriced.
+1002.92s: Exxon Mobil, pretty fairly priced and so
+1005.04s: on.
+1006.56s: What do we do here?
+1008.04s: The first thing, you can use this
+1011.52s: straddle and understanding of the
+1013.84s: straddle as an expected move to analyze
+1017.52s: a earnings move and to arrive at a
+1020.76s: perspective on what you think might
+1022.96s: occur throughout an earnings.
+1026.00s: So, if we look from 22 to 26,
+1029.44s: Nvidia was priced about 8.1% on average
+1032.60s: and realized 6.7%. So, realized divided
+1036.64s: by its price is like 0.86. So, a little
+1039.04s: bit higher than what you typically in
+1040.36s: see see in spy of 0.82, but this is an
+1042.64s: earnings event.
+1043.92s: The biggest miss was 25.3%.
+1046.92s: If you're short ball through earnings in
+1049.52s: this case Nvidia just for the example,
+1051.20s: you're trading that idea.
+1053.24s: So, how do we like really get into
+1056.00s: detail on how to figure out what the
+1058.68s: market is pricing in specifically for
+1060.76s: earnings?
+1061.92s: Because if we look at 27 Feb of 2026,
+1065.84s: that was the front expiration when
+1068.60s: Nvidia was reporting on 25 Feb. What
+1071.44s: that means is that there's an earnings
+1073.88s: day in there.
+1075.08s: And then there are two regular days in
+1077.16s: that same expiration that have nowhere
+1079.20s: near the same weight. So, if we look at
+1082.28s: that front expiration, the straddle
+1083.72s: there was 6.05%.
+1085.56s: But, that's not saying that the earnings
+1087.40s: move is going to be 6.05%
+1090.16s: because there's still two more days
+1092.16s: after that.
+1093.64s: We can figure out
+1096.04s: exactly what the market is pricing in
+1098.12s: for those two days, and then back that
+1101.36s: out to then see what the market is
+1103.56s: pricing specifically
+1106.64s: for earnings event itself.
+1109.08s: So, this is something I could go deeper
+1111.68s: into detail. I don't want to get too
+1113.12s: sucked in here because it could be a
+1114.80s: little sticky for people kind of
+1116.16s: confusing.
+1117.92s: Just know that you can like literally
+1121.04s: follow this through. We're just
+1122.72s: comparing two different expirations.
+1124.64s: We're using the front term, which is in
+1126.04s: two days, the back term, which is in
+1127.72s: five days. We're looking at the
+1129.40s: straddles between those, and then
+1131.80s: literally backing out what sits in that
+1134.76s: earnings move. That's all.
+1138.76s: The second use case.
+1140.88s: If you make percent or strike or
+1144.76s: delta-based moves, actually if you use
+1146.92s: delta-based moves, you're doing yourself
+1149.32s: that that's literally what this is.
+1151.88s: Because what's happening is let's say
+1153.60s: that you're going to do something around
+1154.96s: 5%. Let's say that you're trading a
+1156.84s: strategy and if the stock drops 5%
+1159.00s: you're going to get out.
+1160.36s: There's a problem with that and it's
+1162.08s: because that 5% in Johnson & Johnson
+1165.20s: versus Nvidia is different because the
+1167.60s: expectation of moving that 5% is
+1170.60s: different. So in Johnson & Johnson, the
+1173.32s: expectation of a 5% move that represents
+1178.12s: 0.84 of an expected move. It's larger of
+1181.84s: the expected move.
+1183.56s: For something like Nvidia, it's only 0.6
+1186.24s: of the expected move. There's a pretty
+1187.76s: high probability that it's going to move
+1189.00s: that 5%.
+1190.72s: What I'm emphasizing here is that
+1191.96s: there's actually a really cool way to
+1193.56s: standardize and again Delta does this so
+1195.64s: you can generally land at the same
+1199.40s: without all this math and nonsense and
+1202.16s: just use Delta, but
+1204.76s: you now know that you can use the
+1208.08s: straddle and you can use the expected
+1210.36s: move as a way to normalize movements
+1213.60s: between things.
+1215.20s: Generally useful.
+1217.40s: This is just showing you a containment
+1220.24s: curve and in general SPY since '07 is
+1225.36s: 61% at the one expected move.
+1230.76s: The only purpose behind doing this sort
+1232.60s: of thing is to get an understanding of
+1234.88s: how rich or cheap something is priced.
+1237.52s: That's all.
+1238.88s: We can continue here. This one's kind of
+1240.56s: interesting, a move.
+1242.56s: On the left-hand side if we looked at
+1243.92s: these percent moves and we say like, "Oh
+1245.60s: wow, Nvidia moved a lot on the 10th of
+1248.92s: October. It fell 4.9%. That's a huge
+1251.48s: move."
+1252.84s: Here's the curiosity.
+1254.48s: SPY was only a 2.7% down move. It was
+1257.96s: third from the top. But as far as
+1260.88s: expected moves, SPY was way more
+1264.56s: interesting.
+1265.96s: You can use that to figure out what
+1268.96s: actually objectively moved a lot on the
+1271.76s: same scale to then look at reversals,
+1274.96s: continuations, whatever else is in your
+1276.76s: toolkit. This takes something like
+1279.36s: percentages and it normalizes it because
+1282.60s: again, otherwise, the market is clearly
+1286.48s: not that wowed by Nvidia moving that
+1289.84s: 4.9% again. It is. It's 2.4 times the
+1292.24s: expected move, but nowhere near compared
+1294.24s: to spy, which is like five times the
+1297.00s: expected move. It was huge.
+1300.40s: Last thing on that same idea is you can
+1304.04s: use that expected move when you're using
+1307.56s: stops and figure out how likely it is
+1310.00s: for something to get to a point because
+1312.24s: for example, if we looked at something
+1315.60s: that was like half an expected move,
+1317.60s: whatever you picked, let's just say it
+1319.16s: was half an expected move. That means
+1320.68s: 63% of the time it's going to be beyond
+1322.68s: that. So, let's just say that you picked
+1324.96s: something moving 2 and 1/2%. And for the
+1327.84s: underlying that you're trading, there's,
+1330.40s: you know, that puts you at half an
+1331.84s: expected move. The probability of you
+1333.44s: getting there is really high. Again,
+1336.00s: depending on what the strategy is and
+1338.84s: what you're doing, this is a way to just
+1340.88s: normalize those things.
+1343.76s: There's a lot of really cool things you
+1346.04s: could do with an expected move. This
+1348.52s: shows you how to literally create those
+1350.48s: expected move units. There's nothing
+1352.16s: magical here. It's really, really easy.
+1353.88s: Take the straddle,
+1355.40s: then you divide that by spot price, then
+1359.40s: you divide that by 0.8 or multiply by
+1362.48s: 1.25, same exact thing, and that
+1364.92s: literally shows you
+1366.76s: what the expected move is and again, a
+1371.08s: lot of options chains will also show you
+1372.80s: this. Delta is another way to do this to
+1375.40s: reiterate that again, but this gives you
+1377.60s: all of the math behind what's going on
+1380.04s: underneath the surface so that you
+1382.24s: understand like what is happening and
+1384.48s: why it's happening.
+1386.72s: This avoids you from using the wrong
+1389.28s: multiplier. Sometimes people use like
+1391.04s: 0.85, sometimes they use 0.75. It's not
+1393.76s: a random number, but it's also not 0.8
+1395.88s: perfectly. It moves a little tiny bit.
+1399.12s: The other bit is understanding how
+1400.88s: frequently something stays within those
+1402.52s: moves and how much their variance risk
+1405.96s: premium is attributed to that.
+1407.92s: And then you can pick strikes and stuff
+1409.96s: based on expected move units or again
+1412.40s: delta. The straddle contains a ton of
+1414.92s: information. Be an outlier. See you guys
+1416.56s: later.
