@@ -1,0 +1,1071 @@
+101.10s: I
+680.00s: >> Here we go. Here we go. And camera on.
+684.20s: There we go. What's up, Happy Saturday.
+687.30s: The last two days have felt like Sunday
+689.60s: in a row, so it's kind of weird. It's
+692.20s: like
+693.40s: multiple
+695.00s: multiple Sundays
+697.00s: successively. Today I don't know what
+698.80s: today has felt like. I don't know how
+700.30s: you guys feel,
+701.60s: but for me it's a little bit all over
+702.90s: the place. Yo, what's up, Robert? Good
+704.00s: to see you, man.
+705.80s: So today will be a little bit of a
+709.30s: conversation from something I picked up
+712.80s: from a member in the Discord. Let me
+715.60s: find Here we go.
+717.90s: So there's a few pieces to this. Maybe
+721.30s: I'll show you them in order.
+724.90s: So we got this.
+729.20s: Right.
+731.50s: Okay. All right. Okay.
+735.10s: I never know if you guys want your names
+736.40s: included in these or not, so it's
+738.40s: sometimes I'll
+739.70s: put them out.
+741.10s: But
+742.40s: so this one is a good question though.
+745.10s: And the question that we're going to
+748.20s: take a look at and spend a little time
+750.50s: exploring
+752.10s: is I'm just going to read it. Says any
+754.50s: chance you could take a peek at
+755.90s: something? It says the index 1 DTE put
+759.70s: spread. So it's a strategy that they
+761.80s: built. There's, you know, specific rules
+763.60s: and stuff built around it. This isn't
+766.40s: getting into that
+768.80s: that layer of detail. We're just keeping
+771.30s: it slightly higher level. I also
+772.90s: realized that this actually cuts off a
+775.00s: decent bit
+777.00s: of the screen. I think I need to
+779.20s: Interesting. One second. Let me resize
+781.10s: this. Ever since I put the new monitor
+783.60s: in, I haven't like fully [snorts] dialed
+786.50s: in the sizing. I guess it's just this,
+789.10s: hey?
+792.10s: I guess that's it.
+794.20s: Okay.
+795.60s: Did I get the whole thing now?
+797.10s: It does. Perfect. Okay.
+799.20s: For whatever reason, we just get to have
+800.30s: a little bit of a black bar
+802.30s: at the bottom now. Whatever.
+804.90s: So
+806.40s: it's it says I cut my variance a lot by
+810.20s: implementing a stop loss rule. So
+813.70s: one of the things to talk about very
+815.50s: quickly is some of the utility of
+819.10s: management with different strategies.
+822.40s: And a lot of times you can find things
+825.50s: that look really really good, especially
+828.60s: when it comes to stops, especially when
+830.50s: it comes to shorter term trades. It's
+833.20s: very normal. So
+835.90s: that is a very smart
+838.50s: thread to pull on because it will look
+841.10s: good.
+842.50s: What you will find and what we're going
+843.90s: to talk about today is a little bit of a
+846.40s: clash
+847.90s: behind theoretical and practical. That's
+851.80s: really what today is about.
+854.00s: There's a lot of stuff that
+855.60s: theoretically can help us.
+858.50s: And a lot of times for strategies like
+861.60s: they're looking at, it is completely
+864.70s: expected, at least in my view, that
+868.40s: stops should help it. Stops should
+872.50s: absolutely help the strategy.
+875.10s: And the way to think about a stop
+877.50s: is
+878.60s: it's a it's a free [snorts] vertical.
+881.80s: That's what a stop is.
+884.10s: If you wanted to sell a put, for
+886.40s: example,
+887.80s: and you wanted to guarantee for your put
+891.20s: that you can't lose more than a certain
+893.80s: amount of money.
+895.20s: The only way you can guarantee that is
+897.10s: by buying the wing.
+898.50s: That's it. It's the only thing you can
+899.70s: do. And a lot of times if we're selling
+902.20s: a put in an index, we don't necessarily
+904.80s: want to buy the wing. And it's because
+906.70s: it's expensive. It's the reason why
+908.60s: we're selling the [ __ ] put in the
+910.20s: first place. So we're kind of like
+912.00s: fighting our position. Again, that's not
+913.90s: to say that there's not a use case for
+915.40s: it. Certainly is.
+916.70s: But that's the scenario.
+919.20s: So then we have this alluring thing
+922.00s: called a stop.
+924.20s: And stops come in different flavors. I
+927.30s: think I have a video on the channel.
+928.90s: It's probably pretty old at this point
+930.60s: that goes through different order types.
+933.50s: And stops have different kinds, right?
+936.30s: Really common ones would be stop limit,
+939.90s: stop market. There's again trailing
+942.70s: stop. There's you know different
+944.90s: permutations that bolt onto it.
+947.40s: But
+948.30s: at the
+949.80s: bottom level
+951.20s: we have a stop.
+952.70s: And a stop essentially says if something
+955.80s: hits a certain price, I want to get out.
+958.40s: Or technically you could set it for
+960.50s: entry orders as well, but normally
+962.30s: speaking when we're talking about stops,
+964.60s: we're talking in the context of closing
+966.50s: a position.
+968.20s: Okay.
+969.80s: So
+971.40s: the landscape for an options trader
+973.70s: is
+975.70s: we would love to be able sell undefined
+978.30s: risk, sell a put,
+980.70s: and not have to spread that risk off.
+985.00s: Because in the long run,
+987.30s: historically speaking, you do a lot
+988.80s: better.
+989.90s: The downside is every once in a while
+992.30s: you're going to experience bumpy path
+994.90s: that's going to hurt and it's going to
+996.10s: not be super fun.
+998.10s: That leads to looking for alternatives.
+1001.20s: You'll probably look at modeling
+1002.90s: something like verticals and you'll say,
+1005.10s: well well damn,
+1006.90s: that
+1008.10s: effectively massively cuts my overall
+1011.50s: profitability way more than I want. I'm
+1014.70s: not super interested in that.
+1016.70s: So
+1017.80s: you're now stuck between the rock and
+1019.60s: the hard place.
+1021.10s: Then enters
+1023.20s: another seemingly very attractive tool.
+1027.60s: I'll just use a stock.
+1029.30s: I don't have to buy the wing
+1032.70s: to give me a relative certain
+1036.10s: opportunity to get out.
+1038.70s: So I kind of get most of my cake and I
+1042.70s: get to eat most of my cake.
+1045.50s: I say most because from a practitioner
+1048.70s: lens, as many of you will know at this
+1051.50s: point,
+1052.50s: there are some gimmies and gotchas with
+1055.50s: this kind of thing.
+1057.10s: And we're going to talk about a couple
+1059.40s: of those really quick. I realize I need
+1062.10s: to move you guys over.
+1065.60s: I need you guys to move you guys over to
+1066.80s: my main screen so I could draw a little
+1068.10s: bit, so I can, you know, spread my
+1069.80s: wings, spread my wings and draw a bit.
+1073.20s: The drawing,
+1074.60s: you know, I'm I'm not an artist as you
+1076.60s: guys may or may not have guessed. I mean
+1078.90s: that actually probably will come as a
+1080.40s: massive surprise to you and I I don't
+1082.20s: blame you guys
+1083.40s: because obviously my
+1086.10s: my artist skills
+1089.40s: are something to be envious of.
+1092.30s: But we will explore them together. Oh,
+1095.50s: where the [ __ ]
+1099.40s: [ __ ] moved.
+1101.30s: [ __ ] moved here. I don't like it when
+1102.40s: [ __ ] moves.
+1103.50s: What the [ __ ]
+1105.80s: My little bar at the bottom's moving all
+1107.50s: over the place.
+1111.50s: So,
+1112.50s: let's begin.
+1114.30s: If I sell a put,
+1119.70s: oh [ __ ] that's not right.
+1123.00s: Pretend this is flat. Slope zero, this
+1125.80s: is flat.
+1127.20s: This is your short put.
+1129.70s: You look at the short put and you're
+1130.70s: like, ah,
+1132.00s: this side, I don't love this. I don't
+1134.80s: love the idea of collecting 50 cents
+1137.60s: and having the risk of losing 5K down
+1140.20s: here. I'm not really stoked on that
+1142.50s: proposition.
+1143.90s: So I don't want that. So then I'll look
+1146.20s: at buying the wing. So if we now buy the
+1149.30s: long put and create
+1152.10s: a short put spread,
+1155.00s: all of a sudden your 50 cents becomes 20
+1157.40s: cents.
+1158.60s: And you're like, well, [ __ ] I don't
+1161.00s: really like that either. I much prefer
+1163.50s: collecting most, if not all of this.
+1166.50s: So then instead of having this,
+1169.80s: we can set a stop.
+1172.40s: Now your stops again come in a couple
+1175.00s: primary flavors.
+1177.40s: The only one that really matters is a
+1179.80s: stop market.
+1181.30s: There is a place for a stop limit, but
+1183.60s: they're fake.
+1187.10s: Here's what I mean by that.
+1189.30s: Generally speaking,
+1191.60s: if we enter a stop market, that simply
+1196.10s: means if something is hit. So again,
+1199.60s: going back to that put example,
+1202.70s: and
+1204.10s: we're saying our zero line is here.
+1207.20s: What we're saying is if, let's say, the
+1210.10s: spot price, the trigger
+1212.40s: goes, we get in at 100, if the spot
+1215.40s: price hits 95 in the underlying, I want
+1219.10s: to get out.
+1220.30s: And I want to get out wherever that is.
+1222.50s: So you could set triggers based on the
+1224.20s: underlying. You could set triggers based
+1226.20s: on technical analysis. You can set
+1228.40s: triggers based on option value. All of
+1231.31s: it, again, depends on your broker and
+1233.01s: what they allow you to do, but there
+1235.70s: there are no rules. The stop can be
+1237.20s: based on essentially anything. If you're
+1239.40s: in different kinds of brokerage accounts
+1240.90s: with different permissions, you could
+1241.90s: even set it on like portfolio level
+1243.70s: metrics.
+1244.81s: It changes a lot.
+1246.51s: But
+1247.31s: this essentially says if we trade at
+1249.40s: this price, I want to sell my position
+1254.01s: the next opportunity. I don't care what
+1256.20s: it is.
+1257.31s: That's a stop market.
+1258.90s: Then there's a stop limit. So, a stop
+1260.90s: limit says let's use the stop market.
+1264.20s: Let's say that we got in for 50 cents
+1267.81s: and we get triggered at that 95 handle
+1272.40s: and your option at this point, let's say
+1275.01s: it's trading for a dollar 10.
+1277.20s: That means if our bid ask spread right
+1280.20s: now,
+1282.51s: let's say that the the bid ask spread is
+1285.51s: 80 cents
+1287.11s: by 1 10
+1289.31s: and let's say that you have to buy your
+1291.20s: put back. It's a short put. This is
+1293.51s: where you're going to be. You're going
+1294.61s: to be at the offer. You're going to
+1296.51s: transact right there.
+1298.61s: And
+1300.01s: you'll look at that and you'll say,
+1300.90s: well, damn, that's, you know, not
+1302.20s: towards the mid, which is what I'm used
+1303.51s: to transacting at. That kind of sucks.
+1305.51s: And that's how it goes. That's a stop
+1307.51s: market. You're not going to play the bid
+1308.90s: ask spread. You're going to get out at
+1310.61s: the next available price. You're not
+1311.90s: going to [ __ ] with the market.
+1313.51s: There's slippage that happens here that
+1315.01s: you otherwise could have saved. What's
+1317.11s: the benefit? Immediacy. That leads to
+1319.70s: what the stop limit is.
+1321.31s: Let's say same exact scenario,
+1324.20s: but instead
+1325.90s: you put in a limit.
+1327.31s: So, you say if we hit 95, I want to get
+1330.01s: out, but I'm not willing to pay more
+1332.20s: than a dollar five. That's the most I'll
+1334.31s: pay to get out.
+1335.81s: So, this scenario above happens
+1338.81s: and the market is 80 by let's say it
+1344.20s: just shoots way out and now it's at like
+1347.01s: 125.
+1349.31s: Unless there's somebody willing to trade
+1351.61s: with you in the middle of the market
+1353.81s: here, you have no counterparty,
+1356.51s: so your order does not get filled.
+1359.31s: What's the risk?
+1360.51s: The risk is what if it keeps moving
+1362.01s: against you? So you originally triggered
+1364.51s: at 95. Now it's at 90
+1367.41s: and your option instead of only being at
+1369.61s: 195 on the ask is now at let's call it
+1373.01s: $2
+1374.81s: and you're still not filled.
+1376.41s: And it goes down to 85 and so on.
+1380.11s: That's the risk you run. This is bargain
+1383.31s: buying. This is where I'm saying I I
+1385.51s: want
+1386.81s: a pretty much best scenario.
+1389.61s: I want to be able to get out of this
+1390.81s: thing
+1391.81s: and I'm willing to sacrifice a little
+1395.11s: bit of immediacy
+1396.71s: so that I can save a little bit of
+1399.81s: money.
+1400.71s: And it's again, I'm not [ __ ] on stop
+1403.01s: limits. I use them from time to time.
+1404.61s: There is a time in place.
+1406.51s: The main time in place for a stop limit
+1409.11s: is if you can afford it.
+1411.01s: So let's say that I am holding shares
+1414.61s: that are in profit
+1416.61s: and I want to be able to sell my shares.
+1419.41s: Let's say that I want to share my sell
+1421.01s: my shares at 100 bucks and the market
+1422.71s: right now is at 98.
+1424.31s: And I put in a stop limit. I say if the
+1427.31s: market trips 100 bucks, I want you to
+1430.31s: submit a stop limit for 100 bucks. That
+1432.61s: means if it trips 100 bucks and then it
+1434.41s: runs right back down, I won't get
+1436.21s: filled. And in that scenario, I don't
+1438.71s: care because for whatever reason in that
+1440.81s: specific scenario, I want to be out at
+1442.41s: 100 bucks. So that's fine. It did what
+1445.01s: it's supposed to do. It's a way
+1446.71s: essentially like a sell stop. That's all
+1448.31s: that is.
+1449.51s: But
+1451.11s: the risk that you run is if you're using
+1453.81s: it for risk management. So if we go back
+1456.61s: to the question at hand here,
+1459.51s: they're saying that they cut variance a
+1461.61s: lot by implementing a stop loss.
+1464.51s: To me, that's always a red flag. That
+1466.51s: doesn't mean it can't be done, but I
+1468.81s: know all of the Gremlins that are
+1470.41s: happening inside of this very small
+1472.61s: statement that otherwise seems very
+1474.31s: logical,
+1475.51s: thoughtful, reasonable.
+1478.41s: The risk we run here is that we're using
+1481.31s: these stops as an actual management
+1483.91s: protocol.
+1485.11s: That means we don't get the benefit of a
+1487.11s: stop limit.
+1488.51s: The reason why is if we're saying it's
+1491.21s: to cut variance, it's to cut things and
+1494.31s: overall volatility,
+1496.81s: that means when we need to get out, we
+1498.61s: have to get out. We can't have this
+1500.81s: scenario where when I'm testing
+1503.61s: everything, I'm modeling my average
+1507.11s: fill, and let's say my average fill is
+1509.11s: whatever, but then I find myself in this
+1511.51s: scenario down here where I needed to be
+1514.51s: filled way up here,
+1516.61s: but I'm still not filled and it's still
+1519.01s: going against me and I'm not spread off.
+1522.01s: It can't happen.
+1523.51s: Now, there is
+1525.51s: a middle ground.
+1526.91s: The middle ground here is let's say that
+1529.71s: you're trading a combination of these.
+1531.41s: It's not either or, sometimes it's both
+1533.31s: and. Let's say you have the short put,
+1535.11s: you have the long put wing, let's say
+1536.71s: you're just using it for margin
+1538.31s: management, right?
+1539.81s: If you have the short put spread, you
+1542.61s: know what your worst case scenario is
+1545.81s: because it's defined.
+1548.01s: So then if you throw a stop on top of
+1551.31s: this, guess what that means.
+1553.81s: You can run a stop market
+1557.11s: because guess what, you quite literally
+1559.81s: have a built-in
+1562.11s: stop limit.
+1564.01s: It can't go past this. You have a
+1565.81s: defined worst case scenario.
+1568.21s: Again, there's a lot of Gremlins that
+1569.51s: happen with this. It's now you're still
+1571.31s: giving up the same money and you have to
+1573.21s: deal with some of these liquidity
+1574.41s: factors. We're going to go much deeper
+1576.71s: into detail on this, but I'm giving you
+1578.91s: hopefully a quick primer
+1581.71s: so that we're on the same page
+1583.81s: as we do this. And before I click in and
+1587.31s: I start showing you some actual data and
+1589.71s: whatnot, are there any questions on
+1591.71s: this? And again, don't be bashful. If
+1594.01s: there's something here that you're
+1595.51s: uncertain of, that you want to touch on,
+1597.71s: perfect time.
+1649.31s: Yeah, what's up, Reese? that we're
+1650.31s: making with respect to a strategy.
+1653.31s: And because of availability bias,
+1657.51s: we're creating a synthetic data set.
+1661.31s: Not the end of the world.
+1663.11s: It can be done,
+1664.81s: but
+1666.01s: this is in no way what I would use
+1669.21s: to make any strategy decisions. You
+1672.01s: responsibly
+1673.61s: can't. And again, that's not to say that
+1675.21s: they're being irresponsible. They're
+1676.21s: just new. They're learning. I'm saying,
+1678.31s: you know, as a tenured trader, you can't
+1680.01s: responsibly do this.
+1682.01s: What we're saying
+1683.51s: is I have this thing that's built and
+1685.41s: defined and it does what I think it
+1688.31s: does, right? Based on my research.
+1691.01s: Because of data availability
+1694.31s: and convenience,
+1696.11s: I'm using this other route to model
+1699.41s: potentially massively altering decision
+1703.61s: points
+1705.41s: around the strategy.
+1708.51s: It's immediate no go.
+1710.21s: We don't get to do that. That's not a
+1711.61s: choice.
+1713.01s: The only choice here with respect to
+1715.21s: this is if you want to do this and you
+1719.81s: don't want to get the data, you do one
+1722.51s: of two things. One of them is what they
+1723.81s: did, right? You come up with the best
+1725.61s: synthetic that you can and you accept
+1728.31s: the fact that this is probably not going
+1730.51s: to look like what you see. That's the
+1732.31s: reality. It's probably not going to look
+1734.31s: like what you see. So when we see that I
+1736.81s: cut my variance by a lot, you probably
+1739.31s: aren't going to
+1741.01s: because again, we're creating a branch
+1744.51s: of assumptions. The more assumptions and
+1747.91s: the more weaknesses that we put into the
+1750.71s: system,
+1752.01s: the more susceptible we become to error,
+1755.21s: just [ __ ] going wrong from all different
+1757.11s: kinds of places.
+1758.71s: So
+1760.01s: this is fine to start with. This is fine
+1761.91s: for brainstorming. This is fine for a
+1763.51s: lot of things. This is not fine for
+1765.31s: production.
+1766.71s: The second thing that you could do here
+1768.91s: is you could say, well, I don't want to
+1769.91s: buy the data. I get it. Data is
+1771.91s: expensive. I'm I'm right there with you.
+1775.41s: So then you have to track live.
+1777.51s: The problem is is you can't paper trade
+1779.71s: it live because, as most of you know who
+1782.21s: have paper traded, you're going to get
+1783.41s: fake fills.
+1784.81s: So then the only thing you could do is
+1787.21s: create either a minimal viable product,
+1790.21s: so trading it in one lots to collect
+1792.91s: data so that you can build as good of a
+1796.51s: guess as you can, but there's a massive
+1798.01s: limitation with that, which is it just
+1800.21s: it's whatever your window is, how long
+1802.51s: you happen to do that for and what you
+1804.31s: happen to get from it. You miss a lot of
+1806.31s: information.
+1808.11s: The other thing you could do is just
+1810.41s: siphon from the market, use your broker
+1812.51s: API, whatever they give to you, and
+1814.71s: build a real-time
+1817.01s: library of time and sales.
+1819.61s: Time and sales isn't perfect and you'll
+1821.31s: see why I have some of it in the deck
+1823.51s: I'm going to show you guys in a minute,
+1825.41s: but what I'm trying to show you is an
+1827.81s: order of operations on all the different
+1829.71s: ways we can approach this problem set.
+1831.91s: The right way is simple. The right way
+1834.31s: is get the data.
+1835.91s: That's the right way. Right from the
+1837.31s: jump, get actual time and sales data, as
+1840.31s: much of it as you can, so that you can
+1842.21s: model things. That's the right thing.
+1844.91s: From there, we have these different
+1846.61s: offshoots that help us further getting
+1849.71s: the information that we want, again,
+1851.41s: based on various constraints.
+1854.21s: So to summarize this first part, I would
+1857.01s: be highly dubious of anything that is
+1860.61s: massively changed by stops.
+1863.31s: Period.
+1864.51s: The reason why I would be massively
+1866.51s: dubious of that will become very
+1868.31s: apparent in a little bit.
+1870.91s: The rest of it is the result was
+1872.71s: favorable even when I penalized the stop
+1875.21s: loss in a few ways. So they crossed the
+1877.71s: full spread to close.
+1880.21s: This itself is a fantastic way to try
+1885.41s: and manage this. It's a fantastic way.
+1888.41s: The problem is the spread that you're
+1891.41s: quoting for yourself
+1893.31s: might not be the market spread.
+1895.61s: Remember, the spread that we're quoting
+1897.71s: is based on a BSM model that we built
+1900.61s: and we're using interpolated vols in
+1903.71s: order to price everything out.
+1905.61s: That's not what the market is.
+1907.51s: So we're going to be seeing phantom
+1909.21s: spreads. Again, this is completely the
+1912.41s: right thing to do given this scenario.
+1915.01s: It's about as good as you can go.
+1917.51s: The other thing here
+1919.51s: is
+1920.81s: when we look at the spread,
+1923.41s: what I would do is focus less on what
+1925.41s: the nominal spread is at that time and
+1927.91s: the trend of the spread changes.
+1931.31s: Let's say the bid ask spread is a dime
+1934.01s: or let's just call it half a percent,
+1935.91s: whatever. I'm just picking random
+1937.01s: numbers.
+1938.01s: Let's say it's a dime
+1939.81s: and then it goes to 12 cents and then it
+1943.21s: goes to 14 cents and so on. You can
+1945.31s: chart the change of that bid ask spread
+1949.41s: and use that as an underlying assumption
+1952.41s: on how far does it tend to ramp before
+1954.81s: it slows down. Again, this is all using
+1956.91s: modeled stuff.
+1958.71s: I want to a step back really quick and
+1961.41s: highlight something.
+1963.41s: What we're talking about now is the
+1966.61s: nitty-gritty. This is the unsexy,
+1970.41s: detailed research part of trading that
+1974.01s: has a big impact on things.
+1976.31s: So if you're relatively new to options
+1978.81s: and what not and you're listening to
+1980.11s: this and you're like what the actual
+1982.11s: [ __ ] is going on, that's okay. Just
+1984.11s: listen. Just just let it wash over you.
+1987.31s: A lot of the stuff that you're going to
+1988.61s: come across when you first trading is
+1990.01s: going to be completely random. You just
+1992.21s: want to let your brain soak it up.
+1994.31s: Doesn't have to make sense. Literally
+1995.81s: just let your brain soak it up. Don't
+1997.21s: worry about actioning on it.
+1999.01s: But this is the stuff that over time
+2000.91s: becomes kind of important. So the
+2003.51s: summary there is just don't get
+2004.81s: overwhelmed by what we're talking about.
+2006.61s: This is again just
+2009.21s: to get into the weeds on a specific
+2011.71s: thing.
+2013.31s: So that's the crossing full spread. Next
+2014.91s: part, modeling a few percent slippage
+2017.11s: when the stop fires.
+2018.81s: So this I would want to know where do we
+2022.31s: get this from? Are we just guessing what
+2025.01s: we think the percent slippages that
+2027.31s: we're layering on or is that based on
+2030.51s: something like I just described that
+2032.11s: we're tracking the rate of change and
+2033.41s: then we're making an assumption. Let's
+2034.71s: say that it's changing by 2 cents on
+2037.41s: this starting off at a dime and
+2039.69s: [clears throat] I'm assuming by the time
+2040.91s: that I get in it's going to change by
+2042.21s: another 4 cents or again the smarter
+2044.81s: thing to do here would be percentages,
+2046.11s: but just throwing numbers out.
+2048.81s: And then the three, modeling different
+2050.71s: levels of IV calibration that basically
+2053.01s: took each symbol's spot vol correlation
+2056.21s: and doubled the vol beta as spot fell
+2060.71s: minute by minute intraday.
+2063.11s: Even with a doubled vol beta
+2066.71s: stop losses still improved sharp
+2069.01s: meaningfully while only hurting CAGR a
+2071.41s: few points.
+2072.91s: That's a good thing.
+2074.61s: This is a good thing
+2076.11s: because what this is saying
+2078.71s: is there's a penalty in terms of
+2081.41s: compound annual growth rate. That's
+2083.01s: fantastic to see. That means that we're
+2085.31s: probably going down the right path
+2086.81s: logically.
+2088.31s: The
+2089.41s: the relationship between how much sharp
+2092.41s: changes and CAGR changes is what's more
+2095.01s: interesting to me. And the other thing
+2096.31s: more importantly than this, I wouldn't
+2099.11s: use sharp at all. Sharp doesn't matter
+2101.21s: to me. Remember sharp is total P&L
+2104.51s: volatility. So let's say that my upside
+2108.01s: extreme is up here, my downside extreme
+2110.61s: is down here. I can decrease my sharp by
+2114.01s: keeping the downside extreme as far as
+2116.01s: it is and pulling the upside extreme
+2118.31s: down. My sharp is lower now.
+2121.51s: That's not a better result for me as a
+2122.91s: trader.
+2124.31s: So with this you can use other drawdown
+2127.51s: oriented metrics that probably be a
+2129.71s: little bit more useful.
+2131.81s: And then the last part, this is the most
+2133.41s: important part.
+2134.91s: It says I really would love to confirm
+2136.51s: this on live quotes. Is there any way I
+2139.21s: could shoot a trade outline and take a
+2141.11s: look at historical intraday quotes?
+2144.11s: And the the answer to that for me almost
+2147.61s: always is absolutely. I'm happy to do
+2149.41s: stuff like that.
+2150.81s: There's a problem though.
+2152.91s: The problem is even if I do this, you
+2156.31s: don't get the right answer. The right
+2158.31s: answer is not here. And that is the
+2161.01s: annoying part.
+2162.41s: The answer requires a little bit more
+2165.71s: modeling. And let's talk about how we
+2168.71s: get there.
+2170.01s: So overall
+2171.91s: we have a perceptive trader that's
+2175.11s: trying to solve an important problem.
+2178.21s: And they found a very reasonable way to
+2181.61s: start solving it. Let's take that a
+2184.51s: little bit further and use it as a
+2186.11s: learning point for everybody because
+2187.91s: again this is quite useful.
+2190.71s: So we already talked about what
+2194.21s: a stop is.
+2196.91s: This is using just a put. This is
+2199.41s: actually using real market data from 30
+2202.21s: no
+2203.21s: This is a 30 Nov. expiry. This was on 27
+2207.52s: Nov.
+2208.52s: And this is showing the MBBO.
+2211.52s: So
+2212.62s: what I'm showing you here
+2214.72s: is just what this prospectively looks
+2217.82s: like for this put. So this is when we're
+2220.82s: selling a 70-75 put.
+2223.02s: We start off here.
+2224.82s: Then it starts rallying up above. And
+2228.42s: then we have this weird thing right
+2230.72s: here.
+2231.82s: The weird thing that you see
+2234.52s: is that another Gremlin with this kind
+2237.72s: of stuff
+2239.22s: devils in the details with trading.
+2241.72s: And if you're trading really systematic
+2244.52s: style strategies, this is where the
+2247.02s: money is made or not.
+2248.62s: This isn't really that important, by the
+2250.42s: way. If you're trading some sort of
+2251.82s: really aggressive breakout strategy,
+2253.72s: that kind of [ __ ] it changes what
+2255.32s: matters.
+2256.52s: But when we're in the more grindy style
+2260.52s: world and sphere, this stuff matters a
+2263.22s: whole lot.
+2264.62s: So what's happening
+2266.02s: is I'm showing you a specific example
+2268.72s: where there is a a stop at the 15 15
+2272.12s: handle. So I'm simply saying if this
+2274.32s: thing hits 15, get me out.
+2277.62s: The issue
+2279.02s: is that we actually hit the stop.
+2281.92s: We hit the stop based at the ask.
+2286.62s: The mid price is still below the stop.
+2291.42s: Weird.
+2292.52s: So it's another small detail that you
+2295.42s: need to make sure you're very explicit
+2297.32s: when you're using any kind of stop is
+2299.72s: what is the trigger. In this case, this
+2302.62s: is using an option value, which by the
+2304.52s: way, there's a massive risk with doing
+2306.12s: that. If I was using option values,
+2309.32s: which I typically wouldn't, but I
+2311.52s: understand there's a there's a time and
+2312.92s: place for it, you just have to be so
+2314.52s: careful because remember, option values
+2317.02s: can be blown out even though the market
+2319.82s: might be somewhere happily towards the
+2321.42s: middle, it can get blown out for a
+2323.12s: million different reasons and you can
+2325.32s: have these phantom fills, phantom quotes
+2327.42s: that aren't actually real. It's a
+2329.12s: smaller subset which we'll talk about in
+2330.82s: a minute.
+2332.02s: But we have this weird thing
+2334.12s: where
+2335.12s: we would have been triggered if we were
+2337.62s: based on the ask. If we were based on
+2339.52s: the mid, not yet. We would have been
+2342.12s: completely out of it.
+2343.92s: Then we finally get triggered here.
+2346.32s: So the trigger happened at 9:38 38. The
+2349.42s: mid was 15.90 and it got filled at the
+2352.32s: ask at 16. Like I was explaining, this
+2354.72s: is for a stop market.
+2356.72s: If this was a stop limit and let's say
+2359.32s: that your trigger was at 15 and you had
+2362.32s: a limit of 15.5
+2365.52s: you're still in it.
+2366.82s: You're still in it even though it's over
+2368.52s: $17 now.
+2370.32s: It's moved massively against you because
+2372.72s: it never came into range.
+2375.12s: So if you have a stop limit, you're
+2376.42s: still in the thing. That's why stop
+2378.32s: limits are really dangerous. Okay.
+2381.42s: So then we have
+2384.52s: what happens during stressful periods.
+2387.92s: This is an illustration. This is not
+2389.52s: real market data that I'm showing you
+2391.22s: here. This is um to give you again
+2394.32s: context.
+2396.52s: A stop market
+2399.12s: after it's triggered
+2401.62s: it's looking to transact at the bid or
+2403.62s: offer depending on what side of the
+2405.42s: trade that you're on.
+2408.12s: The issue with this
+2410.22s: is that if markets
+2413.42s: start moving more
+2415.62s: or for example, if markets start getting
+2418.92s: a little bit more expensive
+2421.22s: or if volatility is expanding, as all of
+2425.02s: those different factors are happening
+2427.72s: the spot that your order is sent at
+2431.12s: isn't inherently where you're going to
+2432.52s: get filled at. So this is just an
+2434.02s: example where you were trying to get out
+2436.22s: at two times a $5 credit at 10 bucks and
+2439.42s: you end up getting out at 11.40. It's
+2441.82s: like very realistic. That's a very very
+2444.22s: realistic scenario overall.
+2447.32s: And it's one to be aware of. But this is
+2449.52s: again, not a reason not to use them.
+2451.92s: It's a reason to be aware of them and
+2453.42s: how to manage it, which we'll talk a
+2454.82s: little bit about.
+2456.42s: So then we have the more important
+2457.72s: question, which is we know if the market
+2461.72s: is chill, markets are pretty liquid, bid
+2464.52s: ask spreads are pretty good. So there's
+2466.52s: not necessarily like this massive issue
+2469.32s: that we're going to run into.
+2471.12s: So what ends up happening? What is
+2473.62s: when when is it a problem?
+2475.52s: The problem is what you see here.
+2478.32s: So we can look at periods
+2481.82s: where a market is in stress.
+2485.62s: And it's somewhere in the range that you
+2489.72s: see here. So I looked at 51,000 SPX 15
+2494.22s: minute slots from 18 to 26. And I
+2497.42s: bucketed it. So VIX greater than 20 is
+2499.42s: 32 % VIX greater than 25 15 VIX greater
+2503.22s: than 30 and so on and so forth. You can
+2504.72s: see all the metrics here.
+2507.02s: And
+2508.32s: one of the funny things, by the way,
+2510.32s: is before I started this research, one
+2512.52s: of the things that I talked to you guys
+2513.82s: about is the importance of guessing.
+2518.02s: And I had it track my guess. My guess
+2521.02s: was about 15 % of the time was a
+2522.82s: straight guess.
+2524.12s: I would my I myself, if I had no data
+2528.12s: and I needed to model this,
+2530.12s: I would model it as 85 % of the time.
+2533.72s: It's probably pretty good. And then 15 %
+2537.02s: of the time it's kind of not good. And
+2540.32s: that lines up directly with VIX greater
+2543.92s: than 25. Pure happenstance.
+2546.52s: The interesting factor there isn't oh,
+2548.52s: Eric's awesome. That's not it at all.
+2550.72s: That's actually the power of just
+2553.22s: observation over time and your ability
+2557.02s: to create this intuition based on [ __ ]
+2560.12s: you've seen. It's not based on guessing.
+2563.22s: It's based on actual stuff over time.
+2565.72s: And by the way, I'm wrong all the time.
+2567.22s: Again, this isn't like a victory lap.
+2569.02s: I'm just giving you an an of the
+2570.12s: importance of doing this. The importance
+2572.52s: is give yourself an opportunity to guess
+2575.72s: at things. And then if you're really way
+2578.22s: off, the response normally is really
+2580.92s: cool. The response typically is, oh
+2582.72s: [ __ ] that's way different than I
+2584.52s: thought. Why?
+2585.92s: And then when you answer that why, you
+2588.72s: are quite literally recalibrating
+2591.22s: recalibrating your market calibration
+2594.42s: and you get closer and closer to what
+2596.12s: things typically look like. So fun fun
+2599.32s: thing to do.
+2601.02s: So
+2603.62s: the split here is really important.
+2606.12s: And it's because if we were to trade
+2608.62s: this strategy
+2610.02s: and we were to make a guess, have an
+2613.62s: assumption on I need to model these
+2616.92s: fills.
+2618.32s: And I don't want to just model an
+2621.22s: average. If I model a bland blank
+2624.92s: average, it's an okay starting point,
+2627.52s: but it's going to be really low fidelity
+2630.02s: because here's what happens with that.
+2631.92s: This is going to be with a with a mouse.
+2633.72s: So let's see how this goes. Let's say
+2636.62s: that you're you're running your bid, oh
+2640.12s: my god, and ask.
+2642.52s: And you're modeling your average fill.
+2646.12s: And you know that the perfect mid is
+2648.02s: here. That's a good line.
+2650.62s: And let's say that you sold, so we're
+2653.02s: going to focus on we're going to be
+2654.32s: exiting at the ask.
+2656.72s: So you know that you're not going to be
+2658.32s: right here at the mid. So then you might
+2661.32s: say, well, you know, most of the time
+2664.02s: I'm going to be pretty close to it. So
+2665.92s: maybe I'm here
+2668.22s: on average. And you penalize yourself a
+2671.72s: small distance from the mid to the
+2674.92s: offer. And you say this is where I'm
+2677.92s: probably going to be most of the time.
+2679.82s: This might not be wrong.
+2681.82s: The issue
+2683.02s: is severity.
+2686.32s: When markets are really stressed
+2688.72s: and the bid ask spread goes from, you
+2691.22s: know, the colloquial distance that you
+2692.72s: see there
+2694.12s: to this,
+2696.82s: this becomes a massive problem that can
+2699.82s: skew things
+2701.42s: tremendously.
+2702.72s: And it also depends on the rules of your
+2704.12s: strategy. Let's say the rules of your
+2706.42s: strategy, when the market is more calm,
+2709.42s: you're selling VIX, you're not
+2711.12s: collecting as much money in this period.
+2712.72s: So let's say it sizes you down. Let's
+2714.72s: say you're trading five lots here.
+2717.52s: And then when the market the let's just
+2719.62s: say you're going off of premiums
+2721.72s: and premiums are going to be way higher
+2723.72s: when VIX is up here.
+2725.62s: And let's say now you're trading 15
+2728.32s: lots. They don't have the same impact.
+2731.82s: So again, I want to be very clear. We're
+2733.82s: in the weeds right now. We are in the
+2735.22s: trenches looking at a very, very, very,
+2738.22s: very small specific problem. This is
+2740.92s: after we have something that we think
+2742.72s: has edge and we're looking at all the
+2744.52s: operational details that go into taking
+2746.52s: this thing and turning it into something
+2747.82s: we can trust, scale, build over time.
+2750.12s: I'm just reminding you guys of this. You
+2752.12s: do not have to master this level of
+2753.92s: detail early on. This is actually a bad
+2755.72s: place to spend a bunch of your time.
+2757.52s: Focus on edge first. But we have it, so
+2760.12s: here we are.
+2762.12s: So this is why coming up with this is
+2765.22s: important
+2766.52s: because it now tells us
+2769.82s: how much
+2772.12s: we need to penalize when and what does
+2774.42s: that actually cost us over the long run.
+2778.12s: So we can say in 85% of the time this is
+2782.12s: what my average fill would be. In 15% of
+2784.92s: the time this is what my average fill
+2787.02s: would be. And then this is the range on
+2789.32s: that for my own awareness.
+2791.92s: Okay.
+2794.42s: Normally speaking,
+2796.12s: SPX is
+2797.52s: pretty tight.
+2799.22s: Like generally speaking, it's pretty
+2800.82s: solid.
+2801.92s: So you'll find some standard
+2804.02s: propensities where, you know, the first
+2806.42s: part of the day tends to be a little bit
+2808.82s: less liquid and stuff like that, but
+2811.02s: otherwise it's pretty liquid.
+2814.92s: As soon as we start walking into
+2817.12s: stressed periods,
+2819.62s: spreads massively change, and it impacts
+2824.22s: the tail the most.
+2826.12s: That's what that means.
+2829.12s: So,
+2831.22s: when we have our trigger,
+2833.92s: the trigger is giving you a specific
+2836.92s: spot that you would be transacting at.
+2839.82s: But the problem with that is that there
+2842.52s: can be huge deviations off of those
+2846.22s: based on what the current market
+2848.02s: conditions are.
+2849.52s: So, this is just showing us a little bit
+2851.52s: of context on what these different
+2855.32s: ranges can look like and what the stops
+2857.72s: can look like at different tenors.
+2861.52s: And again, it's a it's a big difference,
+2864.12s: right? So, we're talking like 1 DTE,
+2866.92s: we go from 260 to 370. It's a pretty
+2870.32s: significant change.
+2872.62s: Stops tend to cluster.
+2874.52s: That's because vol clusters. That's
+2876.72s: because when the market's going down,
+2878.52s: the tends to happen at once, then things
+2881.82s: abate and chill out, but market
+2884.42s: clusters.
+2885.92s: And there's an entire other part of this
+2888.52s: equation, which is gaps. How do we deal
+2890.42s: with gaps?
+2892.32s: Gaps are a super important part of the
+2895.82s: market. A lot of the market moves when
+2898.02s: the market's closed. So, this is an
+2900.92s: honorary mention as something if you're
+2903.62s: trading using stops, stops limits,
+2905.92s: trailing stops, all that kind of stuff,
+2907.52s: you have to think about gaps
+2909.72s: and how exposed you are to gaps because
+2912.82s: the more exposed, the more conservative
+2915.02s: and thoughtful you have to be around
+2916.32s: managing those. So, let's say if you're
+2918.22s: trading a 0 DTE strategy, you don't care
+2920.32s: about gaps. They don't matter to you. If
+2922.12s: you're trading 1 DTE plus, they do
+2923.92s: matter to you. If you're trading things
+2925.32s: that happen over the weekend, you care
+2927.42s: even more, so on.
+2930.42s: All right.
+2932.72s: We can model the stop
+2935.72s: a few different ways. We can say first,
+2937.72s: we get filled at the mid.
+2940.22s: That's our initial guess. We just get
+2942.22s: filled at the mid. And it's a reasonable
+2944.82s: starting point, but it's not reality.
+2948.12s: Then we have a little bit more of like a
+2949.92s: realistic guess, which is an event
+2953.02s: weighted mean.
+2955.32s: It's using the data that we had before.
+2957.52s: We're saying how often does the market
+2959.22s: freak out? What does that do to bid ask
+2961.92s: spreads? And combining all of that to
+2964.92s: have a pretty good guess on where your
+2966.92s: stops are.
+2968.22s: And I want to show you the difference in
+2971.02s: these, which is super important.
+2973.72s: If you look at just zero DTE, a 20 delta
+2977.22s: put,
+2978.22s: it goes from 12 to 19, right? So this is
+2981.22s: the actual slippage
+2982.92s: per the stop.
+2984.62s: So you have this huge change as we go
+2988.32s: from we're just transacting at the mid
+2990.82s: to we have the blend to a more
+2993.42s: conservative metric. A more conservative
+2995.72s: metric can be
+2997.22s: taking the blended that we have
+3000.02s: at the 90th percentile and a stress
+3003.42s: mean.
+3004.52s: So what that means is I'm taking this,
+3007.32s: the blend that represents history,
+3010.42s: and then I'm going to stress it a little
+3011.72s: bit.
+3012.52s: I'm going to stress it because I think
+3015.52s: the market going forward might have some
+3019.52s: more movement
+3021.72s: that otherwise I'm not accounting for
+3023.82s: right now. So it gives you a bit of a
+3026.22s: planning factor. And again, if your edge
+3029.02s: holds as you go through this, then you'd
+3031.52s: probably just be delightfully surprised
+3033.22s: if it comes out cheaper. But if your
+3035.92s: edge effectively goes away from this,
+3038.42s: which very frequently it will, it means
+3040.62s: that you're trading something that's a
+3041.72s: little bit more cost sensitive, which is
+3043.42s: normal. That doesn't mean it's bad. Very
+3045.72s: frequently, again, these more systematic
+3047.52s: strategies, they're trading really small
+3049.22s: edges where cost matters a lot.
+3051.32s: So these are just a couple different
+3052.42s: ways you can think about doing that.
+3054.62s: And I realize I have to hop off in 5
+3056.22s: minutes. So I'm going to
+3060.52s: here, I want to talk TNS.
+3062.72s: So,
+3063.62s: TNS is important because TNS gives a
+3067.82s: little bit of context
+3070.62s: on
+3072.03s: what actually is happening in the market
+3074.72s: versus the mid.
+3076.43s: And it gives us that context in pretty
+3079.03s: high fidelity over time,
+3081.53s: which is why it's useful. So, for
+3083.12s: example,
+3084.32s: just showing you this block here.
+3086.93s: So, this is at 6 seconds .375
+3090.72s: 6 seconds .379903.
+3093.82s: And I just want you to look at the price
+3095.43s: versus mid.
+3096.72s: It's $20 over. So, this is 20 cents, 20
+3099.93s: cents, 20 cents, then 10 cents,
+3102.32s: right?
+3103.22s: This
+3104.62s: is a massive change within the same
+3107.12s: second.
+3108.62s: So, the good part of using bid ask
+3111.43s: spread and then time and sales
+3113.82s: is we can get some actual fidelity
+3116.93s: on
+3118.03s: what the market is doing to come up with
+3120.12s: better estimates to help us understand
+3122.72s: how much this thing can change and how
+3124.72s: frequently and how fast. If we look at
+3127.32s: the the range, we go from plus 20 to
+3130.22s: minus 20
+3131.72s: over the course of like 4 minutes.
+3134.32s: And this isn't even when the market was
+3136.22s: crazy.
+3137.62s: So, and this is at one strike, by the
+3139.72s: way.
+3140.72s: This also does not take into account
+3144.43s: spreads.
+3145.82s: Spreads make all this worse.
+3147.82s: As soon as you're trading a multi-leg
+3149.72s: book, all of this gets worse. This is
+3152.22s: showing you single legs.
+3154.62s: So, you can look at actual spread
+3156.72s: submissions in TNS. That's another data
+3159.22s: point that is available depending on,
+3161.53s: you know, your data provider to come up
+3163.72s: a little bit closer still.
+3165.93s: All right.
+3166.82s: I don't have time to get through the
+3168.43s: rest. So, what I'll do is I'll earmark
+3171.22s: it here. And then for the pro members,
+3173.62s: cuz there was a pro member that asked a
+3174.72s: question, on Thursday we'll pick it back
+3177.43s: up from here.
+3179.03s: But it also gives you guys a little bit
+3180.62s: of time to digest if you have any
+3182.12s: specific questions about what we went
+3183.53s: through and stuff here. Beautiful.
+3184.93s: That's We would love to see it.
+3187.03s: So, I hope everybody enjoys your
+3190.23s: weekend. Pro-members, I'll see you
+3191.93s: tomorrow for market prep. Be an outlier.
+3195.23s: See you guys later.

@@ -1,0 +1,596 @@
+[
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "I >> Here we go. Here we go. And camera on. There we go. What's up, Happy Saturday. The last two days have felt like Sunday in a row, so it's kind of weird. It's like multiple multiple Sundays successively. Today I don't know what today has felt like. I don't know how you guys feel, but for me it's a little bit all over the place. Yo, what's up, Robert? Good to see you, man. So today will be a little bit of a conversation from something I picked up from a member in the Discord. Let me find Here we go. So there's a few pieces to this. Maybe I'll show you them in order. So we got this. Right. Okay. All right. Okay. I never know if you guys want your names included in these or not, so it's sometimes I'll put them out. But so this one is a good question though. And the question that we're going to take a look at and spend a little time exploring is I'm just going to read it. Says any chance you could take a peek at something? It says the index 1 DTE put spread. So it's a strategy that they built. There's, you know, specific rules and stuff built around it. This isn't getting into that that layer of detail. We're just keeping it slightly higher level.",
+    "start_timestamp_seconds": 101.1,
+    "end_timestamp_seconds": 771.3,
+    "start_timestamp": "01:41",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=101",
+    "chunk_index": 0,
+    "word_count": 231,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "spread. So it's a strategy that they built. There's, you know, specific rules and stuff built around it. This isn't getting into that that layer of detail. We're just keeping it slightly higher level. I also realized that this actually cuts off a decent bit of the screen. I think I need to Interesting. One second. Let me resize this. Ever since I put the new monitor in, I haven't like fully [snorts] dialed in the sizing. I guess it's just this, hey? I guess that's it. Okay. Did I get the whole thing now? It does. Perfect. Okay. For whatever reason, we just get to have a little bit of a black bar at the bottom now. Whatever. So it's it says I cut my variance a lot by implementing a stop loss rule. So one of the things to talk about very quickly is some of the utility of management with different strategies. And a lot of times you can find things that look really really good, especially when it comes to stops, especially when it comes to shorter term trades. It's very normal. So that is a very smart thread to pull on because it will look good. What you will find and what we're going to talk about today is a little bit of a clash behind theoretical and practical. That's really what today is about.",
+    "start_timestamp_seconds": 759.7,
+    "end_timestamp_seconds": 851.8,
+    "start_timestamp": "12:39",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=759",
+    "chunk_index": 1,
+    "word_count": 230,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "thread to pull on because it will look good. What you will find and what we're going to talk about today is a little bit of a clash behind theoretical and practical. That's really what today is about. There's a lot of stuff that theoretically can help us. And a lot of times for strategies like they're looking at, it is completely expected, at least in my view, that stops should help it. Stops should absolutely help the strategy. And the way to think about a stop is it's a it's a free [snorts] vertical. That's what a stop is. If you wanted to sell a put, for example, and you wanted to guarantee for your put that you can't lose more than a certain amount of money. The only way you can guarantee that is by buying the wing. That's it. It's the only thing you can do. And a lot of times if we're selling a put in an index, we don't necessarily want to buy the wing. And it's because it's expensive. It's the reason why we're selling the [ __ ] put in the first place. So we're kind of like fighting our position. Again, that's not to say that there's not a use case for it. Certainly is. But that's the scenario. So then we have this alluring thing called a stop. And stops come in different flavors. I",
+    "start_timestamp_seconds": 838.5,
+    "end_timestamp_seconds": 924.2,
+    "start_timestamp": "13:58",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=838",
+    "chunk_index": 2,
+    "word_count": 234,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "Again, that's not to say that there's not a use case for it. Certainly is. But that's the scenario. So then we have this alluring thing called a stop. And stops come in different flavors. I think I have a video on the channel. It's probably pretty old at this point that goes through different order types. And stops have different kinds, right? Really common ones would be stop limit, stop market. There's again trailing stop. There's you know different permutations that bolt onto it. But at the bottom level we have a stop. And a stop essentially says if something hits a certain price, I want to get out. Or technically you could set it for entry orders as well, but normally speaking when we're talking about stops, we're talking in the context of closing a position. Okay. So the landscape for an options trader is we would love to be able sell undefined risk, sell a put, and not have to spread that risk off. Because in the long run, historically speaking, you do a lot better. The downside is every once in a while you're going to experience bumpy path that's going to hurt and it's going to not be super fun. That leads to looking for alternatives. You'll probably look at modeling something like verticals and you'll say, well well damn, that effectively massively cuts my overall profitability way more than I want. I'm not super interested in that. So",
+    "start_timestamp_seconds": 912.0,
+    "end_timestamp_seconds": 1016.7,
+    "start_timestamp": "15:12",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=912",
+    "chunk_index": 3,
+    "word_count": 244,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "That leads to looking for alternatives. You'll probably look at modeling something like verticals and you'll say, well well damn, that effectively massively cuts my overall profitability way more than I want. I'm not super interested in that. So you're now stuck between the rock and the hard place. Then enters another seemingly very attractive tool. I'll just use a stock. I don't have to buy the wing to give me a relative certain opportunity to get out. So I kind of get most of my cake and I get to eat most of my cake. I say most because from a practitioner lens, as many of you will know at this point, there are some gimmies and gotchas with this kind of thing. And we're going to talk about a couple of those really quick. I realize I need to move you guys over. I need you guys to move you guys over to my main screen so I could draw a little bit, so I can, you know, spread my wings, spread my wings and draw a bit. The drawing, you know, I'm I'm not an artist as you guys may or may not have guessed. I mean that actually probably will come as a massive surprise to you and I I don't blame you guys because obviously my my artist skills are something to be envious of. But we will explore them together. Oh, where the [ __ ] [ __ ] moved.",
+    "start_timestamp_seconds": 998.1,
+    "end_timestamp_seconds": 1099.4,
+    "start_timestamp": "16:38",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=998",
+    "chunk_index": 4,
+    "word_count": 246,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "massive surprise to you and I I don't blame you guys because obviously my my artist skills are something to be envious of. But we will explore them together. Oh, where the [ __ ] [ __ ] moved. [ __ ] moved here. I don't like it when [ __ ] moves. What the [ __ ] My little bar at the bottom's moving all over the place. So, let's begin. If I sell a put, oh [ __ ] that's not right. Pretend this is flat. Slope zero, this is flat. This is your short put. You look at the short put and you're like, ah, this side, I don't love this. I don't love the idea of collecting 50 cents and having the risk of losing 5K down here. I'm not really stoked on that proposition. So I don't want that. So then I'll look at buying the wing. So if we now buy the long put and create a short put spread, all of a sudden your 50 cents becomes 20 cents. And you're like, well, [ __ ] I don't really like that either. I much prefer collecting most, if not all of this. So then instead of having this, we can set a stop. Now your stops again come in a couple primary flavors. The only one that really matters is a stop market. There is a place for a stop limit, but they're fake.",
+    "start_timestamp_seconds": 1080.4,
+    "end_timestamp_seconds": 1183.6,
+    "start_timestamp": "18:00",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1080",
+    "chunk_index": 5,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "So then instead of having this, we can set a stop. Now your stops again come in a couple primary flavors. The only one that really matters is a stop market. There is a place for a stop limit, but they're fake. Here's what I mean by that. Generally speaking, if we enter a stop market, that simply means if something is hit. So again, going back to that put example, and we're saying our zero line is here. What we're saying is if, let's say, the spot price, the trigger goes, we get in at 100, if the spot price hits 95 in the underlying, I want to get out. And I want to get out wherever that is. So you could set triggers based on the underlying. You could set triggers based on technical analysis. You can set triggers based on option value. All of it, again, depends on your broker and what they allow you to do, but there there are no rules. The stop can be based on essentially anything. If you're in different kinds of brokerage accounts with different permissions, you could even set it on like portfolio level metrics. It changes a lot. But this essentially says if we trade at this price, I want to sell my position the next opportunity. I don't care what it is. That's a stop market. Then there's a stop limit. So, a stop",
+    "start_timestamp_seconds": 1166.5,
+    "end_timestamp_seconds": 1258.9,
+    "start_timestamp": "19:26",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1166",
+    "chunk_index": 6,
+    "word_count": 236,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "But this essentially says if we trade at this price, I want to sell my position the next opportunity. I don't care what it is. That's a stop market. Then there's a stop limit. So, a stop limit says let's use the stop market. Let's say that we got in for 50 cents and we get triggered at that 95 handle and your option at this point, let's say it's trading for a dollar 10. That means if our bid ask spread right now, let's say that the the bid ask spread is 80 cents by 1 10 and let's say that you have to buy your put back. It's a short put. This is where you're going to be. You're going to be at the offer. You're going to transact right there. And you'll look at that and you'll say, well, damn, that's, you know, not towards the mid, which is what I'm used to transacting at. That kind of sucks. And that's how it goes. That's a stop market. You're not going to play the bid ask spread. You're going to get out at the next available price. You're not going to [ __ ] with the market. There's slippage that happens here that you otherwise could have saved. What's the benefit? Immediacy. That leads to what the stop limit is. Let's say same exact scenario, but instead you put in a limit.",
+    "start_timestamp_seconds": 1246.51,
+    "end_timestamp_seconds": 1325.9,
+    "start_timestamp": "20:46",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1246",
+    "chunk_index": 7,
+    "word_count": 235,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "There's slippage that happens here that you otherwise could have saved. What's the benefit? Immediacy. That leads to what the stop limit is. Let's say same exact scenario, but instead you put in a limit. So, you say if we hit 95, I want to get out, but I'm not willing to pay more than a dollar five. That's the most I'll pay to get out. So, this scenario above happens and the market is 80 by let's say it just shoots way out and now it's at like 125. Unless there's somebody willing to trade with you in the middle of the market here, you have no counterparty, so your order does not get filled. What's the risk? The risk is what if it keeps moving against you? So you originally triggered at 95. Now it's at 90 and your option instead of only being at 195 on the ask is now at let's call it $2 and you're still not filled. And it goes down to 85 and so on. That's the risk you run. This is bargain buying. This is where I'm saying I I want a pretty much best scenario. I want to be able to get out of this thing and I'm willing to sacrifice a little bit of immediacy so that I can save a little bit of money. And it's again, I'm not [ __ ] on stop limits.",
+    "start_timestamp_seconds": 1313.51,
+    "end_timestamp_seconds": 1403.01,
+    "start_timestamp": "21:53",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1313",
+    "chunk_index": 8,
+    "word_count": 236,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "thing and I'm willing to sacrifice a little bit of immediacy so that I can save a little bit of money. And it's again, I'm not [ __ ] on stop limits. I use them from time to time. There is a time in place. The main time in place for a stop limit is if you can afford it. So let's say that I am holding shares that are in profit and I want to be able to sell my shares. Let's say that I want to share my sell my shares at 100 bucks and the market right now is at 98. And I put in a stop limit. I say if the market trips 100 bucks, I want you to submit a stop limit for 100 bucks. That means if it trips 100 bucks and then it runs right back down, I won't get filled. And in that scenario, I don't care because for whatever reason in that specific scenario, I want to be out at 100 bucks. So that's fine. It did what it's supposed to do. It's a way essentially like a sell stop. That's all that is. But the risk that you run is if you're using it for risk management. So if we go back to the question at hand here, they're saying that they cut variance a lot by implementing a stop loss. To me, that's always a red flag. That",
+    "start_timestamp_seconds": 1390.81,
+    "end_timestamp_seconds": 1464.51,
+    "start_timestamp": "23:10",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1390",
+    "chunk_index": 9,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "it for risk management. So if we go back to the question at hand here, they're saying that they cut variance a lot by implementing a stop loss. To me, that's always a red flag. That doesn't mean it can't be done, but I know all of the Gremlins that are happening inside of this very small statement that otherwise seems very logical, thoughtful, reasonable. The risk we run here is that we're using these stops as an actual management protocol. That means we don't get the benefit of a stop limit. The reason why is if we're saying it's to cut variance, it's to cut things and overall volatility, that means when we need to get out, we have to get out. We can't have this scenario where when I'm testing everything, I'm modeling my average fill, and let's say my average fill is whatever, but then I find myself in this scenario down here where I needed to be filled way up here, but I'm still not filled and it's still going against me and I'm not spread off. It can't happen. Now, there is a middle ground. The middle ground here is let's say that you're trading a combination of these. It's not either or, sometimes it's both and. Let's say you have the short put, you have the long put wing, let's say you're just using it for margin management, right? If you have the short put spread, you",
+    "start_timestamp_seconds": 1453.81,
+    "end_timestamp_seconds": 1539.81,
+    "start_timestamp": "24:13",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1453",
+    "chunk_index": 10,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "It's not either or, sometimes it's both and. Let's say you have the short put, you have the long put wing, let's say you're just using it for margin management, right? If you have the short put spread, you know what your worst case scenario is because it's defined. So then if you throw a stop on top of this, guess what that means. You can run a stop market because guess what, you quite literally have a built-in stop limit. It can't go past this. You have a defined worst case scenario. Again, there's a lot of Gremlins that happen with this. It's now you're still giving up the same money and you have to deal with some of these liquidity factors. We're going to go much deeper into detail on this, but I'm giving you hopefully a quick primer so that we're on the same page as we do this. And before I click in and I start showing you some actual data and whatnot, are there any questions on this? And again, don't be bashful. If there's something here that you're uncertain of, that you want to touch on, perfect time. Yeah, what's up, Reese? that we're making with respect to a strategy. And because of availability bias, we're creating a synthetic data set. Not the end of the world. It can be done, but this is in no way what I would use",
+    "start_timestamp_seconds": 1531.41,
+    "end_timestamp_seconds": 1666.01,
+    "start_timestamp": "25:31",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1531",
+    "chunk_index": 11,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "that we're making with respect to a strategy. And because of availability bias, we're creating a synthetic data set. Not the end of the world. It can be done, but this is in no way what I would use to make any strategy decisions. You responsibly can't. And again, that's not to say that they're being irresponsible. They're just new. They're learning. I'm saying, you know, as a tenured trader, you can't responsibly do this. What we're saying is I have this thing that's built and defined and it does what I think it does, right? Based on my research. Because of data availability and convenience, I'm using this other route to model potentially massively altering decision points around the strategy. It's immediate no go. We don't get to do that. That's not a choice. The only choice here with respect to this is if you want to do this and you don't want to get the data, you do one of two things. One of them is what they did, right? You come up with the best synthetic that you can and you accept the fact that this is probably not going to look like what you see. That's the reality. It's probably not going to look like what you see. So when we see that I cut my variance by a lot, you probably aren't going to because again, we're creating a branch of assumptions.",
+    "start_timestamp_seconds": 1649.31,
+    "end_timestamp_seconds": 1744.51,
+    "start_timestamp": "27:29",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1649",
+    "chunk_index": 12,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "That's the reality. It's probably not going to look like what you see. So when we see that I cut my variance by a lot, you probably aren't going to because again, we're creating a branch of assumptions. The more assumptions and the more weaknesses that we put into the system, the more susceptible we become to error, just [ __ ] going wrong from all different kinds of places. So this is fine to start with. This is fine for brainstorming. This is fine for a lot of things. This is not fine for production. The second thing that you could do here is you could say, well, I don't want to buy the data. I get it. Data is expensive. I'm I'm right there with you. So then you have to track live. The problem is is you can't paper trade it live because, as most of you know who have paper traded, you're going to get fake fills. So then the only thing you could do is create either a minimal viable product, so trading it in one lots to collect data so that you can build as good of a guess as you can, but there's a massive limitation with that, which is it just it's whatever your window is, how long you happen to do that for and what you happen to get from it. You miss a lot of information.",
+    "start_timestamp_seconds": 1730.51,
+    "end_timestamp_seconds": 1806.31,
+    "start_timestamp": "28:50",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1730",
+    "chunk_index": 13,
+    "word_count": 236,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "guess as you can, but there's a massive limitation with that, which is it just it's whatever your window is, how long you happen to do that for and what you happen to get from it. You miss a lot of information. The other thing you could do is just siphon from the market, use your broker API, whatever they give to you, and build a real-time library of time and sales. Time and sales isn't perfect and you'll see why I have some of it in the deck I'm going to show you guys in a minute, but what I'm trying to show you is an order of operations on all the different ways we can approach this problem set. The right way is simple. The right way is get the data. That's the right way. Right from the jump, get actual time and sales data, as much of it as you can, so that you can model things. That's the right thing. From there, we have these different offshoots that help us further getting the information that we want, again, based on various constraints. So to summarize this first part, I would be highly dubious of anything that is massively changed by stops. Period. The reason why I would be massively dubious of that will become very apparent in a little bit. The rest of it is the result was favorable even when I penalized the stop loss in a few ways.",
+    "start_timestamp_seconds": 1796.51,
+    "end_timestamp_seconds": 1875.21,
+    "start_timestamp": "29:56",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1796",
+    "chunk_index": 14,
+    "word_count": 244,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "Period. The reason why I would be massively dubious of that will become very apparent in a little bit. The rest of it is the result was favorable even when I penalized the stop loss in a few ways. So they crossed the full spread to close. This itself is a fantastic way to try and manage this. It's a fantastic way. The problem is the spread that you're quoting for yourself might not be the market spread. Remember, the spread that we're quoting is based on a BSM model that we built and we're using interpolated vols in order to price everything out. That's not what the market is. So we're going to be seeing phantom spreads. Again, this is completely the right thing to do given this scenario. It's about as good as you can go. The other thing here is when we look at the spread, what I would do is focus less on what the nominal spread is at that time and the trend of the spread changes. Let's say the bid ask spread is a dime or let's just call it half a percent, whatever. I'm just picking random numbers. Let's say it's a dime and then it goes to 12 cents and then it goes to 14 cents and so on. You can chart the change of that bid ask spread and use that as an underlying assumption on how far does it tend to ramp before",
+    "start_timestamp_seconds": 1863.31,
+    "end_timestamp_seconds": 1952.41,
+    "start_timestamp": "31:03",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1863",
+    "chunk_index": 15,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "and then it goes to 12 cents and then it goes to 14 cents and so on. You can chart the change of that bid ask spread and use that as an underlying assumption on how far does it tend to ramp before it slows down. Again, this is all using modeled stuff. I want to a step back really quick and highlight something. What we're talking about now is the nitty-gritty. This is the unsexy, detailed research part of trading that has a big impact on things. So if you're relatively new to options and what not and you're listening to this and you're like what the actual [ __ ] is going on, that's okay. Just listen. Just just let it wash over you. A lot of the stuff that you're going to come across when you first trading is going to be completely random. You just want to let your brain soak it up. Doesn't have to make sense. Literally just let your brain soak it up. Don't worry about actioning on it. But this is the stuff that over time becomes kind of important. So the summary there is just don't get overwhelmed by what we're talking about. This is again just to get into the weeds on a specific thing. So that's the crossing full spread. Next part, modeling a few percent slippage when the stop fires.",
+    "start_timestamp_seconds": 1939.81,
+    "end_timestamp_seconds": 2017.11,
+    "start_timestamp": "32:19",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=1939",
+    "chunk_index": 16,
+    "word_count": 232,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "overwhelmed by what we're talking about. This is again just to get into the weeds on a specific thing. So that's the crossing full spread. Next part, modeling a few percent slippage when the stop fires. So this I would want to know where do we get this from? Are we just guessing what we think the percent slippages that we're layering on or is that based on something like I just described that we're tracking the rate of change and then we're making an assumption. Let's say that it's changing by 2 cents on this starting off at a dime and [clears throat] I'm assuming by the time that I get in it's going to change by another 4 cents or again the smarter thing to do here would be percentages, but just throwing numbers out. And then the three, modeling different levels of IV calibration that basically took each symbol's spot vol correlation and doubled the vol beta as spot fell minute by minute intraday. Even with a doubled vol beta stop losses still improved sharp meaningfully while only hurting CAGR a few points. That's a good thing. This is a good thing because what this is saying is there's a penalty in terms of compound annual growth rate. That's fantastic to see. That means that we're probably going down the right path logically. The the relationship between how much sharp changes and CAGR changes is what's more interesting to me.",
+    "start_timestamp_seconds": 2004.81,
+    "end_timestamp_seconds": 2095.01,
+    "start_timestamp": "33:24",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2004",
+    "chunk_index": 17,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "compound annual growth rate. That's fantastic to see. That means that we're probably going down the right path logically. The the relationship between how much sharp changes and CAGR changes is what's more interesting to me. And the other thing more importantly than this, I wouldn't use sharp at all. Sharp doesn't matter to me. Remember sharp is total P&L volatility. So let's say that my upside extreme is up here, my downside extreme is down here. I can decrease my sharp by keeping the downside extreme as far as it is and pulling the upside extreme down. My sharp is lower now. That's not a better result for me as a trader. So with this you can use other drawdown oriented metrics that probably be a little bit more useful. And then the last part, this is the most important part. It says I really would love to confirm this on live quotes. Is there any way I could shoot a trade outline and take a look at historical intraday quotes? And the the answer to that for me almost always is absolutely. I'm happy to do stuff like that. There's a problem though. The problem is even if I do this, you don't get the right answer. The right answer is not here. And that is the annoying part. The answer requires a little bit more modeling. And let's talk about how we get there.",
+    "start_timestamp_seconds": 2081.41,
+    "end_timestamp_seconds": 2168.71,
+    "start_timestamp": "34:41",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2081",
+    "chunk_index": 18,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "don't get the right answer. The right answer is not here. And that is the annoying part. The answer requires a little bit more modeling. And let's talk about how we get there. So overall we have a perceptive trader that's trying to solve an important problem. And they found a very reasonable way to start solving it. Let's take that a little bit further and use it as a learning point for everybody because again this is quite useful. So we already talked about what a stop is. This is using just a put. This is actually using real market data from 30 no This is a 30 Nov. expiry. This was on 27 Nov. And this is showing the MBBO. So what I'm showing you here is just what this prospectively looks like for this put. So this is when we're selling a 70-75 put. We start off here. Then it starts rallying up above. And then we have this weird thing right here. The weird thing that you see is that another Gremlin with this kind of stuff devils in the details with trading. And if you're trading really systematic style strategies, this is where the money is made or not. This isn't really that important, by the way. If you're trading some sort of really aggressive breakout strategy, that kind of [ __ ] it changes what matters. But when we're in the more grindy style",
+    "start_timestamp_seconds": 2156.31,
+    "end_timestamp_seconds": 2256.52,
+    "start_timestamp": "35:56",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2156",
+    "chunk_index": 19,
+    "word_count": 240,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "money is made or not. This isn't really that important, by the way. If you're trading some sort of really aggressive breakout strategy, that kind of [ __ ] it changes what matters. But when we're in the more grindy style world and sphere, this stuff matters a whole lot. So what's happening is I'm showing you a specific example where there is a a stop at the 15 15 handle. So I'm simply saying if this thing hits 15, get me out. The issue is that we actually hit the stop. We hit the stop based at the ask. The mid price is still below the stop. Weird. So it's another small detail that you need to make sure you're very explicit when you're using any kind of stop is what is the trigger. In this case, this is using an option value, which by the way, there's a massive risk with doing that. If I was using option values, which I typically wouldn't, but I understand there's a there's a time and place for it, you just have to be so careful because remember, option values can be blown out even though the market might be somewhere happily towards the middle, it can get blown out for a million different reasons and you can have these phantom fills, phantom quotes that aren't actually real. It's a smaller subset which we'll talk about in a minute. But we have this weird thing where",
+    "start_timestamp_seconds": 2247.02,
+    "end_timestamp_seconds": 2334.12,
+    "start_timestamp": "37:27",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2247",
+    "chunk_index": 20,
+    "word_count": 244,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "million different reasons and you can have these phantom fills, phantom quotes that aren't actually real. It's a smaller subset which we'll talk about in a minute. But we have this weird thing where we would have been triggered if we were based on the ask. If we were based on the mid, not yet. We would have been completely out of it. Then we finally get triggered here. So the trigger happened at 9:38 38. The mid was 15.90 and it got filled at the ask at 16. Like I was explaining, this is for a stop market. If this was a stop limit and let's say that your trigger was at 15 and you had a limit of 15.5 you're still in it. You're still in it even though it's over $17 now. It's moved massively against you because it never came into range. So if you have a stop limit, you're still in the thing. That's why stop limits are really dangerous. Okay. So then we have what happens during stressful periods. This is an illustration. This is not real market data that I'm showing you here. This is um to give you again context. A stop market after it's triggered it's looking to transact at the bid or offer depending on what side of the trade that you're on. The issue with this is that if markets start moving more or for example, if markets start getting",
+    "start_timestamp_seconds": 2323.12,
+    "end_timestamp_seconds": 2415.62,
+    "start_timestamp": "38:43",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2323",
+    "chunk_index": 21,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "after it's triggered it's looking to transact at the bid or offer depending on what side of the trade that you're on. The issue with this is that if markets start moving more or for example, if markets start getting a little bit more expensive or if volatility is expanding, as all of those different factors are happening the spot that your order is sent at isn't inherently where you're going to get filled at. So this is just an example where you were trying to get out at two times a $5 credit at 10 bucks and you end up getting out at 11.40. It's like very realistic. That's a very very realistic scenario overall. And it's one to be aware of. But this is again, not a reason not to use them. It's a reason to be aware of them and how to manage it, which we'll talk a little bit about. So then we have the more important question, which is we know if the market is chill, markets are pretty liquid, bid ask spreads are pretty good. So there's not necessarily like this massive issue that we're going to run into. So what ends up happening? What is when when is it a problem? The problem is what you see here. So we can look at periods where a market is in stress. And it's somewhere in the range that you see here.",
+    "start_timestamp_seconds": 2399.12,
+    "end_timestamp_seconds": 2489.72,
+    "start_timestamp": "39:59",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2399",
+    "chunk_index": 22,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "What is when when is it a problem? The problem is what you see here. So we can look at periods where a market is in stress. And it's somewhere in the range that you see here. So I looked at 51,000 SPX 15 minute slots from 18 to 26. And I bucketed it. So VIX greater than 20 is 32 % VIX greater than 25 15 VIX greater than 30 and so on and so forth. You can see all the metrics here. And one of the funny things, by the way, is before I started this research, one of the things that I talked to you guys about is the importance of guessing. And I had it track my guess. My guess was about 15 % of the time was a straight guess. I would my I myself, if I had no data and I needed to model this, I would model it as 85 % of the time. It's probably pretty good. And then 15 % of the time it's kind of not good. And that lines up directly with VIX greater than 25. Pure happenstance. The interesting factor there isn't oh, Eric's awesome. That's not it at all. That's actually the power of just observation over time and your ability to create this intuition based on [ __ ] you've seen. It's not based on guessing. It's based on actual stuff over time.",
+    "start_timestamp_seconds": 2471.12,
+    "end_timestamp_seconds": 2563.22,
+    "start_timestamp": "41:11",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2471",
+    "chunk_index": 23,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "That's not it at all. That's actually the power of just observation over time and your ability to create this intuition based on [ __ ] you've seen. It's not based on guessing. It's based on actual stuff over time. And by the way, I'm wrong all the time. Again, this isn't like a victory lap. I'm just giving you an an of the importance of doing this. The importance is give yourself an opportunity to guess at things. And then if you're really way off, the response normally is really cool. The response typically is, oh [ __ ] that's way different than I thought. Why? And then when you answer that why, you are quite literally recalibrating recalibrating your market calibration and you get closer and closer to what things typically look like. So fun fun thing to do. So the split here is really important. And it's because if we were to trade this strategy and we were to make a guess, have an assumption on I need to model these fills. And I don't want to just model an average. If I model a bland blank average, it's an okay starting point, but it's going to be really low fidelity because here's what happens with that. This is going to be with a with a mouse. So let's see how this goes. Let's say that you're you're running your bid, oh my god, and ask.",
+    "start_timestamp_seconds": 2548.52,
+    "end_timestamp_seconds": 2640.12,
+    "start_timestamp": "42:28",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2548",
+    "chunk_index": 24,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "because here's what happens with that. This is going to be with a with a mouse. So let's see how this goes. Let's say that you're you're running your bid, oh my god, and ask. And you're modeling your average fill. And you know that the perfect mid is here. That's a good line. And let's say that you sold, so we're going to focus on we're going to be exiting at the ask. So you know that you're not going to be right here at the mid. So then you might say, well, you know, most of the time I'm going to be pretty close to it. So maybe I'm here on average. And you penalize yourself a small distance from the mid to the offer. And you say this is where I'm probably going to be most of the time. This might not be wrong. The issue is severity. When markets are really stressed and the bid ask spread goes from, you know, the colloquial distance that you see there to this, this becomes a massive problem that can skew things tremendously. And it also depends on the rules of your strategy. Let's say the rules of your strategy, when the market is more calm, you're selling VIX, you're not collecting as much money in this period. So let's say it sizes you down. Let's say you're trading five lots here. And then when the market the let's just",
+    "start_timestamp_seconds": 2630.02,
+    "end_timestamp_seconds": 2717.52,
+    "start_timestamp": "43:50",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2630",
+    "chunk_index": 25,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "strategy, when the market is more calm, you're selling VIX, you're not collecting as much money in this period. So let's say it sizes you down. Let's say you're trading five lots here. And then when the market the let's just say you're going off of premiums and premiums are going to be way higher when VIX is up here. And let's say now you're trading 15 lots. They don't have the same impact. So again, I want to be very clear. We're in the weeds right now. We are in the trenches looking at a very, very, very, very small specific problem. This is after we have something that we think has edge and we're looking at all the operational details that go into taking this thing and turning it into something we can trust, scale, build over time. I'm just reminding you guys of this. You do not have to master this level of detail early on. This is actually a bad place to spend a bunch of your time. Focus on edge first. But we have it, so here we are. So this is why coming up with this is important because it now tells us how much we need to penalize when and what does that actually cost us over the long run. So we can say in 85% of the time this is what my average fill would be. In 15% of",
+    "start_timestamp_seconds": 2706.42,
+    "end_timestamp_seconds": 2782.12,
+    "start_timestamp": "45:06",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2706",
+    "chunk_index": 26,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "how much we need to penalize when and what does that actually cost us over the long run. So we can say in 85% of the time this is what my average fill would be. In 15% of the time this is what my average fill would be. And then this is the range on that for my own awareness. Okay. Normally speaking, SPX is pretty tight. Like generally speaking, it's pretty solid. So you'll find some standard propensities where, you know, the first part of the day tends to be a little bit less liquid and stuff like that, but otherwise it's pretty liquid. As soon as we start walking into stressed periods, spreads massively change, and it impacts the tail the most. That's what that means. So, when we have our trigger, the trigger is giving you a specific spot that you would be transacting at. But the problem with that is that there can be huge deviations off of those based on what the current market conditions are. So, this is just showing us a little bit of context on what these different ranges can look like and what the stops can look like at different tenors. And again, it's a it's a big difference, right? So, we're talking like 1 DTE, we go from 260 to 370. It's a pretty significant change. Stops tend to cluster. That's because vol clusters. That's because when the market's going down,",
+    "start_timestamp_seconds": 2769.82,
+    "end_timestamp_seconds": 2876.72,
+    "start_timestamp": "46:09",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2769",
+    "chunk_index": 27,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "right? So, we're talking like 1 DTE, we go from 260 to 370. It's a pretty significant change. Stops tend to cluster. That's because vol clusters. That's because when the market's going down, the tends to happen at once, then things abate and chill out, but market clusters. And there's an entire other part of this equation, which is gaps. How do we deal with gaps? Gaps are a super important part of the market. A lot of the market moves when the market's closed. So, this is an honorary mention as something if you're trading using stops, stops limits, trailing stops, all that kind of stuff, you have to think about gaps and how exposed you are to gaps because the more exposed, the more conservative and thoughtful you have to be around managing those. So, let's say if you're trading a 0 DTE strategy, you don't care about gaps. They don't matter to you. If you're trading 1 DTE plus, they do matter to you. If you're trading things that happen over the weekend, you care even more, so on. All right. We can model the stop a few different ways. We can say first, we get filled at the mid. That's our initial guess. We just get filled at the mid. And it's a reasonable starting point, but it's not reality. Then we have a little bit more of like a",
+    "start_timestamp_seconds": 2864.12,
+    "end_timestamp_seconds": 2948.12,
+    "start_timestamp": "47:44",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2864",
+    "chunk_index": 28,
+    "word_count": 234,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "we get filled at the mid. That's our initial guess. We just get filled at the mid. And it's a reasonable starting point, but it's not reality. Then we have a little bit more of like a realistic guess, which is an event weighted mean. It's using the data that we had before. We're saying how often does the market freak out? What does that do to bid ask spreads? And combining all of that to have a pretty good guess on where your stops are. And I want to show you the difference in these, which is super important. If you look at just zero DTE, a 20 delta put, it goes from 12 to 19, right? So this is the actual slippage per the stop. So you have this huge change as we go from we're just transacting at the mid to we have the blend to a more conservative metric. A more conservative metric can be taking the blended that we have at the 90th percentile and a stress mean. So what that means is I'm taking this, the blend that represents history, and then I'm going to stress it a little bit. I'm going to stress it because I think the market going forward might have some more movement that otherwise I'm not accounting for right now. So it gives you a bit of a planning factor. And again, if your edge",
+    "start_timestamp_seconds": 2937.72,
+    "end_timestamp_seconds": 3026.22,
+    "start_timestamp": "48:57",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=2937",
+    "chunk_index": 29,
+    "word_count": 236,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "I'm going to stress it because I think the market going forward might have some more movement that otherwise I'm not accounting for right now. So it gives you a bit of a planning factor. And again, if your edge holds as you go through this, then you'd probably just be delightfully surprised if it comes out cheaper. But if your edge effectively goes away from this, which very frequently it will, it means that you're trading something that's a little bit more cost sensitive, which is normal. That doesn't mean it's bad. Very frequently, again, these more systematic strategies, they're trading really small edges where cost matters a lot. So these are just a couple different ways you can think about doing that. And I realize I have to hop off in 5 minutes. So I'm going to here, I want to talk TNS. So, TNS is important because TNS gives a little bit of context on what actually is happening in the market versus the mid. And it gives us that context in pretty high fidelity over time, which is why it's useful. So, for example, just showing you this block here. So, this is at 6 seconds .375 6 seconds .379903. And I just want you to look at the price versus mid. It's $20 over. So, this is 20 cents, 20 cents, 20 cents, then 10 cents, right? This is a massive change within the same second.",
+    "start_timestamp_seconds": 3012.52,
+    "end_timestamp_seconds": 3107.12,
+    "start_timestamp": "50:12",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=3012",
+    "chunk_index": 30,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "And I just want you to look at the price versus mid. It's $20 over. So, this is 20 cents, 20 cents, 20 cents, then 10 cents, right? This is a massive change within the same second. So, the good part of using bid ask spread and then time and sales is we can get some actual fidelity on what the market is doing to come up with better estimates to help us understand how much this thing can change and how frequently and how fast. If we look at the the range, we go from plus 20 to minus 20 over the course of like 4 minutes. And this isn't even when the market was crazy. So, and this is at one strike, by the way. This also does not take into account spreads. Spreads make all this worse. As soon as you're trading a multi-leg book, all of this gets worse. This is showing you single legs. So, you can look at actual spread submissions in TNS. That's another data point that is available depending on, you know, your data provider to come up a little bit closer still. All right. I don't have time to get through the rest. So, what I'll do is I'll earmark it here. And then for the pro members, cuz there was a pro member that asked a question, on Thursday we'll pick it back up from here.",
+    "start_timestamp_seconds": 3093.82,
+    "end_timestamp_seconds": 3177.43,
+    "start_timestamp": "51:33",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=3093",
+    "chunk_index": 31,
+    "word_count": 236,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  },
+  {
+    "video_id": "zE3eL2HaqrA",
+    "title": "Measuring Fills and Slippage in Option Strategy Testing",
+    "text": "rest. So, what I'll do is I'll earmark it here. And then for the pro members, cuz there was a pro member that asked a question, on Thursday we'll pick it back up from here. But it also gives you guys a little bit of time to digest if you have any specific questions about what we went through and stuff here. Beautiful. That's We would love to see it. So, I hope everybody enjoys your weekend. Pro-members, I'll see you tomorrow for market prep. Be an outlier. See you guys later.",
+    "start_timestamp_seconds": 3168.43,
+    "end_timestamp_seconds": 3195.23,
+    "start_timestamp": "52:48",
+    "video_url": "https://www.youtube.com/watch?v=zE3eL2HaqrA",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=zE3eL2HaqrA&t=3168",
+    "chunk_index": 32,
+    "word_count": 92,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T13:30:35Z",
+    "duration": 3199,
+    "related_wiki_pages": [
+      "strategies/defined-risk"
+    ]
+  }
+]

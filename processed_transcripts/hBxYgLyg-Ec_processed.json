@@ -1,0 +1,866 @@
+[
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "What's up, everyone? Welcome to the Options Trench. Today, Chris and I are going to chat a little bit, just a little bit about some volatility stuff. The origin for this actually came from just the market behavior over the last couple weeks when volatility in general gets a little bit distorted, it becomes way more interesting. Just things become lively and there's a lot of curious artifacts that begin to emerge. What was Were there any What was the biggest crisis that you traded through when you were working on the institutional side? >> COVID. >> And what what was that like? >> Uh so [clears throat] the big thing was that markets had gotten liquidity basically completely dried up. Like markets just went super wide and um I remember I I think the best maybe maybe the the example of like uh I won't say what asset it was, but uh I had a large position and I owned a bunch of puts in an asset um and I'll I'll I'll I'll I'll admit that it was an asset that had an inverse correlation with the market. Uh so I owned a bunch of puts on a defensive asset and the defensive asset skyrocketed in price and the puts exploded in value. >> Mm. >> And and the marks and the mark was insane because the market went super wide on those options. So put puts that went up in value, they",
+    "start_timestamp_seconds": 1.6,
+    "end_timestamp_seconds": 113.1,
+    "start_timestamp": "00:01",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1",
+    "chunk_index": 0,
+    "word_count": 244,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "skyrocketed in price and the puts exploded in value. >> Mm. >> And and the marks and the mark was insane because the market went super wide on those options. So put puts that went up in value, they basically had a reverse delta to what you thought that they would when the market skyrocketed up. And because the marks the the market went so wide, the mark on those was like um the mark on those puts was um even higher because the the the market was just not tight at all. So I remember when it happened and I found myself sitting on like a windfall because think about it. Like I'm running generally I'm running a delta neutral book. So here I am. I'm long deltas in the underlying against these long puts that I own and both of them skyrocketed. And so uh so like I was like trying to you know the struggle was like I got to get out I got to I got to I want to I want to I got to need to monetize these puts, right? Like so cuz the underlying is easy, right? Like the underlying like yes, everything got a little less liquid, but the underlying is still like semi like it's still liquid enough to like trade in and out of, but the puts were not. So uh anyway, that was you know probably the one of the",
+    "start_timestamp_seconds": 96.6,
+    "end_timestamp_seconds": 181.69,
+    "start_timestamp": "01:36",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=96",
+    "chunk_index": 1,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "everything got a little less liquid, but the underlying is still like semi like it's still liquid enough to like trade in and out of, but the puts were not. So uh anyway, that was you know probably the one of the craziest things I had sort of ever experienced was um so now I happened to be I mean I was long vol and I was I was long these puts, but you can imagine if somebody in the opposite situation that was short vol, short those puts, I mean you could have been you could have been out of business. >> And [clears throat] that leads to a natural follow-on question though which is how how did you actually get out of there? >> I would non non-stop trying to work work on the screens, trying to pay attention to every little bit of flow that came in that entire region of like not in those it doesn't have to be in those puts specifically, but basically looking for I had all this vol to monetize. So it was like looking for any sort of bids coming across um watching the screens to start to start to see it was like cuz the thing that happens when the markets go wide, you know the the inclination is like where's is real price for this thing? Like, where are people really willing to transact? Like, the market, the bid-ask is going to be wide because nobody's",
+    "start_timestamp_seconds": 170.39,
+    "end_timestamp_seconds": 248.09,
+    "start_timestamp": "02:50",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=170",
+    "chunk_index": 2,
+    "word_count": 247,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "happens when the markets go wide, you know the the inclination is like where's is real price for this thing? Like, where are people really willing to transact? Like, the market, the bid-ask is going to be wide because nobody's going to Nobody wants to post anything kind of tight. So then it becomes like, well, the market's wide. I have You have You Now you're paying attention to like every 10 lot that comes into the market because you're like, okay, like I might I might have a you know, it says in a I was in in a hedge fund, right? So your position could be like 10,000 contracts, but like I'm paying attention to like every 10 lot that trades because you're like, okay, I need to know is there, you know, on this wide market, if is the even the little bits of flow, are they buyers or sellers on this really wide market? And then if there are sellers, let's say, well, what price are those trades clearing for? In other words, like if there's a market maker on the other side of those buying those contracts that are being sold, then I'm like, okay, good, at least I I know where there's some market makers and vol bid is. I mean, you're just trying to figure out like where is the right vol for this thing and you're trying to piece it together from like where contracts",
+    "start_timestamp_seconds": 237.79,
+    "end_timestamp_seconds": 308.69,
+    "start_timestamp": "03:57",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=237",
+    "chunk_index": 3,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "where there's some market makers and vol bid is. I mean, you're just trying to figure out like where is the right vol for this thing and you're trying to piece it together from like where contracts actually trade. You can't just go off the marks. Like mid-market is not a useful sense not a useful barometer of value. >> And then last question, then we'll actually get into the thing. By the way, for those listening, this zero plan to get into this, it just kind of came up as we were talking about vol. What So like how do you actually get out though? Is it you just scoop up what you can when you see it or is there gamesmanship between like how much you show and yeah? >> Yeah, so you can So one thing is like electronically you could run what's called what we or at least we would call it electronic eyes. So >> Okay. >> So for example, you're just your electronic eyes. So first of all, like this gets into like um what you're doing is uh your when you're a market maker or a streamer of options or anything like that, or you're running electronic eyes, you're not setting bids and offers by limits. You're sending them in vol space. So you're saying like I'm a seller of this option uh at whatever, 20% vol, say. Um so",
+    "start_timestamp_seconds": 301.49,
+    "end_timestamp_seconds": 381.6,
+    "start_timestamp": "05:01",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=301",
+    "chunk_index": 4,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "you're not setting bids and offers by limits. You're sending them in vol space. So you're saying like I'm a seller of this option uh at whatever, 20% vol, say. Um so what your machine is doing is it's calculating like okay, based on this underlying price uh let's say you're selling puts. Your machine is saying like based on the bid in the stock I would be because that that I would be willing to sell the put at say $5 based on that bid. If the bid were to go up a little bit in the stock, then I would be willing to sell the put a little bit cheaper. If the bid falls in the stock, then I'm going to be raising my offers. So my put bid ask is moving with the stock price itself. And so you're you're setting you're setting like vol limits on your on your trades, not price limits. And then your your uh machine is doing the the translation. So that was so pretty much you would like set these electronic eyes cuz you don't want to we don't want to display any size cuz I don't want anybody to like >> Right. >> uh I don't want to just give away where I'm actually offered. Um but that said like anybody else that's a close watcher of that market could see that like hey, something traded you know mid market.",
+    "start_timestamp_seconds": 369.19,
+    "end_timestamp_seconds": 450.89,
+    "start_timestamp": "06:09",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=369",
+    "chunk_index": 5,
+    "word_count": 240,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": ">> Right. >> uh I don't want to just give away where I'm actually offered. Um but that said like anybody else that's a close watcher of that market could see that like hey, something traded you know mid market. They might not be able to tell that I was the seller that that I sold like they don't know might not know who like bought and sold or whatever or anything like that, but they saw something traded mid market. So they know that there's somebody out there willing to bid mid and there's somebody out there willing to offer mid. So you're just kind of like piecing piecing it together based upon like where the price where the actual traded prices are, meaning where price of the option trade at, where was the underlying price at the time that the option traded at that price, and how is the bid ask framed in the market as that happens. So, you know, it's completely possible, right? That the market is the market and the option is $5, bid at six, and I'm selling it at I'm willing to sell it at five 5.1. Right? But I might not I'm not showing 5.1. I'm going to let the market be I'm like, great. The way the market's framed is to my advantage. Like, let say I think that that option's worth 4.90 and I'm like, if I go and just smoke the",
+    "start_timestamp_seconds": 438.39,
+    "end_timestamp_seconds": 510.3,
+    "start_timestamp": "07:18",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=438",
+    "chunk_index": 6,
+    "word_count": 242,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "I'm going to let the market be I'm like, great. The way the market's framed is to my advantage. Like, let say I think that that option's worth 4.90 and I'm like, if I go and just smoke the bid, I'm probably going to get very little cuz anybody that's like posting a wide bid ask and then gets hit on their bid is just going to move they'll be like, oh, I guess I am showing the wrong bid here. I'm going to lower my bid. So, you can't smoke the bid. So, you're going to hang out like trying to sell everything that kind of comes in um above, but you know, maybe you would say like, maybe I won't um I would like to sell it at 5.10, but maybe I don't want to sell it for 5.10 unless the size meets a minimum threshold cuz I don't want to give up the information that I'm willing to sell it at 5.10 for a one lot. >> Right. >> Right? So, I don't want to give that information away either. So, I might be like, you know, my offer is 5.50 for anything small that comes in, but you need to But I would be willing to sell a lot of size at 5.10, which is exactly the opposite from the way people would think like, oh, you're willing to sell No, it's like I'll sell",
+    "start_timestamp_seconds": 499.5,
+    "end_timestamp_seconds": 565.2,
+    "start_timestamp": "08:19",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=499",
+    "chunk_index": 7,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "you need to But I would be willing to sell a lot of size at 5.10, which is exactly the opposite from the way people would think like, oh, you're willing to sell No, it's like I'll sell a ton of size at 5.10, but um I'll sell almost uh but I won't sell anything small at 5.10. >> Right. It's The gamesmanship is funny to me. It's really interesting especially cuz >> Even on the retail side, when you start sizing up a little bit, you see some like a it's tiny sliver of those dynamics. So, I can only imagine when you know, when you're trading like really large options positions, the amount of gamesmanship that's happening there is pretty interesting cuz then I also imagine there's got to be a little bit of you you kind of know the players to a degree who might be in that same space depending on the market is. >> Depends, yeah. >> Yeah. >> Yeah. I mean, at the end of the day, it's like it's it's these are other considerations you have to do when you're sort of running a larger book because like you're you're you know, like it's all about liquidity. And so like the question is like when you're running a large book, it's not like if I go and I sell a small amount at 510, well I've just probably just set the entire price of my position",
+    "start_timestamp_seconds": 557.9,
+    "end_timestamp_seconds": 632.0,
+    "start_timestamp": "09:17",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=557",
+    "chunk_index": 8,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "And so like the question is like when you're running a large book, it's not like if I go and I sell a small amount at 510, well I've just probably just set the entire price of my position at a low price, right? So it's like I don't want I don't you know, I don't want that to happen. So I I don't want to sell it at 510 unless I can launch them all, right? I mean >> Right. >> Yeah. So that you're just not going to you you you're totally different set of considerations that comes in like when you're you know, once you're past trading like ones and twos. >> [snorts] >> Oh. Enjoy the single lots while they're there, everybody. And speaking of enjoyment, enjoy diving into a little bit about some vol. So we're going to talk about a few things today. A lot of it has to do with pricing, valuing, and understanding implied vol, realized vol, and some of those dynamics. And again, a lot of the origin for this is just the recent market activity has caused a lot of things to shift and hopefully raises some interesting questions. So I'm going to give you guys a scenario and you just think or comment whatever what you would do. So there's two different markets that you're going to be presented with, market A, market B. Market A",
+    "start_timestamp_seconds": 621.0,
+    "end_timestamp_seconds": 707.6,
+    "start_timestamp": "10:21",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=621",
+    "chunk_index": 9,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "So I'm going to give you guys a scenario and you just think or comment whatever what you would do. So there's two different markets that you're going to be presented with, market A, market B. Market A has an implied vol of 15 and is forecast at 10. So that means it's positive five vol points, which is 125 variance points. You'll see the variance points thing in a minute why we care about that. Then market B is implied vol 40 and forecast at 50. So that has negative 10 vol and -900 variance points. So what we have is in market A that's generally lower vol and it looks rich. And then in B higher vol, but it's a little bit cheap. So if we just brainstorm through those By the way, there isn't inherently a right answer to this. It's not like this is right or that's right. This is more of a a value proposition. So Chris, when we just brainstorm those two markets writ large implied vol 15, implied vol 40, forecast 10 and 50 respectively. What just what do you think about those in general? >> Yeah, those questions like that always bring me back to um having a good um or having a complete way of net of how we measure. So for example, how do we compare 10 vol points of edge at 40 vol versus 5 points of edge at 10 vol?",
+    "start_timestamp_seconds": 690.0,
+    "end_timestamp_seconds": 797.1,
+    "start_timestamp": "11:30",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=690",
+    "chunk_index": 10,
+    "word_count": 242,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "um or having a complete way of net of how we measure. So for example, how do we compare 10 vol points of edge at 40 vol versus 5 points of edge at 10 vol? And um one thing So so like what are the considerations that go into that? Well, one is like what you already alluded to. It's that the P&L in an option uh in a in a in a hedged option option position. Again, we're assuming everything here is that we're not taking we're not taking any directional edge uh directional shots here, that we're just running a vol uh delta neutral book and we're trying to isolate the vol component. And in that world your P&L uh for a let's say if you're trading like a 30-day option or less most of your P&L is going to be driven by uh the cost of gamma and the gamma. The cost cost of gamma being the theta of course. So it's this we refer to that as the tug of war between gamma and theta. Two they're two sides of the same coin. So if an option that has a lot of gamma also has a lot of theta and vice versa. So if you have an option uh if your P&L due to your options position is driven by gamma, then most of your option P&L is going to be a function of squared returns.",
+    "start_timestamp_seconds": 783.4,
+    "end_timestamp_seconds": 866.8,
+    "start_timestamp": "13:03",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=783",
+    "chunk_index": 11,
+    "word_count": 240,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "of theta and vice versa. So if you have an option uh if your P&L due to your options position is driven by gamma, then most of your option P&L is going to be a function of squared returns. That's the variance component to this. So your your your gamma P&L uh is dependent upon not the move, but the move squared. Uh so if you have a 10 vol point premium [clears throat] versus a 5 vol point premium, regardless of the vol, there is more uh variance points of difference in the in the wider absolute value spread there. Just 10 points is more in terms of variance than 5 points is. And that that's true if even if the fact that you're let's say you're trading a 100 vol name and you're trading something at just a 10 vol point premium to a 100 vol name, as a percentage of the vol, it's only a 10% premium. But if we're trading a 10 vol name and it's a 15 IV and you think that the vol moves it uh will only move it 10, you're getting a 50% premium. But you're still just getting less variance points in the lower vol one. So like the absolute amount of vol is what matters. And I think that that that portion of it says like, hey, you should it's pretty important to measure your vol in terms of the absolute",
+    "start_timestamp_seconds": 851.0,
+    "end_timestamp_seconds": 943.0,
+    "start_timestamp": "14:11",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=851",
+    "chunk_index": 12,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "So like the absolute amount of vol is what matters. And I think that that that portion of it says like, hey, you should it's pretty important to measure your vol in terms of the absolute distance between the IV and the RV. Now, as I do for everything, how do I argue against myself on that? What's the other side of this discussion? And that's the fact that uh the gamma and theta of a position uh are at lower vols, gamma is larger and theta uh your gamma is going to be larger at lower vols. So if you hold your gamma to if you wanted to have a fixed amount of gamma in your position sizing, you're going to size the smaller position larger because it has more gamma in it. So that is what competes with it. So you might say, hey, there's more edge in the larger in the higher vol option. There's 10 points of premium rather than five, but you're going to trade the 10 vol option at a much larger size than you're going to be willing to trade the 100 vol option. And so the amount of edge there so what will happen is like that that your P&L will be your your your absolute P&L could be a lot larger in trading the lower vol name even though it is a a smaller vol point premium, which then argues back towards",
+    "start_timestamp_seconds": 929.6,
+    "end_timestamp_seconds": 1023.9,
+    "start_timestamp": "15:29",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=929",
+    "chunk_index": 13,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "happen is like that that your P&L will be your your your absolute P&L could be a lot larger in trading the lower vol name even though it is a a smaller vol point premium, which then argues back towards maybe the right way to do it is to just measure the percent premium between the two. And so a 50% premium is more interesting to look at than a 10% premium even if it's less vol points because I'm going to trade the smaller one in much bigger size. So the point there is like to be complete in your thinking about these things, it's it's it's that you probably need to be able to see it from both sides so that you you and then you your goal determines the right way for you to look at it. So if there's if there's only a fixed amount of size that you can trade period, then you should probably choose to go for like more absolute the more absolute edge trade. The or you could you could think of it that way. So anyway, that's my goes back to there's no perfectly clean answer to this thing, but it it prompts you to think about it in various ways. >> Definitely. I think it's exactly right. And there's a lot of things to take into consideration, right? So if we look at the the left plot, we can see that as vol expands this is",
+    "start_timestamp_seconds": 1010.2,
+    "end_timestamp_seconds": 1094.2,
+    "start_timestamp": "16:50",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1010",
+    "chunk_index": 14,
+    "word_count": 246,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "in various ways. >> Definitely. I think it's exactly right. And there's a lot of things to take into consideration, right? So if we look at the the left plot, we can see that as vol expands this is just looking at implied vol at the entry of the of the test here. And this is using about 500 optional names and some ETFs, looking at just liquid stuff in general from 07 to 26. It's a hopefully intuitive story, which is when we see lower vol, we tend to see lower deviation of what ends up happening as far as your VRP. And when we see vol super high, yeah, the the median VRP looks pretty attractive, but you have a much wider range of potential outcomes, and some of them can be excessively negative, which is exactly what you are talking about there with potentially being interested in targeting the smaller number, but something that's a little bit more stable that you might be able to scale a little bit more. When we're talking about looking at vol, there's a bunch of different ways to contextualize like how it looks relative to to different periods. So we can look at it with a historical lens. So that's things like implied volatility percentile, implied volatility rank. We're going to talk about both of those in just a second. Then we can look at things relative to a",
+    "start_timestamp_seconds": 1083.7,
+    "end_timestamp_seconds": 1164.5,
+    "start_timestamp": "18:03",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1083",
+    "chunk_index": 15,
+    "word_count": 238,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "historical lens. So that's things like implied volatility percentile, implied volatility rank. We're going to talk about both of those in just a second. Then we can look at things relative to a forward prediction, so forecasts. This is using IV less a HAR forecast, which you'll learn a little bit more about in a minute. We can look things from a cross-sectional lens. How does this look compared to other like things or dislike things if you're so inclined over some sort of duration? And then we can also look within itself across the surface. So we can look across terms, we can look across the smile, and then you can overlay stuff relative to your book. The the important thing here is when we think about deeming something to be expensive or cheap, it needs to be looked in context, and it's a broader context than pretty much any single one of these metrics alone. You can look at something that is a really cheap historical vol that has a really really huge skew for some reason that might be interesting to you. It's not really like a measure, which leads to a really common metric, which is implied volatility rank. I always throw these in whenever I talk about vol like this, more as like a PSA. The summary for this is implied volatility rank. It takes spot vol minus the low over a look back",
+    "start_timestamp_seconds": 1156.9,
+    "end_timestamp_seconds": 1240.4,
+    "start_timestamp": "19:16",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1156",
+    "chunk_index": 16,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "rank. I always throw these in whenever I talk about vol like this, more as like a PSA. The summary for this is implied volatility rank. It takes spot vol minus the low over a look back period, typically speaking a year, and it divides that by the high minus the low and then multiplies that by 100. So you can immediately see a potential issue here and the left graph is showing you this. This is a live example where on the 8th of April in 25 vol in spy hit 43.7 30-day vol. And then if we look at 31 March, vol at that point was 20.9. This was in 2026, so a year later. So what happens is when you get something like that 43 44 print, it literally skews the IV rank reading until it falls off, which is a year. So all the way now out in 31 March of 26, you're looking at that vol of 20.9 and if you're looking at IV rank, you're looking at something that looks really cheap. It's showing 31% relatively cheap compared to its one-year history. The problem again is that that's really skewed and if we look at something like implied volatility percentile, that's 89% super high. And implied volatility percentile is just taking account. It's the percent of past days with vol that's lower than today. So even that has its own issues to a degree, but",
+    "start_timestamp_seconds": 1230.01,
+    "end_timestamp_seconds": 1321.51,
+    "start_timestamp": "20:30",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1230",
+    "chunk_index": 17,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "implied volatility percentile, that's 89% super high. And implied volatility percentile is just taking account. It's the percent of past days with vol that's lower than today. So even that has its own issues to a degree, but it's way more reliable when it comes to just these longer look back periods, a little bit less skew prone. So just something to be aware of. There's no magic there. It's just again very frequently IV rank, pretty good. It's not going to be that different unless you have a big skew, which leads us though into a more interesting question and we talked a little bit about this before, which is vol spreads. And this is something that Chris is talked about a lot. And some of the utility between looking at the market in terms of volatility. There's utility in looking at volatility, obviously. But there's also a forgotten cousin variance that a lot of people don't use that actually can be really useful. So Chris, here there's an example on the left hand side in SPX. And it's showing you a 5.4 point vol gap at three different dates. But there's a massive difference in the variance between those. The variance gap goes from 101 to 663. Why is that? And why does that matter? >> Uh this is the against the again the variance gap is just because it matters because your",
+    "start_timestamp_seconds": 1305.11,
+    "end_timestamp_seconds": 1400.71,
+    "start_timestamp": "21:45",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1305",
+    "chunk_index": 18,
+    "word_count": 235,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "variance between those. The variance gap goes from 101 to 663. Why is that? And why does that matter? >> Uh this is the against the again the variance gap is just because it matters because your your your realized vol P and L is proportional to return squared. So it's the way you can think about it is like you're multiplying by variance because um uh the or the the the reason variance matters is because um a say a 2% move has a four has four times the impact of your P and L as a 1% move. >> Mhm. >> So that's why you care about uh the variance difference here. So that's that's like that's the majority of the concern is that that's um again that that that's really for your realized vol P and L. Um it will have uh if you're not trading something that has a tremendous amount of exposure to realized vol. Uh for example, if you trade a one year a one year straddle on S and P, it doesn't have a lot of gamma. So those even though the return squared is is what drives your P&L, the P&L I mean the you're not multiplying it by a very large factor because you don't have a lot of gamma. So there's not a large there's not a large Greek to multiply it against to uh raise too much concern there. And",
+    "start_timestamp_seconds": 1383.01,
+    "end_timestamp_seconds": 1482.61,
+    "start_timestamp": "23:03",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1383",
+    "chunk_index": 19,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "multiplying it by a very large factor because you don't have a lot of gamma. So there's not a large there's not a large Greek to multiply it against to uh raise too much concern there. And so the concern with a one a one-year straddle is that your uh your P&L is proportional mostly to Vega or implied vol changes. And implied vol changes are uh linear. Like it's linearly exposed to implied vol changes. So if the vol moves from uh 20 to 22, your P&L is only twice as large as if it moves from 20 to 21. So you don't have to worry about uh that component of it if you're trading uh longer-dated options. >> I love that. And so there's a there's an important relationship between just vol premium variance. And in a nutshell, it's useful to consider the soup of all of those versus again just honing in on any one single metric there. And you touched on this a little bit earlier. But if we think of like a a vol vol trader, right, that delta-neutral book like we were talking about before, and in this case we're looking at long the straddle, you could literally just flip it and be short the straddle. Doesn't really matter. It's just for a conversation here. But when we break down the actual performance of the long straddle, this is using in SPY,",
+    "start_timestamp_seconds": 1474.51,
+    "end_timestamp_seconds": 1566.11,
+    "start_timestamp": "24:34",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1474",
+    "chunk_index": 20,
+    "word_count": 238,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "it and be short the straddle. Doesn't really matter. It's just for a conversation here. But when we break down the actual performance of the long straddle, this is using in SPY, end of day marks, this is going 30 DTE, and this is from January of '07 to March of '26. And it's just hedging at entry using the mid and then subsequently from there to isolate the volatility factor. And you can see like we can decompose the results into where your move and where your capital is coming from, where your actual money's coming from. And you would said something earlier about gamma in the relationship and effective gamma. So what I'm curious about from your lens is how far out would you expect this to hold in time? And then when would you expect to see the mix of gamma versus the VRP versus the rest of the factors? Where does that start to change? >> Yeah, I mean I as a rule of thumb, I just kind of think about all options that are sort of like less than one month to go to be mostly about realized vol. As a matter of fact, for an option that is maybe not a month but say two weeks, I might not even think about vol at all and I'm just thinking in terms of straddle prices. So it's just what's what's the straddle price and and how",
+    "start_timestamp_seconds": 1551.11,
+    "end_timestamp_seconds": 1647.01,
+    "start_timestamp": "25:51",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1551",
+    "chunk_index": 21,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "maybe not a month but say two weeks, I might not even think about vol at all and I'm just thinking in terms of straddle prices. So it's just what's what's the straddle price and and how does that compare to how much this asset can move in two weeks uh rather than using uh vol? And that becomes more like the use of a straddle becomes more and more uh applicable the shorter in time you get to to the point where you know if you're like evaluating a one day option, vol is sort of meaningless at that point because um you and I are going to have very different implied vols based upon our calendar, like how how fast we think vol decays throughout the day. In other words, like I might think that a quarter of the day is over by the time we're 10 15 minutes into the day after the open. Um if I'm trading gold, I might think the quarter of the day's open is over before the markets even opened because London has been trading for for hours already, right? So like and and gold is a more uh international market. It's not a US-centric market. So to me um we could have different opinions about how much time is left in the day and obviously vol um what the implied vol of a model is depends on exactly how much time is left",
+    "start_timestamp_seconds": 1638.41,
+    "end_timestamp_seconds": 1720.81,
+    "start_timestamp": "27:18",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1638",
+    "chunk_index": 22,
+    "word_count": 242,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "US-centric market. So to me um we could have different opinions about how much time is left in the day and obviously vol um what the implied vol of a model is depends on exactly how much time is left in it. If we disagree on how much time is left until expiration, like vol time, then we're going to have different implied vols. But one thing you and I will not disagree about is what is the current price of the straddle in the marketplace. The implied vols, we could have different ones depending on our model, but there's no uh denying what the price of the straddle is in the market right now. So uh so at the short end, I think in terms of straddles and at some point, like I said, probably probably about a little bit past two weeks, I might start thinking more in terms of vols, but certainly past a month I'm thinking in terms of vols. Uh you know, it's it's and actually the the non-intuitive this um works the other way also. If you look at a one-year straddle price, oftentimes it's very hard to relate that back to you know, I tend to look think when you look at like one-year straddles, they all kind of look like they're expensive numbers. But the way you have to think about think about those is um these are the sum of little straddles",
+    "start_timestamp_seconds": 1709.41,
+    "end_timestamp_seconds": 1786.71,
+    "start_timestamp": "28:29",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1709",
+    "chunk_index": 23,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "you know, I tend to look think when you look at like one-year straddles, they all kind of look like they're expensive numbers. But the way you have to think about think about those is um these are the sum of little straddles that you can hedge every single day from now until expiration and that's where the that's literally where the price of that thing comes from and has a lot less to do with like how much do we think this asset is going to move in one year's time. Uh so um generally speaking um this is this this gamma thing is really a lot more concerned with one month and less. Um but uh I'm going to be paying a lot more attention to the implied vol uh past a month. Cuz that's what cuz the changes in vol are what's going to be pushing my P&L around. >> And so then talk a little bit about hedging frequency and what that does. We have a a video that goes through this pretty deep into detail. I'll link to that in the notes below. But it's worth mentioning as you're talking about these different time frames expectations, the relationship between what the price of a straddle is relative to the implied vol. And subsequently, when we think about hedging, there's a delicate balance between isolating the thing that we're trying to isolate and then the cost of hedging.",
+    "start_timestamp_seconds": 1776.81,
+    "end_timestamp_seconds": 1861.41,
+    "start_timestamp": "29:36",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1776",
+    "chunk_index": 24,
+    "word_count": 242,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "between what the price of a straddle is relative to the implied vol. And subsequently, when we think about hedging, there's a delicate balance between isolating the thing that we're trying to isolate and then the cost of hedging. So walk through how you think about some of the hedge schedules that are practical, right? Obviously theoretical would be instantaneous, but from a practical lens, what do you think traders should keep in mind when it comes to delta hedging and frequency? >> Yeah, so let we'll do a really simple example. Let's just say that um the true vol for the asset is 20%. It's going to move at a 20% vol. You sell the vol at uh 22 vol, okay? So you you what's your expected P&L on the trade? Um let's say it's a one month it's a one month trade and and we're going to assume let's just assume just for a second that there's no hedging costs at all. So if I hedge if I sell the vol at 22 and it ends up realizing 20, I expect to make two vol points on the on the trade. Let's just say the Vega of the option is uh 20 cents. So I expect to make 40 cents in expectancy over the one month if I delta hedge this trade because I expect to make two vol points um by selling 22 vol over 20 vol. Now,",
+    "start_timestamp_seconds": 1847.41,
+    "end_timestamp_seconds": 1935.71,
+    "start_timestamp": "30:47",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1847",
+    "chunk_index": 25,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "is uh 20 cents. So I expect to make 40 cents in expectancy over the one month if I delta hedge this trade because I expect to make two vol points um by selling 22 vol over 20 vol. Now, if I hedge every single day, I expect to make two vol points, but there's a bunch of error around the two vol points, right? Like I might uh the path of the stock could do something kind of crazy where it's like um it doesn't even have to be crazy. It's just like the path of the stock might mean that we expire very far away from my short strike, in which case I will not actually make two vol points. Or we might land right on the strike and I'll make more than two vol points on the trade. So only on average do I expect to make two vol points. So let's just say that the error around that is I expect to make two vol points give or take four vol points. So you know sometimes the thing realizes 26 vol and I lose four vol points. Sometimes the thing uh sorry um uh let's say that the asset moves at 20 vol give or take four vol points and I sold it at 22 vol. So sometimes the asset will have moved 24 vol and I will have lost two vol points.",
+    "start_timestamp_seconds": 1922.61,
+    "end_timestamp_seconds": 1998.21,
+    "start_timestamp": "32:02",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1922",
+    "chunk_index": 26,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "uh let's say that the asset moves at 20 vol give or take four vol points and I sold it at 22 vol. So sometimes the asset will have moved 24 vol and I will have lost two vol points. Sometimes that asset will have only moved 16 vol and I will have made six vol points. So you can think about it as just like this histogram of like outcomes based upon doing this. The more I hedge, the more I narrow that histogram, that range of possible outcomes. And the scaling rule for it is that it's proportional to the square uh the square root of the number of times I hedge. So if I hedge four times as much so so let's say I was hedging once a day and now I say you know what I'm going to hedge four times a day approximately every 90 minutes. So if I do that, if I go from hedging four times a day or one time a day to four times a day, now I have cut the variance [snorts] around that P&L from four vol points I've halved it now to only two vol points. So now uh my worst case scenario is that it ends up real I end up locking in uh 22 vol and sometimes I lock in uh 18 and sometimes I I lock in 18 vol. Remember like that randomness works both for and against me.",
+    "start_timestamp_seconds": 1988.21,
+    "end_timestamp_seconds": 2070.11,
+    "start_timestamp": "33:08",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=1988",
+    "chunk_index": 27,
+    "word_count": 244,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "is that it ends up real I end up locking in uh 22 vol and sometimes I lock in uh 18 and sometimes I I lock in 18 vol. Remember like that randomness works both for and against me. Like I'm not I'm probably not going to ever capture um six vol points of edge because I'm hedging so frequently now that I'm actually hedging very close to the true vol. Like if you could hedge infinitely, like continuously, then and I told you that the asset realized 20 vol, then you're going to capture 20 vol. So, the more you hedge, the closer and closer and closer you get to hedging to the uh that the the error around that 20 vol just keeps narrowing. Um so, the more you hedge, the less variance there is around the edge. The tradeoff is that in the real world there are hedging costs. So, you have direct costs to trading like like uh exchange fees and possibly brokerage fees. And then you have the implicit cost of uh um slippage. So, um there's a tradeoff there between narrowing the variance of your P&L. Notice you have not changed anything about the expectancy of your P&L. You still expect to make two vol points regardless of how often you hedge. It's just that you're narrowing the error around those two vol points. >> And if we take a look then",
+    "start_timestamp_seconds": 2057.51,
+    "end_timestamp_seconds": 2141.61,
+    "start_timestamp": "34:17",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2057",
+    "chunk_index": 28,
+    "word_count": 238,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "about the expectancy of your P&L. You still expect to make two vol points regardless of how often you hedge. It's just that you're narrowing the error around those two vol points. >> And if we take a look then and we zoom out a little bit, we understand how to isolate the thing that we're trying to trade and the impact of different cadences for that isolation. We're now met with a different problem set, which is the volatility surface is pretty dynamic. And a lot of times we might look at certain valuation metrics and say like, okay, the implied volatility percentile is high, but does that actually represent where you're trading? And that's what this is about. When we think about the different places that you can gain exposure via trading options, there's a bunch of different forces. You have term structure, so across time. You have the smile across different strikes, the combination thereof. So, when we're trying to value and determine if something is cheap, if something is expensive, it's kind of useful to develop some relative terms to look at things. So, Chris, when we look at specifically something like the volatility smile, so using out-of-the-money options, we're just looking at the the volatility prints, what do you look for there and what becomes interesting to you? Because we can have weird scenarios where let's say implied volatility percentile is really",
+    "start_timestamp_seconds": 2128.51,
+    "end_timestamp_seconds": 2232.22,
+    "start_timestamp": "35:28",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2128",
+    "chunk_index": 29,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "using out-of-the-money options, we're just looking at the the volatility prints, what do you look for there and what becomes interesting to you? Because we can have weird scenarios where let's say implied volatility percentile is really low in something, but skew is super high. And sometimes that's where cool ideas are. >> Yeah, so this is this is uh a good topic because uh it's the market tends to thwart you when you when you think that there's something really um easy to do. Like for example, implied vol might get very low like like you said in this example, like let's say implied vol gets very low and you say, you know what, this is a great time for me to buy protective puts. And then you like go to the marketplace and be like, well, the puts that I want to buy, they don't look like they're down that much compared to, you know, maybe the the VIX is 10 instead of 14 and you think to yourself, well, I'm going to get this big discount when I go to buy these puts and then you find out the puts are only down two vol points instead of four vol points. And what's happened there is the skew is actually expanded even though the vol has gotten lower. So, this is once again goes back to something I'm very repetitive about measuring how you measure things will tell you a different story.",
+    "start_timestamp_seconds": 2218.42,
+    "end_timestamp_seconds": 2305.02,
+    "start_timestamp": "36:58",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2218",
+    "chunk_index": 30,
+    "word_count": 245,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "happened there is the skew is actually expanded even though the vol has gotten lower. So, this is once again goes back to something I'm very repetitive about measuring how you measure things will tell you a different story. So, actually here in this chart, you have this concept of uh showing how how far apart the 25 delta put and the 25 delta call good 25 delta call vols are as vol increases. So, what you see here is if you look at it this way where you're looking at the absolute difference between the vols, and then you look at how the implied vols increase, you would uh you would uh infer interpret this as, hey, it looks like skew gets fatter as the vol goes up. But actually, if you measured this not in terms of absolute vol points, but as the percentage uh skew of the at-the-money vol, you would actually see that when you get to very high levels of vol, it actually appears that the skew starts to flatten, not steepen. So you would get the exact opposite conclusion if you measured this in uh relative difference and per percent difference as opposed to absolute difference. So uh how you choose to measure things is going to tell you a different story. And so I can offer one tip here on this, which is that if you are measuring skew, if you measure if you use deltas, so 25",
+    "start_timestamp_seconds": 2290.62,
+    "end_timestamp_seconds": 2387.02,
+    "start_timestamp": "38:10",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2290",
+    "chunk_index": 31,
+    "word_count": 245,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "how you choose to measure things is going to tell you a different story. And so I can offer one tip here on this, which is that if you are measuring skew, if you measure if you use deltas, so 25 delta call and 25 delta put, if you measure in deltas, um it's pretty self-consistent to look at percent skew differences. So uh you know, if the vol is 25% the 25 delta put and 20% for the at-the-money put, then we would say that there is a uh 20% skew, 25 over 20 uh 20% skew in those puts. So measure it in terms of percent. However, a lot of people will measure skew not by delta. They'll say, what's the difference in vols between my 90% put and my 110% call? They'll do it In other words, that's called moneyness. So if you do it by percent moneyness, then you actually should use the spread, the absolute value of the spread between the two. Um I'll kind of leave it to people who want to tinker with numbers to go see why you should uh stay consistent. And if you use moneyness to the absolute difference between the strikes, and if you use um delta, that you should use the percent difference, um but I can tell you that you probably should not mix and match the two measures. And if you mix and match the",
+    "start_timestamp_seconds": 2375.72,
+    "end_timestamp_seconds": 2460.42,
+    "start_timestamp": "39:35",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2375",
+    "chunk_index": 32,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "between the strikes, and if you use um delta, that you should use the percent difference, um but I can tell you that you probably should not mix and match the two measures. And if you mix and match the two measures, you are going to tell yourself different stories. Um if you keep your measurements consistent, uh you will tell yourself the same story and be and you'll actually have a good sense of like whether skew is actually expanding or contracting as the implied vol changes. >> Love that. It's awesome. It's a useful tool and it's also something you can chart out to, you know, Z scores, percentiles. You can find, you know, interesting deviations that pop up easily in scans. It's a big thing um that I I like to try to do with skew. And speaking of different ways of measuring things, the next few slides are a little bit uh just a little bit heavy, but uh we're not going to linger here too long. The the key takeaway before we go through literally any of this is that you can forecast the future in tons of different ways. The market does a pretty good job. Like that's the summary. You can literally skip the next 5 minutes and that's where we're going to land. But a little bit more detail around that is if we're to attempt different modalities of forecasting future",
+    "start_timestamp_seconds": 2450.92,
+    "end_timestamp_seconds": 2532.62,
+    "start_timestamp": "40:50",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2450",
+    "chunk_index": 33,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "Like that's the summary. You can literally skip the next 5 minutes and that's where we're going to land. But a little bit more detail around that is if we're to attempt different modalities of forecasting future variance and future volatility, we can use all different kinds of models. You'll see a bunch of them listed here. We go into a little bit more detail on the next slide just for those that want to know. And what you see at the bottom is we're measuring these against a Q-like loss. And it's actually specific to this kind of application with measurement. And lower is better. It's basically how much can we attribute to something. And what you'll notice is an important relationship right from the jump. Implied is pretty good. The second thing is things like close to close, which is actually really commonly used, loses a ton of fidelity in the front. So if we're looking at seven day sessions, so a week trading in general, it's just way out there on its own. But if we look at it over a long-term windows, again, it's still nowhere near as good as implied, but it kind of starts to fall in line with some of the other models that you might expect to be a little bit better, which you'll see why in a little bit. But if we take a quick look at what these",
+    "start_timestamp_seconds": 2516.62,
+    "end_timestamp_seconds": 2595.72,
+    "start_timestamp": "41:56",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2516",
+    "chunk_index": 34,
+    "word_count": 238,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "starts to fall in line with some of the other models that you might expect to be a little bit better, which you'll see why in a little bit. But if we take a quick look at what these different things are, I'm going to fly through these. These are really just for you to be able to grab a screenshot, pause the screen, look them up, go explore, see what you think. But some of the main ones that you'll see here, like a GARCH model, GARCH 11 is awesome. It does a lot of things really well. It's pretty solid. It's pretty simple. And you can bolt on different kinds of factors to GARCH, so you can make it exponential. You can make it handle jump diffusion, all this other kind of stuff to add complexity. But as I say all these different things, just going back here, remember, complexity doesn't materialize into some sort of like magically awesome forecast. So one of the most useful parts of models is not necessarily how accurate they are against like what happens, but using them to model and monitor trends. Super useful for that. So if we look at things that base a little bit more on stochastic vol, they integrate jumps a little more effectively. It gives you a few more choices to pick from here. And all I did was literally build a horse race. And I said out of these",
+    "start_timestamp_seconds": 2585.52,
+    "end_timestamp_seconds": 2662.52,
+    "start_timestamp": "43:05",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2585",
+    "chunk_index": 35,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "bit more on stochastic vol, they integrate jumps a little more effectively. It gives you a few more choices to pick from here. And all I did was literally build a horse race. And I said out of these different models, looking at SPY from 2010 to 2026, which of these forecasts better across those different windows, seven day, 21 day, 63 day? And what you'll notice is in general implied, yet again, pretty simple, what the market is showing you, it's pretty damn accurate. It's pretty good compared to the rest that you see here. There is one difference that starts to happen out at 63 days, where you'll see stochastic vol mean reversion does incrementally better, which there's a couple specific reasons for that. But the summary for all of this is forecasting volatility is useful. It's a good exercise and it's one of those things where most of the benefit that you're going to get is from the process of doing it and understanding how some of these scale with time, the relationships between different factors, tweaking models. But this is not a place to spend an insane amount of time looking for edge. You're probably not going to get it here, except Chris did mention before we started recording that he built his own H model without without trying. So there's that. You know, there's people like me that go to undergrad and grad to focus on stats and learn, you know,",
+    "start_timestamp_seconds": 2650.82,
+    "end_timestamp_seconds": 2743.02,
+    "start_timestamp": "44:10",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2650",
+    "chunk_index": 36,
+    "word_count": 246,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "started recording that he built his own H model without without trying. So there's that. You know, there's people like me that go to undergrad and grad to focus on stats and learn, you know, useless nerd And then there's Chris that just invents it on his own, which is sick. Love that for me. Um, you were telling an interesting story though about some of the intuition on how you arrive at those kind of things. That that might be useful just to touch on really quick, specifically with your H model and how you landed on building it and why. >> Yeah, so I I had created uh what I So this was about early It was like probably around 2014 around that time, so over a decade ago. And I used a a model that I built a model that was an attempt to forecast um what the actually what the implied what the fair implied vol should be for a one month option in It was in a commodity that I was trading. And the model that I created to do it um I didn't know that it was a H model. Um I I to So I actually only found out it was a H model about a year ago, less than a year ago actually. I was talking to somebody about something and they were describing something that they were doing, and I",
+    "start_timestamp_seconds": 2732.02,
+    "end_timestamp_seconds": 2818.72,
+    "start_timestamp": "45:32",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2732",
+    "chunk_index": 37,
+    "word_count": 239,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "Um I I to So I actually only found out it was a H model about a year ago, less than a year ago actually. I was talking to somebody about something and they were describing something that they were doing, and I said, oh, I actually did something really similar to that when I was trading this thing, and they said and they called that a har model. I was like, I don't know what that is. And uh they kind of described it. I said, oh, I kind of like made that without realizing that was even a thing. But you asked me like, how do you even happen upon stuff like that? Like how does he like I said the reason is is because you stare at this stuff so long trying to understand like options trading is like this this exercise in finding like a new way to get your ass kicked. Like that's just what the job is. So you find a new way to lose, and you find you're constantly finding like new ways that you're wrong. And so then every time that happens, you have to go and be like, okay, how do I understand this better, and how do I um get a better idea for what the market might be focusing on? Because inevitably every time you get beat up, it's comes down to the fact that the",
+    "start_timestamp_seconds": 2807.72,
+    "end_timestamp_seconds": 2886.32,
+    "start_timestamp": "46:47",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2807",
+    "chunk_index": 38,
+    "word_count": 237,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "and be like, okay, how do I understand this better, and how do I um get a better idea for what the market might be focusing on? Because inevitably every time you get beat up, it's comes down to the fact that the market you traded against the price that you thought was a dumb price, and you thought you're getting edges and trading against this dumb price, and then you turned out it turned out that the market was like very right and you were really wrong. And so for better or worse, you go back and you think to yourself like how did the market what was the market keying off on that made it be right and that I overlooked? And so this paranoid loop that you're in of messing with stuff is actually how you you just keep throwing [clears throat] things against the wall and kind of keep tinkering with things, and you know, like I made that har model thing. I used it for probably probably about 6 months. I tinkered with it. Was it really effective? I'm not really sure. Like there's enough noise in the entire experience that I'm like I not even sure it was like any better than what I was doing before that. And then I eventually just abandoned it. Um when I started to feel like I don't really you know I'm going to look at this from another angle.",
+    "start_timestamp_seconds": 2872.22,
+    "end_timestamp_seconds": 2949.62,
+    "start_timestamp": "47:52",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2872",
+    "chunk_index": 39,
+    "word_count": 242,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "what I was doing before that. And then I eventually just abandoned it. Um when I started to feel like I don't really you know I'm going to look at this from another angle. I don't really think there's any value in it like um or there's not enough incremental value in it. And so uh but it's really this practice of of throwing things all against the wall and never and at the end of the day like markets are pretty smart and they're pretty efficient and it's going to be really hard to find things that absolutely dominate. All right? It's like and if they do it's like it's certainly going to be fleeting. So I don't know that's how you end up with like happening upon things and then you know sometimes you like happen upon something that you're like I didn't even know there was a name for that but that's a thing I guess. Um that's how it happened but it's like the number it's like the graveyard of things that I've tried and like just abandoned is just enormous at this point. So it's it's uh um and because I'm not a you know I didn't study statistics like I didn't take any math after high school so I wasn't formally trained in any of these things. It was just kind of you know I was like my masters was in screwing up in the marketplace and then",
+    "start_timestamp_seconds": 2940.92,
+    "end_timestamp_seconds": 3016.52,
+    "start_timestamp": "49:00",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=2940",
+    "chunk_index": 40,
+    "word_count": 244,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "I didn't take any math after high school so I wasn't formally trained in any of these things. It was just kind of you know I was like my masters was in screwing up in the marketplace and then like doing trial and error from there um and then figuring and then you'd come upon these things. >> Yeah it's and you said something there that's worth echoing cuz I think pretty much anybody that's been trading long enough will resonate with it which is the the fact you know that the graveyard is is well populated of stuff that you try and then you slowly navigate to things that you know naturally fit a little bit better and I have one last thing to review before we wrap for today which is taking some of the stuff that we went through and just trying to give you a way to contextualize these into a decision-making process. The summary is volatility can be measured and looked at a lot of different ways. What's generally useful is just thinking about what you're trying to accomplish and which of those ways gives you a good view of what you're trying to accomplish, what you're trying to target. Not all of it is made equal, and that's a good thing. One of the the fun things about volatility is it's actually quite predictable to a degree. Everybody obviously knows that vol can kind of do whatever it wants periodically, and",
+    "start_timestamp_seconds": 3005.92,
+    "end_timestamp_seconds": 3088.82,
+    "start_timestamp": "50:05",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3005",
+    "chunk_index": 41,
+    "word_count": 247,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "that's a good thing. One of the the fun things about volatility is it's actually quite predictable to a degree. Everybody obviously knows that vol can kind of do whatever it wants periodically, and that's what makes it interesting. But as compared to some other factors in the market, there are some things that we tend to know about vol that can be quite useful. So the last thing I wanted to touch on, Chris, with you is when we're talking about like a like a vol trader, somebody that's just looking to implement some type of vol in their approach, what are some of the the lenses we use, tools that you tend to find useful and your platform actually has quite a few like just populated views to identify and isolate things that look kind of curious? >> Yeah, so the main the main things that I will tend to look at is uh its term structure, its the relationship of the implied vol to the realized vol, and then um and just where the implied vol is sitting in its own history. And what we'll do is we look at things as um I think about these things as like uh well and also skew. Um although skew doesn't play a huge role in like skew is skew doesn't play like a huge top-level role. It's like more it plays a larger role on things like if you",
+    "start_timestamp_seconds": 3080.12,
+    "end_timestamp_seconds": 3165.53,
+    "start_timestamp": "51:20",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3080",
+    "chunk_index": 42,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "well and also skew. Um although skew doesn't play a huge role in like skew is skew doesn't play like a huge top-level role. It's like more it plays a larger role on things like if you actually want to express a trade through uh a vertical spread um or you want to express a trade uh like if you want to if you want to if you care about like you want out of the money or you want um out of the money calls or out of the money puts, then I might look at skew, but just for focus on uh vol the first level, which is just at the money, um skew doesn't really play a a role in that conversation. But what we do there is we look at things as how is this thing priced compared to its own history and how is this thing priced relative to a cross section, meaning um compared to everything today in the market. So for example, right now in the marketplace, um implied vols are elevated because the market's been moving around, it's been under stress. Um so implied vols across the board are largely elevated. But even though implied vol is high everywhere, we can still make comparisons within that cross section of like, well, there's still stuff that looks relatively high and relatively low compared to each other. Uh and so you can take the various features, so",
+    "start_timestamp_seconds": 3155.53,
+    "end_timestamp_seconds": 3234.63,
+    "start_timestamp": "52:35",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3155",
+    "chunk_index": 43,
+    "word_count": 243,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "implied vol is high everywhere, we can still make comparisons within that cross section of like, well, there's still stuff that looks relatively high and relatively low compared to each other. Uh and so you can take the various features, so like IV RV, steepness, etc., and organize them into a model which tries to in uh uh create coherence out of all of them so that you can have a relative sense of what's high and low. And backing up from that, an overarching sort of uh uh belief that I have is that the more liquid a market is, the more efficiently priced it's going to be. And so if you believe that, then what you can do is say, well, why don't I take the intelligence that's baked into the very liquid markets? If I look at the features of those markets and I say that's what liquid markets think uh is the fair price for these features or these parameters. And then I say from there, how do these other names that I'm looking at price those very same parameters? And if they price them very differently, now I have an interesting question, which is that uh are those differences justified by the idiosyncratic uh features this um less liquid asset, which can totally be the case, you know, at the extreme case you could have an a relatively liquid asset that's involved in M&A. Well, it's it's like there's no",
+    "start_timestamp_seconds": 3220.03,
+    "end_timestamp_seconds": 3319.63,
+    "start_timestamp": "53:40",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3220",
+    "chunk_index": 44,
+    "word_count": 245,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "idiosyncratic uh features this um less liquid asset, which can totally be the case, you know, at the extreme case you could have an a relatively liquid asset that's involved in M&A. Well, it's it's like there's no reason that its features should look anything like the S&P or anything liquid. So that would be an example of something that's like, okay, it's different, but I know why it's different. Um >> Right. >> Or is it different just because the market for that thing isn't adjusted because it's relatively illiquid? Um is it the case that that thing has order flow in it that is very concentrated um it doesn't have a diverse marketplace of option users. The example to take an advant an example from the commodity markets um orange juice options like F F COJ, frozen frozen concentrate orange juice. There's one customer. There was like one giant giant customer in the orange juice options market. He was so large that he could dictate to the exchange what the hours of orange juice options should be. And all the market and all the market makers would have to like they like adjusted their hours because he told the exchange, this is what I want the hours to be, right? Cuz there's only one there's only one big customer, right? So you have something like that and uh granted like frozen concentrate it's an extremely illiquid example, but my point",
+    "start_timestamp_seconds": 3304.73,
+    "end_timestamp_seconds": 3401.53,
+    "start_timestamp": "55:04",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3304",
+    "chunk_index": 45,
+    "word_count": 242,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "what I want the hours to be, right? Cuz there's only one there's only one big customer, right? So you have something like that and uh granted like frozen concentrate it's an extremely illiquid example, but my point is you can have markets where there's only a very small number of non-diverse users of that market. They all doing the same thing in that market. And so you can look at that market like that and say, you know, the fair price for this parameter in a liquid market would be uh x, but in this market there's all this flow which causes it to be priced at Y. And it's only because there's a risk premium associated with that thing because I it's it's one way flow in that. But if I were to trade against that one way flow in that thing and maybe lay off that that parameter and something anything else that's even like loosely correlated to it, I might be able to have like a good um uh pairs trade or relative value trade on between these things. Um so if you start with what's liquid, decide what what would be abnormal and then you start to look in the marketplace for what's abnormal, that is to me a good place to start approaching a market if you're looking trying to look for an advantage. >> I think it's absolutely perfect. I think it's absolutely perfect.",
+    "start_timestamp_seconds": 3391.33,
+    "end_timestamp_seconds": 3479.93,
+    "start_timestamp": "56:31",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3391",
+    "chunk_index": 46,
+    "word_count": 241,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  },
+  {
+    "video_id": "hBxYgLyg-Ec",
+    "title": "The Art of Pricing Implied Volatility | The Options Trench",
+    "text": "marketplace for what's abnormal, that is to me a good place to start approaching a market if you're looking trying to look for an advantage. >> I think it's absolutely perfect. I think it's absolutely perfect. I think in general a big part of what we do as traders is look for stuff that looks different, looks weird, and a lot of times that's the starting point for finding ways to make some money. So if you guys have any questions on volatility, valuing vol, forecasting vol, measuring vol, all of the vol, you have anything that you want us to go over, let us know and then we have a future episode in the works that's actually going to go through volmageddon in a little bit of detail and walk through some of the the interesting curiosities that emerged from that and learning that you can't really forecast your way out of everything. We will see you guys on the next episode. Enjoy your weekends.",
+    "start_timestamp_seconds": 3465.83,
+    "end_timestamp_seconds": 3522.93,
+    "start_timestamp": "57:45",
+    "video_url": "https://www.youtube.com/watch?v=hBxYgLyg-Ec",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=hBxYgLyg-Ec&t=3465",
+    "chunk_index": 47,
+    "word_count": 166,
+    "upload_date": "20261129",
+    "published_at": "2026-11-29T18:00:03Z",
+    "duration": 3524,
+    "related_wiki_pages": [
+      "concepts/straddle"
+    ]
+  }
+]
