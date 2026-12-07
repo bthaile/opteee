@@ -1,0 +1,702 @@
+[
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "I >> What's up, Outliers? Here we go. I just sent you a pre-stream video. Well, that's really what I was listening to right before the stream, a little bit of Eminem. Get the Get the blood flowing. So today we're going to talk about risk and we're going to talk about edge. But the other thing that I'm actually really really really excited to see if this actually works is this new tool that I just built using quite literally AI. It's locally hosted and what it does is it tracks your participation in streams. So every time you chat at least once during a new stream, it'll log you. And then the other thing is that there's actually a quiz component to this. This is all built with AI literally from a random idea I had last night that the poll feature inside the the poll feature inside YouTube is lame. It doesn't do enough and this, I think, should be able to track your answers because they will all be A, B, C, or D just like this. And based on that, if we when we go through, there's going to be some questions and stuff when you throw in A, B, C, D, then it should track. We'll see. This is really built more importantly for when we get into a little bit more of the outlier trading basic school when we go through that massive deck as a group.",
+    "start_timestamp_seconds": 101.1,
+    "end_timestamp_seconds": 656.7,
+    "start_timestamp": "01:41",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=101",
+    "chunk_index": 0,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "We'll see. This is really built more importantly for when we get into a little bit more of the outlier trading basic school when we go through that massive deck as a group. This is what I'm building that for more importantly. But I thought that this is pretty neat, a very cool thing that I this I never would have done without AI. The amount of time it would have taken me to figure out how to do this in some sort of like usable way is just not worth the effort for me. But with AI, this was like 10 minutes max. Pretty sick. So another interesting live example of AI, how AI behaves and all the cool [ __ ] we could do with it. What is up everyone? So I see Lauren, I see Ben, I see Robert, I see IB free. Hopefully you're free. That's actually pretty sick to be nice and free. And we got ZX. Great to see you all. Okay. So let me give you a little bit of context on what what this is and the origin for what we're going to be talking about today. It didn't directly come from this conversation that I had on X, but it was a starting point. 1 second. Uh, uh, 1 second. Here. Here, here, here. So, there's this strange phenomenon I'm coming across on X where",
+    "start_timestamp_seconds": 643.8,
+    "end_timestamp_seconds": 754.7,
+    "start_timestamp": "10:43",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=643",
+    "chunk_index": 1,
+    "word_count": 234,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "from this conversation that I had on X, but it was a starting point. 1 second. Uh, uh, 1 second. Here. Here, here, here. So, there's this strange phenomenon I'm coming across on X where this is back to a post that we talked about. We literally used this as an example for AARs, but the funny thing is it's also an example for this. I essentially say, you guys already know what I said that this isn't how professional trading works. It's that same post that we went over yesterday, but this is this this is what I follow up with. Actual trading is your risk management system. Everything else is you trying to perform astrology when the field requires astronomy. So, this is a really common thing I started to come across as I looked at more and more comments here. So, what we need to talk about is the relationship between risk management and edge because the funny thing is is again like there's a few people that mention this, right? So, uh, where is it? This person, right? The edge in this strategy is control your losses. So, it's a common it's a common misconception, I would say, but the relationship is a little bit more dynamic than I think a lot of people fully acknowledge and one of the reasons why it's so dynamic, by the way, is because there's a lot of overlap. So, that's where",
+    "start_timestamp_seconds": 728.6,
+    "end_timestamp_seconds": 840.5,
+    "start_timestamp": "12:08",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=728",
+    "chunk_index": 2,
+    "word_count": 242,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "relationship is a little bit more dynamic than I think a lot of people fully acknowledge and one of the reasons why it's so dynamic, by the way, is because there's a lot of overlap. So, that's where that's where we dive into today. All right. So, first thing, we got the leaderboard so far. If your name's missing from this and you chatted in, please let me know cuz my my wife really likes streaks. I think streaks are cool. So I'm actually going to add like a like this will be like a streak counter, kind of neat. But yeah, if there's any any issues with it, let me know. But so far that looks looks about right. I think we're good. Okay. So today we need to answer an important question. The question that we are looking to tackle. So Cool Mandate says rule number one is don't lose money. And so here's the funny thing. My argument, that absolutely is not rule number one at all. Like that is not rule number one. I think it's a terrible rule number one. And we all know massive respect for Buffett. I understand exactly what he's talking about there. But that's not rule number one at all. And we'll actually learn exactly why that's not rule number one. So let's start with this game. We have a game here. And let's see.",
+    "start_timestamp_seconds": 826.5,
+    "end_timestamp_seconds": 914.3,
+    "start_timestamp": "13:46",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=826",
+    "chunk_index": 3,
+    "word_count": 234,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "about there. But that's not rule number one at all. And we'll actually learn exactly why that's not rule number one. So let's start with this game. We have a game here. And let's see. You guys should be able to throw in we'll see if it works. Um so I just want you to throw A, B, C, or D. In this case, if you throw D, it just means you're not paying attention at all. Just throw A, B, C into the chat based on your answer. So here's the question. Can a betting plan beat roulette? The poll. You have $1,000 and you're going to spin 200 times on red, no matter what. So you're going to go for red no matter what. Hold on one second. Sorry. Um JG, could you throw that in one more time? I realized I forgot I didn't click the button to open answers. I want to make sure that the actual thing works. One second. Okay, good. So it's not picking up that text, which is good. I I was hoping that wouldn't confuse it. So throw your answer in when you when you're ready. So, the which one of these does Oh, worked. It works. Guys, it works. That's crazy. Okay. Um [ __ ] JG got spam blocked. That's a bummer. Um there we go.",
+    "start_timestamp_seconds": 900.1,
+    "end_timestamp_seconds": 1003.5,
+    "start_timestamp": "15:00",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=900",
+    "chunk_index": 4,
+    "word_count": 227,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "you're ready. So, the which one of these does Oh, worked. It works. Guys, it works. That's crazy. Okay. Um [ __ ] JG got spam blocked. That's a bummer. Um there we go. Okay, so that worked. Lauren said B. That worked. I can't believe it. I can't believe it works. Now, the follow-on question JG, could you could you type B Well, maybe Lauren so that you don't get spammed. Um Lauren, can you type B again? I'm just curious if it will if it will double count you or not. And then Reese, we'll we'll give you the answers in a second. We're We're troubleshooting a little bit. This is This is the first debut of this. So, I'm learning how it works alongside you guys. But I want to see if it will double count answers. Okay, so JG throws B again. It's [ __ ] smart. It's [ __ ] smart. So, it's literally attaching it to your name. That's cool. Okay, so now we need one more test. Reese, when you're ready to answer, could you put your answer like in a sentence? So, instead of just putting whatever you think the answer is, could you put something like I think the answer is blank? I 'm curious if it could detect that. So, I'll let you see the list here. And Reese Yeah, okay, cool.",
+    "start_timestamp_seconds": 977.8,
+    "end_timestamp_seconds": 1084.1,
+    "start_timestamp": "16:17",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=977",
+    "chunk_index": 5,
+    "word_count": 232,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "whatever you think the answer is, could you put something like I think the answer is blank? I 'm curious if it could detect that. So, I'll let you see the list here. And Reese Yeah, okay, cool. So, we have your guess. [ __ ] I don't remember the correct Uh okay, so it doesn't catch that. That's the limitation. So then Reese, could you chat in one more time with just C and see if that works. We're looking for now just C. It works. Okay. So it needs to be just the letter. That's fantastic news. That is literally beautiful. I am I am really stoked with this thing. Okay. So most people, as we can see, did bet B or C. We have 33% for B. We have four percent or I'm sorry, 67% for C, which is really really common, by the way. That is generally speaking what most people, I think, would would guess. We will circle back to this in two slides. Let's see how you answer and what your answer looks like as we move along. So we continue. Okay. When we play roulette, it's that green zero, that green zero that [ __ ] everything. If that green zero didn't exist, if that green zero didn't exist and depending on the the betting rules and the payouts, it would be essentially an even money game.",
+    "start_timestamp_seconds": 1067.2,
+    "end_timestamp_seconds": 1186.9,
+    "start_timestamp": "17:47",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1067",
+    "chunk_index": 6,
+    "word_count": 234,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "that green zero that [ __ ] everything. If that green zero didn't exist, if that green zero didn't exist and depending on the the betting rules and the payouts, it would be essentially an even money game. But there's the green double zero. The reason why the green double zero matters so much is because it tilts the numbers just a bit for both green and or I'm sorry, for both black and red primarily. So what happens here is on a European wheel, which is 10, your expected result for $100 bet is to lose 270. That's your expected return over time. American that has two zeros, it's essentially double, right? So it's 526 or so. Those zeros matter a lot. Otherwise, betting red or betting another black, that would be an even even money flip. So then let's see how these do. If we look at the flat $10 bet versus the Martingale versus the 1% of bankroll. What do we think what do we think about these different paths and prospective paths? If we look at the flat $10 bet, you kind of just bounce around. You'll have some that win, generally drifts down a little bit because of that negative edge and not a whole lot to write home about. Martingale is really interesting because you get a decent number of people that actually would outperform to the upside. But if we look at the concentration",
+    "start_timestamp_seconds": 1168.9,
+    "end_timestamp_seconds": 1291.31,
+    "start_timestamp": "19:28",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1168",
+    "chunk_index": 7,
+    "word_count": 241,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "negative edge and not a whole lot to write home about. Martingale is really interesting because you get a decent number of people that actually would outperform to the upside. But if we look at the concentration and the total number of people that eventually go to zero because the thing to note, this looks really dense. This looks really dense. This is an illusion. The reason why this is an illusion is because you could see what density actually looks like. But what's happening here is besides the fact that there's so much stratification between them, tons of these people are going to [ __ ] zero. They are literally falling off and they're not part of the sample anymore. They're in the graveyard. So when we look at these visuals, what do we think? This is looking at 10,000 simulated players for each plan, 200 spins betting on The Martingale Uh, let's see. Uh, Mandate says the middle looks like leverage. Kind of. Yeah, that's a it's a completely fair way to look at it. JG says you'd make money only if you had access to infinite money in Martingale betting. That's exactly correct. So that's the problem with the Martingale system. And if we go back to the question, what did we say? You have $1,000. So what happens with a Martingale system? If you don't have enough to stay in the game, you lose. So what happens with the Martingale",
+    "start_timestamp_seconds": 1273.31,
+    "end_timestamp_seconds": 1384.81,
+    "start_timestamp": "21:13",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1273",
+    "chunk_index": 8,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "And if we go back to the question, what did we say? You have $1,000. So what happens with a Martingale system? If you don't have enough to stay in the game, you lose. So what happens with the Martingale group is over time this attrition gets worse and worse and worse. So let's see how we actually pan out. Martingale had the most winners, the most ruin, and the same 2.7%. 2.7%. That's what this bears out to right here. So when we look at after 200 spins where we landed, Martingale landed ahead as far as percent of players that um as far as percent of players that ended up leaving, busted out of the system. The total percentage of players that were ahead after 200 spins is also Martingale. So the correct answer for sure is B. B is what the best solution was that you had in that scenario. So if we take a peek at our leaderboard, we got JG and Lauren. Look at Lauren repping this set. Repping this set. So it opens uh an interesting betting discussion, right? About, well, is martingale actually better if you have over 50% chance of getting knocked out. And again, from a statistics perspective, 44% of the people are ahead after 200 spins. Now, the follow-on question. What if I were [snorts] to extend this game? What if this game went on longer? What do you guys think what would happen?",
+    "start_timestamp_seconds": 1368.21,
+    "end_timestamp_seconds": 1490.91,
+    "start_timestamp": "22:48",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1368",
+    "chunk_index": 9,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "perspective, 44% of the people are ahead after 200 spins. Now, the follow-on question. What if I were [snorts] to extend this game? What if this game went on longer? What do you guys think what would happen? It's like a bonus question. It's not in here. What would you guess if I extended the game out? There's an important trend. All would go to zero. That's exactly right. It would approximate to zero. Because what's happening with martingale as you're doubling up, more and more of those people are going to go to zero. The reason for that, again, is think of the martingale betting system. We're doubling after each. So the problem eventually is it's going to land on a number that doesn't agree with you. And this 51% would continue to expand and grow as we get more and more rolls. So when we look at sizing, the way that we size, it changed the dynamics of the payouts. It changed the dynamics of who won, how frequently, and um Sorry, I was just catching mandates. Mandate says EV would drop on A and B. That's exactly correct. EV would also Well, technically speaking, that's incorrect. EV would not EV wouldn't change, but yes, they would make less money. Their bank account would deteriorate to zero. That's exactly correct, 100%. Same page. But it's a good It's a good point.",
+    "start_timestamp_seconds": 1476.91,
+    "end_timestamp_seconds": 1588.41,
+    "start_timestamp": "24:36",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1476",
+    "chunk_index": 10,
+    "word_count": 233,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "incorrect. EV would not EV wouldn't change, but yes, they would make less money. Their bank account would deteriorate to zero. That's exactly correct, 100%. Same page. But it's a good It's a good point. That's That's the nature of a house edge, right? We would expect to see that. So the win rate trap is a little bit confusing because when we look at Martingales, the survivors almost doubled and 51% completely wiped out. So the wins are small, they're generally frequent, and the losses for that kind of system are rarer, but they're total. When it happens, it happens. You're done. Remember this kind of distribution because we are going to come back to this distribution in a little bit. So what you should take away from this though is if sizing can't fix the odds, which we just showed it kind of can't, what is it for? When we think about risk management, sizing is your primary risk management tool. There's a ton of other, you know, ancillary things you could do. You could look at correlations, baskets, all that kind of stuff. But at the core of things, it's sizing. And when we talk about allocations, how much size is going to different things, how much size is in each basket, how much size is each in each individual position and so on. It's all about sizing at that level. So now let's talk about the house.",
+    "start_timestamp_seconds": 1576.51,
+    "end_timestamp_seconds": 1672.41,
+    "start_timestamp": "26:16",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1576",
+    "chunk_index": 11,
+    "word_count": 241,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "about allocations, how much size is going to different things, how much size is in each basket, how much size is each in each individual position and so on. It's all about sizing at that level. So now let's talk about the house. So if we look at it from the house's lens, the casino, and we use the same game, so we're we're still looking at roulette where the casino is winning 19 out of 37 even money bets. So it's a 2.7 percent edge. And the growth per bet peaks when a bet is 2.7% of the casino's total bankroll, which obviously you wouldn't really know, but the point that we're making here is that it actually shrinks to zero at 5.4% and then it turns sharply negative below that. So the edge is the same point on this curve, right? So what you should think about here is what what does a casino do about a player who wants to bet really big, a really big share of its bankroll? Because one of the best ways you could attempt to bet and get out unscathed is very similar to Martingale. You bet really really big, you hope that you hit, and then you never play again. If we look at betting limits, there's a reason why they exist at casinos. If we let a large enough bet relative to the game, the house can lose.",
+    "start_timestamp_seconds": 1657.31,
+    "end_timestamp_seconds": 1769.91,
+    "start_timestamp": "27:37",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1657",
+    "chunk_index": 12,
+    "word_count": 238,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "you hope that you hit, and then you never play again. If we look at betting limits, there's a reason why they exist at casinos. If we let a large enough bet relative to the game, the house can lose. So this is looking at it from the house lens. So let's say that there's a 1% bet, the median is like 12%, never halves, it's pretty static. If we have a 5% bet, it's positive 8% but the bankroll halves 51% of the time and so on. This is exactly why places like casinos have different size and table limits because they know this. This is all just betting theory and concepts to try and help solidify the relationship between risk management, sizing, and edge. So you'll see it kind of come full circle in a little bit. We can skip this. Let's now say you have edge. So we went through an example where you were negative edge and we found in negative edge there was no amount of sizing or risk management that fixed it. Now we have the inverse. Let's say that you're playing a coin flipping game and it's a coin. You have a 55% probability of getting heads in your betting heads. So your expected per dollar is 10 cents. This is where you generally should land. So the question you should ask yourselves now is what share of your bankroll should you bet on a flip?",
+    "start_timestamp_seconds": 1747.81,
+    "end_timestamp_seconds": 1854.91,
+    "start_timestamp": "29:07",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1747",
+    "chunk_index": 13,
+    "word_count": 243,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "your betting heads. So your expected per dollar is 10 cents. This is where you generally should land. So the question you should ask yourselves now is what share of your bankroll should you bet on a flip? And just think about it. You don't have to throw anything in just yet. Let's see. This is exactly where we use Kelly. And I have a video that goes through Kelly Kelly sizing. There's a lot of really useful utility behind Kelly and bet sizing in general. So that one that I just shared is one that I did with Chris on the Options Trench. And then I think there's another one. No. I have to find it. Just give me a second here. Here we go. This one. That one as well. So looking across the path here, what do you see on the curve? There's Kelly fractions that's on the bottom. We can see where an even money bet starts. And we can see where Kelly gets a little bit excessive. So if we're at twice Kelly, 20% the growth is zero. So beyond that, you actually start to lose. Losses start to hurt more than the gains help. So remember, this is volatility drag. This is the fact that if we drop 20% we need 25% to get back. So it's showing you at the top of that curve where you want to land. Looking here,",
+    "start_timestamp_seconds": 1840.11,
+    "end_timestamp_seconds": 1975.31,
+    "start_timestamp": "30:40",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1840",
+    "chunk_index": 14,
+    "word_count": 238,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "help. So remember, this is volatility drag. This is the fact that if we drop 20% we need 25% to get back. So it's showing you at the top of that curve where you want to land. Looking here, you're making about 10 cents per if we're expecting to be about half a percent per bet. That's 10% of your bankroll. What this is doing is trying to optimize your growth rate. The thing to remember with Kelly is that it can be really uncomfortable to optimize your growth rate, which is why a lot of times in trading we do not use full Kelly. Most of the time we're using different kinds of fractional Kelly because of that exact fact. So let's see what it looks like. I'm looking at that same game that we just talked about. It's going to be a thousand flips. Same edge and we look at different bet sizing. The one thing that you should absolutely take away are the last two plots, two Kelly and three Kelly. So two Kelly is your betting 20% of your book. Three Kelly is your betting 30% of your book. What's happening here is that two times Kelly you'll have again a decent group of people that are lucky and they make a ton of money. And then you'll have a decent group of people, about 50% 49.6% that lose money from where they started if not go to zero.",
+    "start_timestamp_seconds": 1960.51,
+    "end_timestamp_seconds": 2057.51,
+    "start_timestamp": "32:40",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=1960",
+    "chunk_index": 15,
+    "word_count": 243,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "Kelly you'll have again a decent group of people that are lucky and they make a ton of money. And then you'll have a decent group of people, about 50% 49.6% that lose money from where they started if not go to zero. This is the point that too much size hurts you. So let's go back to this really quick. We're starting something with edge. This is a concrete example of why sizing is so important. But it's subordinate to edge. If this didn' have edge, there's no math, there's no Kelly sizing, there's nothing I could do to make it create edge. But if you have an edge, you can give it away. You can blow that edge up based on the details of that edge and subsequent sizing decisions. So there's an optimal path. The optimal path then can be broken into smaller, more detailed targets. So for example, if you go full Kelly, full Kelly, there's still even with edge, even with 55% probability of getting the heads and that 10 cent edge, even with that built-in edge, just like we saw with the casinos, if you bet too big or even if you bet at that size, 6% of people end up lower than where they started. That's path. So you can literally have an edge, bet the right size, and still end up lower. That's path. That's how markets behave. That is a an essential part of markets",
+    "start_timestamp_seconds": 2043.31,
+    "end_timestamp_seconds": 2151.51,
+    "start_timestamp": "34:03",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2043",
+    "chunk_index": 16,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "end up lower than where they started. That's path. So you can literally have an edge, bet the right size, and still end up lower. That's path. That's how markets behave. That is a an essential part of markets that makes it a little bit more of a level playing field because you can do the right [ __ ] and still lose money. So it makes it really difficult for everybody. If we take a look at half Kelly and quarter Kelly, you'll see quarter Kelly's 2 and 1/2, half Kelly's 5 %. And what you'll see is the total amount that end up lower than the start plummets, goes way lower. So this one's less than a %, this one's less than 1/2 a %, that are lower. But take a look at the compounding. The average compounding here is 8.9 times versus 43 versus 150. Welcome to your risk reward analysis. You get to make some choices. You get to say, am I comfortable potentially being in the 6 % down here for a shot at 150. Or if I want to cut that down significantly, but then I have to cut this down significantly three times. It's all a game of risk reward. Now, one thing to know is that this is why traders like me, people that do this a little bit more professionally, we have multiple systems so that you can bet things a little bit",
+    "start_timestamp_seconds": 2138.91,
+    "end_timestamp_seconds": 2229.11,
+    "start_timestamp": "35:38",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2138",
+    "chunk_index": 17,
+    "word_count": 242,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "Now, one thing to know is that this is why traders like me, people that do this a little bit more professionally, we have multiple systems so that you can bet things a little bit more aggressively if you want in pursuit of a slightly higher number, but still decrease your total risk of losing capital because if you do this for one strategy, let's say full Kelly, and you look at it at the portfolio level, what's the probability of being below the star at full Kelly properly bet sized for six strategies? It's much lower than this. You decrease that pretty significantly. Another thing to note with stuff like Kelly sizing is that it's a [ __ ] liar. It lies to you. The reason why it lies to you is because the average hides things, especially in left tail systems like this. A useful thing to keep in mind when looking at Kelly sizing, Kelly things, you can look at the average outcome. It's useful, but also consider the median. What I care a lot about actually is the relationship between the median and the average. Just the reason for that is let's say you look at three times Kelly sizing. If you look at three times Kelly sizing, you can look at outcomes that literally grow seven trillion times. It seems awesome, but the reality is you don't get there. This the average is here because it's so skewed by outliers",
+    "start_timestamp_seconds": 2215.52,
+    "end_timestamp_seconds": 2311.52,
+    "start_timestamp": "36:55",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2215",
+    "chunk_index": 18,
+    "word_count": 245,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "If you look at three times Kelly sizing, you can look at outcomes that literally grow seven trillion times. It seems awesome, but the reality is you don't get there. This the average is here because it's so skewed by outliers and you can't let that confuse you. So with stuff like Kelly sizing, and again, we go into this the video that I did with Chris and then that standalone video that's in there as well for your consumption, both of those go into this to make all this clear. The the takeaway for so far for any trader, open up your favorite AI tool and be like, hey, based on whatever trading strategy you have, hopefully with the strategy outline and ideally a trade log with some details, but give AI your strategy or the details of your strategy and be like, hey, based on this using a continuous Kelly bet sizing calculator, show me the optimal allocation of my bankroll and I want it broken into eighths so that because remember, you don't have to be quarter Kelly, half Kelly, right? There's there's a thing in between this. It's whatever you want it to be. So I like to normally go with eighths. It just gives you a little bit more fidelity before you get to full Kelly. That's one key takeaway that's actionable right now for all of you with whatever you trade, period. Easy. The other thing to keep in mind",
+    "start_timestamp_seconds": 2293.52,
+    "end_timestamp_seconds": 2385.32,
+    "start_timestamp": "38:13",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2293",
+    "chunk_index": 19,
+    "word_count": 246,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "It just gives you a little bit more fidelity before you get to full Kelly. That's one key takeaway that's actionable right now for all of you with whatever you trade, period. Easy. The other thing to keep in mind is that there's the path of the ride, right? So this is showing you what these can look like and you'll notice that even some of these high performing ones can have these pretty nasty draw downs that, you know, disappear into the abyss. That's something you also have to be aware of, which is adding size. There's a relationship with how much size you get as far as growth but relative draw down. So take a look here. So this is your growth per bet on this axis. This is a good general takeaway again that you could just add to your back pocket, something that's actionable right from the jump which is in most systems half Kelly, it'll maintain about 70 to 80% of full Kelly growth but it takes the 80% draw down that you might have to experience and it collapses it massively. It's a good general reference to consider. Okay, so now, now we have options. So we've gone from roulette, no edge bet sizing. We've then gone to coin flips, manufactured edge, bet sizing. Now we talk about an actual system. This is a video that I did from a few months ago.",
+    "start_timestamp_seconds": 2372.32,
+    "end_timestamp_seconds": 2474.52,
+    "start_timestamp": "39:32",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2372",
+    "chunk_index": 20,
+    "word_count": 239,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "So we've gone from roulette, no edge bet sizing. We've then gone to coin flips, manufactured edge, bet sizing. Now we talk about an actual system. This is a video that I did from a few months ago. And this is a this is a real strategy. It's not one that I ran, but this is tested on real data. And this was a a short put spread strategy. And the short put spread held to expiration from 07 to 26. I'm not going to go through all the details cuz it doesn't matter. The thing is it had 94% winners and an average of 4.5%. However, the performance of that literally doesn't matter. And it's because a tiny subset, a tiny subset erased the can erase an insane amount of your total gain in these kinds of systems. So this is my standard Eric warning about high win rate systems. Just be careful. Looking at the growth curve, looking at that specific system because again, remember with continuous Kelly, notice I emphasize continuous Kelly, not just standard Kelly. Standard Kelly is um binary. It's discrete outcomes, right? Either this or that. But with a lot of options things, let's say with this put spread, if we plot a put spread P&L like this, you can land in this continuum. So it's not binary. It's not either max profit or max loss. There's this zone in here that you have",
+    "start_timestamp_seconds": 2454.12,
+    "end_timestamp_seconds": 2571.42,
+    "start_timestamp": "40:54",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2454",
+    "chunk_index": 21,
+    "word_count": 240,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "this put spread, if we plot a put spread P&L like this, you can land in this continuum. So it's not binary. It's not either max profit or max loss. There's this zone in here that you have to account for. You can, again, for simplicity, when I used to do this by hand, you could easily just focus on these two, kind of fudge this number out a little bit, take the midpoint, and it's like kind of close. But there's just no reason not to do that properly anymore with AI. Like AI is is kind of on it, man. So highly recommend use AI to to help you with that stuff to get higher fidelity. But if you use like this continuous Kelly bet size and you can take the results of a test, of a trading strategy, of anything, and forecast out. Now, one other really important thing to keep in mind is this. Let's say that you look at this system and let's say that it only has you know, 114 trades. There's not that many trades. So what you can do to build out the performances after you run a test on something, back test, you get your P&L curve. Another thing to keep in mind that's useful just to get in the habit of is get a daily P&L curve, that kind of thing. But is you can then simulate future scenarios based on these different",
+    "start_timestamp_seconds": 2548.62,
+    "end_timestamp_seconds": 2641.22,
+    "start_timestamp": "42:28",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2548",
+    "chunk_index": 22,
+    "word_count": 243,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "curve. Another thing to keep in mind that's useful just to get in the habit of is get a daily P&L curve, that kind of thing. But is you can then simulate future scenarios based on these different sizing protocols. And you can say, well, what what could this look like in different alternate universe futures? And it gives you an idea. So again, for example, you could see like, oh [ __ ] if I bet at the size that I'm betting right now, yeah, I could make a decent amount of money, but there is a pretty [ __ ] good chance that I am going to blow this thing up. I don't want to do that anymore. Does that mean that your future could have been this? It could have. It absolutely could have, but it's a probabilistic assessment. Okay. Back we go. [snorts] This funny enough actually kind of got ahead of myself a little bit. The the issue with Kelly is that it only knows what it sees. So, for example, there are a lot of instances with that same strategy where let's say I only looked at 2015 to 2026. If I looked at that and it tells me and I use Kelly and I say like okay Kelly how much should I bet? Literally everything. Bet the farm. Bet your entire portfolio on this because of its performance.",
+    "start_timestamp_seconds": 2631.12,
+    "end_timestamp_seconds": 2710.32,
+    "start_timestamp": "43:51",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2631",
+    "chunk_index": 23,
+    "word_count": 235,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "I use Kelly and I say like okay Kelly how much should I bet? Literally everything. Bet the farm. Bet your entire portfolio on this because of its performance. Which is why one erring below full Kelly is just generally good but the second more important thing is you want to try to develop as much history as you can using you know data that you can get from different places, synthetic data from different simulations, Monte Carlo simulations are really useful. And if all that stuff sounds like [ __ ] gibberish that's okay. They're just new things that you can literally work on with AI and at the end of the the stream here I'm literally going to give you like a small game plan that you can action on with AI to work through this stuff into something that you can take a look at some of the [ __ ] that you're doing this weekend. Uh Ben says this is where a lot of people can understand the math but then see that and say that was just bad luck. Mm. Mhm. Well that's a funny thing is you'll see a lot of like really smart people do a lot of like really interesting things. That's something that you'll come across actually kind of kind of regularly in the in the trading space weird enough. So then this is just showing you what these different size protocols look like",
+    "start_timestamp_seconds": 2701.82,
+    "end_timestamp_seconds": 2792.12,
+    "start_timestamp": "45:01",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2701",
+    "chunk_index": 24,
+    "word_count": 243,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "interesting things. That's something that you'll come across actually kind of kind of regularly in the in the trading space weird enough. So then this is just showing you what these different size protocols look like at different windows over different periods of time. And it's just saying if you bet everything from 2015 you'd have absolutely killed it right? This is if you followed that suggestion at full Kelly. But if we go back and we run that we can see still that you don't blow up but you do go down to a $100. So you have a a pretty nasty a nasty drawdown. But you still can recover over time, but at one point here, again, you're you essentially blow up. You're at like 100 bucks. So that's why as much data as you can on the system that you have. And one other thing when it comes to testing things, this is something that we're going to spend actually a decent amount of time on, I think in February. For the for the pro communities, we're going to go a little bit deeper into testing again, like testing stuff, testing strategies and whatnot. But this is also why a useful thing that I've built that tends to help me is having like a regime classification. So then you can say like, okay, over 2015 to 2026, you know, what did we see? Like what kind of market regimes emerged there?",
+    "start_timestamp_seconds": 2776.82,
+    "end_timestamp_seconds": 2875.92,
+    "start_timestamp": "46:16",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2776",
+    "chunk_index": 25,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "I've built that tends to help me is having like a regime classification. So then you can say like, okay, over 2015 to 2026, you know, what did we see? Like what kind of market regimes emerged there? And you would note that you had one Flash Crash is a little heavy of a term, but fair. So you had one Flash Crash, you had one actual bear market that was just a bear market barely, and then that's kind of it. Right? So like if I were just brainstorming what this strategy has been through compared to longer term history, well, it's only seen a few conditions. So you immediately want that context. This just talks about the the losses clustering and stuff. That's for that specific strategy. We can skip that. And let's just say, you know, we started with the strategy with edge, right? Like we had edge, but let's say that we had no edge. Well, if you have no edge, you just kind of [ __ ] bleed out. That's it. And one of the one of the worst issues with no edge is you can have scenarios where you you literally make money for a bit, and then it starts to go away, and you kind of don't know why, how, or what's going on. So, the the curious thing is that roulette player from the first example, very frequently, they're right here, big dog.",
+    "start_timestamp_seconds": 2864.02,
+    "end_timestamp_seconds": 2955.52,
+    "start_timestamp": "47:44",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2864",
+    "chunk_index": 26,
+    "word_count": 241,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "and then it starts to go away, and you kind of don't know why, how, or what's going on. So, the the curious thing is that roulette player from the first example, very frequently, they're right here, big dog. This is exactly why if you watch some of my older videos and stuff, you'll hear me very, very strongly saying I hate vertical spreads for a lot of reasons. And again, for like reality, I trade vertical spreads not super frequently, but often. And there's utility in them. Like they're not inherently bad. But the reason why I say I hate them in content that I'm making for the community is to try and make a point because vertical spreads are one of the first things that a lot of traders touch. And for a lot of traders, it's kind of just hurting them because they don't have an edge. They're just trading something without edge in a risk-defined way and slowly watching their [ __ ] bank account evaporate. All right, let's look at this in a portfolio. This is actually using the OTAP. So, this is the a look at the strategies that I run inside the Outlier Trading Automated um portfolio. This is the the automated portfolio that we're reviewing as a pro community each week. And there's three main sleeves. There's TQs, the weekend effect, and an end of month sleeve. The end of month",
+    "start_timestamp_seconds": 2941.52,
+    "end_timestamp_seconds": 3026.42,
+    "start_timestamp": "49:01",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=2941",
+    "chunk_index": 27,
+    "word_count": 239,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "Automated um portfolio. This is the the automated portfolio that we're reviewing as a pro community each week. And there's three main sleeves. There's TQs, the weekend effect, and an end of month sleeve. The end of month sleeve has two strategies within it. This is one strategy, and this is just a covered triangle with some rules bolted around it. That's all. So, this is showing what this thing tends to do, right? So, the book, depending on, you know, what window we look at, this is looking from 22 to present. It averages about 31% with a 22% drawdown. If we look at the individual legs, what they do, you can have a reference for how those things behave with one another. This is where risk management comes in. The reason is we didn't arrive at the mix of strategies through randomness. It was through actual sizing analysis and through sizing decisions. If I did equal thirds, everything just equal that reset every single month, we can see that we give up a little bit of growth and we do improve our drawdown. If we look at being everything in one thing, everything in another thing, everything in another thing, where we sit on this continuum. The reason why we're here is because it's at the efficient frontier. I'm taking a bit more risk, considerable more risk depending on your risk tolerance, being at like 22% or so as far as the",
+    "start_timestamp_seconds": 3012.82,
+    "end_timestamp_seconds": 3112.12,
+    "start_timestamp": "50:12",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3012",
+    "chunk_index": 28,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "sit on this continuum. The reason why we're here is because it's at the efficient frontier. I'm taking a bit more risk, considerable more risk depending on your risk tolerance, being at like 22% or so as far as the worst drop. But as far as the progression on return, it's pretty significant. So for the strategy that we're tracking there, this is a worthwhile tradeoff. But one of the things that I can do as a trader with that specific portfolio that we reviewed together, it's a great example because we already have three legs that have edge and I can essentially move across this continuum based on what I give, how much and how often I rebalance. So this is an example where you can use risk and risk management to shape what your portfolio looks like both in terms of risk and reward. This is one of the reasons why the SPX sleeve isn't the full book. One, there's just always risk to that, right? Like [ __ ] changes, things go through bad path. Just cuz it did well from 22 to 26 doesn't mean it's going to do awesome forever going forward. It's just not realistic. The other thing is if you take a look at the share of the book going in. So, think of the allocation relative to the portfolio, you can see what it does to the whole portfolio and how that evolves",
+    "start_timestamp_seconds": 3097.32,
+    "end_timestamp_seconds": 3192.53,
+    "start_timestamp": "51:37",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3097",
+    "chunk_index": 29,
+    "word_count": 241,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "The other thing is if you take a look at the share of the book going in. So, think of the allocation relative to the portfolio, you can see what it does to the whole portfolio and how that evolves as we go through again just month over month. The reason why that matters is because based on your risk tolerance, you can either let things grow or you can cut them back to a rebalanced level. There's a lot of ways you can think about that, but what happens in general is you do see this line kind of doing this writ large, right? Which is saying that based on any one outcome in the in the course of a month, so you know, three to four trades, it can have a pretty big impact on the total book as this grows, right? So, it's another risk management decision based on allocation. How do I want to move money between things to hit the balance that I want? This is where things grew to. So, again, this is where we can choose to rebalance, not rebalance. For the scenario that I'm sharing with you guys here, this is just allowing the sleeves to compound. That's it. And the reason for that is you can make an argument that I'm going to let the things that do well continue to do well and consume more of the capital. It's entirely up to the trader.",
+    "start_timestamp_seconds": 3180.62,
+    "end_timestamp_seconds": 3281.63,
+    "start_timestamp": "53:00",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3180",
+    "chunk_index": 30,
+    "word_count": 244,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "That's it. And the reason for that is you can make an argument that I'm going to let the things that do well continue to do well and consume more of the capital. It's entirely up to the trader. So, you can either let something reset or you could choose to not let something reset. Everything that we looked at fits on this grid. We have a scenario where we have good and bad risk management, stuff that has no edge and edge. This is exactly why you need to fall you have fall in this box. It is not a choice. You cannot fall in negative edge and bad risk management, pretty clear. You cannot fall in negative edge with good risk management. This is again hammering that point that there is no amount of risk management that will fix no edge. If you have edge and you go too big, you can blow it up. You have to be in this box. It's the It's the only place. You have to be in this box for your strategies and then you have to be in the same quadrant for the portfolio level in terms of how you put stuff together. So risk management gives you where you're at on this continuum. That's all. But risk management doesn't fix anything. So let's talk about what you can do going forward. When we're thinking about risk",
+    "start_timestamp_seconds": 3269.63,
+    "end_timestamp_seconds": 3362.13,
+    "start_timestamp": "54:29",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3269",
+    "chunk_index": 31,
+    "word_count": 236,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "So risk management gives you where you're at on this continuum. That's all. But risk management doesn't fix anything. So let's talk about what you can do going forward. When we're thinking about risk management and edge, the first thing you have to do is look at your strategies and try to quantify their edges best you can. It's imperfect. It'll never be perfect. That's okay. It's just how it goes. You can use AI to help you. We want to look at this at the trade level, individual positions. We want to look at this at the strategy level and then we want to look at this at the portfolio level. You might have strategies that do really, really well or maybe do poorly that when they're folded into the portfolio, they actually help you. The end of month force flow sleeve is a great example of that. It is a stabilizing effect. It helps dampen the portfolio swings. That is exactly what you can play with based again on your return targets. And all you do is build a continuum. That's it. You can say, all right, if I size things at this configuration, what does it do? And then just run different permutations off of that. But remember, what I like to do is think of risk management at the portfolio level. There's a circuit breaker that gets applied there.",
+    "start_timestamp_seconds": 3349.53,
+    "end_timestamp_seconds": 3430.83,
+    "start_timestamp": "55:49",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3349",
+    "chunk_index": 32,
+    "word_count": 233,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "at this configuration, what does it do? And then just run different permutations off of that. But remember, what I like to do is think of risk management at the portfolio level. There's a circuit breaker that gets applied there. The purpose of the portfolio level circuit breaker is very specific. It's not supposed to be hit. So let's say for example that you set a portfolio level circuit breaker and you find yourself hitting it pretty frequently, trying to override it cuz you're hitting it too frequently, it means you didn't pick a good number. The whole point of a circuit breaker is to acknowledge the fact that if it gets hit, something is going on that you didn't forecast or understand that should happen or might happen and you probably need to make some adjustments to what you're doing pretty quick cuz something is happening that you're not aware of. But outside of that at the portfolio level, you then also work through your different allocations, how much money does each sleeve, each strategy get and then you kind of work down the chain from there, but it's not straight from top down. It's also like bottom up. You have to meet in the middle because you do have to look at the individual strategies and figure out what kind of sizing is literally required in order to even create some type of edge. So I would look at it from both of those",
+    "start_timestamp_seconds": 3414.03,
+    "end_timestamp_seconds": 3498.63,
+    "start_timestamp": "56:54",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3414",
+    "chunk_index": 33,
+    "word_count": 246,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  },
+  {
+    "video_id": "xR9s7LV4yYM",
+    "title": "Risk Management & Edge in Options Trading",
+    "text": "do have to look at the individual strategies and figure out what kind of sizing is literally required in order to even create some type of edge. So I would look at it from both of those lenses and then kind of work at the same time. At the strategy level, we already know Kelly is a really useful system. Most of the time, definitely don't want to go over Kelly, but most of the time falling within Kelly is a pretty safe place to land. And specifically at the trade level, this is where you literally execute what you define at the strategy and you shouldn't have that many surprises here. If you have surprises at the trade level, it means that you didn't do enough homework at the strategy level. That's all. So that gives you a literal walkthrough and a handful of tools that you can use straight from the jump in order to balance this idea of edge and risk management via sizing. Remember, edge comes first every single time. You cannot manufacture edge through risk management. Risk management is there. Keep it. So, it's all I got. Be an outlier. See you guys later.",
+    "start_timestamp_seconds": 3489.53,
+    "end_timestamp_seconds": 3563.63,
+    "start_timestamp": "58:09",
+    "video_url": "https://www.youtube.com/watch?v=xR9s7LV4yYM",
+    "video_url_with_timestamp": "https://www.youtube.com/watch?v=xR9s7LV4yYM&t=3489",
+    "chunk_index": 34,
+    "word_count": 199,
+    "upload_date": "20261205",
+    "published_at": "2026-12-05T13:05:15Z",
+    "duration": 3568,
+    "related_wiki_pages": [
+      "concepts/capital-preservation",
+      "strategies/fractional-kelly",
+      "strategies/portfolio-hedging"
+    ]
+  }
+]
