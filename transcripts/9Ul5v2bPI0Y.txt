@@ -1,0 +1,507 @@
+0.00s: What's up, Outliers? Today we're going
+1.64s: to talk about how to actually build an
+5.00s: edge selling options. There's a lot of
+8.68s: stuff out there about selling options:
+10.88s: how it's easier, you get paid for time,
+13.40s: you get paid even if you're
+14.84s: directionally wrong a little bit and.
+17.04s: There's nothing wrong with any of that
+19.60s: in a nutshell because there's elements
+21.72s: of truth, but the reality is selling
+25.40s: options by itself isn't inherently an
+30.64s: edge. There's a relationship between
+34.84s: buying and selling, and they look kind
+38.00s: of like flip inverses of one another.
+41.36s: When you sell options, most of your
+44.00s: trades typically win. You generally have
+47.28s: smaller average wins, and you tend to
+50.28s: have bigger tails. That's the part that
+53.16s: people, when they talk about selling
+54.52s: options, we don't like to bring that
+56.60s: part up. We like to talk about the
+58.32s: better win rate, we like to talk about
+60.04s: how how we made money even though we
+62.36s: were a little bit wrong, which is great,
+64.92s: but if you don't learn how to control
+66.84s: the tails, you're in for a bumpy ride.
+69.96s: That's one of the primary issues you
+72.60s: have to deal with when it comes to
+76.04s: selling options. So, we're going to work
+77.36s: through this in detail. How to actually
+79.76s: build an edge selling options, and then
+81.44s: some common issues.
+83.12s: So, why sell? Why even go that route if
+86.64s: you know you have to deal with these
+87.88s: nasty tails that can lead to pretty big
+90.20s: losses intermittently?
+92.52s: And it's because there are persistent
+96.00s: profit mechanisms that you can attack
+99.20s: via selling options
+101.76s: that you can't attack from buying. So,
+104.44s: you have to sell. It's the way to get
+106.16s: there.
+107.12s: This is showing you an example of what
+108.92s: we refer to as a variance risk premium.
+111.96s: The fact that implied volatility tends
+114.84s: to be high relative to realized, and
+117.84s: specifically in things like the indices,
+120.36s: that's very commonly because people are
+122.96s: buying options to hedge risk. They're
+125.44s: overpaying. It's kind of like that
+127.64s: insurance analogy you might have heard,
+129.84s: not perfect, but it's close enough,
+132.20s: where in this case people are buying
+134.60s: insurance on their positions, and
+136.20s: there's a slight premium tacked on to
+139.04s: that insurance because because of those
+141.04s: tails. Because sometimes it's not fun to
+144.48s: hold these.
+146.16s: Now, we do need to understand how these
+148.56s: things make money.
+150.56s: And there's this common thought where
+152.88s: it's like, I want to get paid for
+155.48s: holding something.
+157.68s: And it's not quite like that.
+159.88s: The reason is
+162.40s: theta is a risk premium, effectively,
+167.00s: loose interpolation there,
+169.88s: because you have gamma exposure.
+173.40s: So, if you're in the scenario that
+175.44s: you're collecting theta,
+177.60s: typically you're short gamma, which
+180.28s: means that can hurt sometimes.
+183.60s: Now, again, in general, theta will
+187.68s: outpace gamma. But sometimes when it
+191.68s: doesn't, it's really bumpy.
+195.16s: The important thing to take away here is
+197.60s: that selling options in collecting
+200.24s: theta, in and of itself, is not an edge.
+203.44s: Theta is not your edge. Theta is part of
+207.64s: the edge of selling options, but there
+210.52s: is a counterparty to theta, which is
+212.56s: gamma, and it's your compensation for
+215.88s: being short gamma, because sometimes
+218.52s: being short gamma can be a bumpy ride.
+222.04s: These are all different ways you can
+223.84s: think about selling options. Not going
+225.92s: into these, the note here is that
+228.20s: there's different ways to attack the
+229.80s: problem set, which you'll need to
+231.20s: understand in a little bit.
+233.36s: Let's talk about profit mechanisms. As
+235.36s: we've already noted,
+237.48s: being short theta isn't your edge.
+241.08s: So then, what is the edge? It's in here.
+244.60s: This is where we find our edge selling
+247.60s: options.
+249.32s: This is because if you just blindly sold
+253.08s: different kinds of options in the
+255.72s: indices for example, a lot of them lose
+258.44s: money. And this is just from a basket of
+260.16s: 396 credit spread configurations. So
+263.76s: specifically looking at credit spreads.
+266.40s: And the relationship changes on things
+270.92s: like what
+273.24s: is the underlying price, more
+275.44s: specifically market cap, how big is the
+277.56s: company that you're trading, are there
+279.04s: any relationships that we can target
+280.76s: there? And this is using at the money
+283.12s: straddles on the right hand side. What
+284.84s: you'll find that's kind of interesting
+287.28s: is on the right hand side, the straddle
+289.36s: is like pretty close to break even.
+292.16s: And you'll see though that it tends to
+294.52s: be a little bit more positive in the
+296.28s: indices, and it tends to be a little bit
+298.56s: more positive in large caps and mid
+300.40s: caps, and it tends to be a little bit
+302.20s: negative in small caps. What this means
+303.76s: is pricing around the money tends to be
+307.32s: quite fair. And that is one of the
+310.36s: takeaways of the video. If that didn't
+312.36s: immediately resonate, it should. What
+314.92s: this means is more often than not, being
+317.56s: a little bit out at the tails tends to
+320.00s: be a little bit more lucrative.
+322.40s: So what actually allows us then
+327.00s: to take a profit mechanism
+330.08s: and then to turn it into something you
+332.40s: can trade?
+333.56s: Well, let's start with an example. Here,
+336.48s: we're talking about that risk premium
+338.68s: that we started with earlier. And we can
+342.04s: clearly measure
+343.96s: that VIX outperformed realized vol on
+348.48s: 83%of SPX entries. What that means is
+353.04s: there very frequently is a risk premium.
+355.68s: And you can see that that exists to the
+359.28s: tune about 4.3 points.
+362.04s: So, we understand this concept of the
+364.68s: profit mechanism. What is it? It's VRP.
+367.00s: It's variance risk premium. It's people
+368.52s: buying insurance. That's something we
+370.52s: can attack by selling options. So, then
+372.96s: we need to understand what it looks
+375.16s: like. So, then we can try to target it.
+377.68s: So, for example,
+379.68s: in SPX, if you target this via
+383.36s: different kinds of short vol approaches,
+387.00s: selling premium,
+389.08s: you win most of the time. But sometimes
+392.60s: you experience a loss that's 6.7 times
+395.40s: the premium you received. That is a
+398.44s: little bit of a problem. We might need
+400.60s: to figure out how to address that,
+402.08s: especially depending on how frequently
+403.64s: those happens.
+405.04s: The next question is, is there a
+406.60s: relationship across different terms
+409.68s: where we can try to target risk premium?
+412.24s: And then finally,
+414.16s: how does liquidity impact us? Because
+417.76s: you'll see in some instances that
+419.52s: illiquidity actually erodes the entire
+422.24s: edge away from you.
+424.28s: Okay.
+425.68s: So, we're looking at an initial profit
+428.00s: mechanism here. We're starting with that
+429.56s: VRP that we talked about. You already
+431.64s: have some ideas on what this is. I have
+434.32s: another video that goes through VRP in
+436.36s: detail.
+437.68s: The key here is most of the time if
+440.96s: you're going to target VRP, it's better
+442.56s: to be out of the money, and you have to
+444.92s: prepare for that left tail. The left
+447.08s: tail isn't super common, but when it
+449.64s: comes, it causes problems. So, then that
+451.64s: might lead you to say, "Well, maybe I'll
+453.08s: just buy the wings." Well, it doesn't
+455.40s: happen that much. So, if you always buy
+458.24s: the wings so that you never have to deal
+461.08s: with this, you're giving up a lot of
+464.48s: profit potential because most of the
+466.40s: time it doesn't do that, but it's about
+468.00s: striking a balance within your book.
+470.12s: This is something we worked on in a
+471.44s: recent workshop together is striking a
+473.96s: balance like that. It really depends on
+476.36s: what you tend to target and what works
+479.36s: well for you.
+480.96s: Another profit mechanism
+483.12s: is the fact that earnings moves are
+485.44s: typically overpriced.
+487.88s: In general, 78%of earnings events are
+492.36s: expensive relative to the realized. The
+495.52s: problem is that a lot of times if you're
+498.20s: crossing the spread, you erode almost
+502.88s: everything that you collected. You have
+505.20s: to execute at the mid. So then the next
+507.48s: thing here is how do you create filters
+511.32s: for you to target things that are
+512.68s: lucrative that still
+515.48s: are
+517.12s: liquid enough for you to attack because
+520.28s: remember, overpriced doesn't immediately
+522.80s: mean edge. There's edge here, you could
+525.40s: see it,
+526.56s: but your ability to actually
+528.24s: operationally execute it gets more
+530.20s: challenging. This is a really
+533.20s: interesting profit mechanism earnings
+534.96s: specifically. If you guys are
+536.08s: interested, we could do a standalone
+537.68s: video on them because they're a very
+540.80s: very standalone profit mechanism.
+543.80s: There's a little bit of correlation, but
+545.32s: they kind of do their own thing. But
+547.20s: it's a numbers-based approach. So,
+550.44s: there's different stuff you could do
+551.92s: here. The the CliffNotes for this kind
+554.36s: of thing is sometimes buying the wings
+557.52s: does make sense, but more often than
+559.92s: not, I don't buy both sides. I tend to
+562.60s: target wherever I perceive more of the
+564.80s: risk for whatever reason.
+566.64s: And sometimes if I'm trading both both
+569.24s: wings, they're just much further out.
+572.32s: But again, remember,
+574.00s: if you're selling these options coming
+575.64s: into earnings, you're taking risk for
+577.16s: somebody else. So then if you're buying
+578.68s: back wings for yourself to cover your
+581.08s: risk, then you're going to give up some
+583.68s: of your edge. You have to have a good
+584.92s: selection system there.
+586.68s: Another is the weekend decay. It's the
+588.84s: fact that generally the weekends carry a
+592.40s: risk premium and it's because the
+594.88s: market's closed, more stuff can happen
+596.72s: there. And markets are less liquid.
+599.64s: Markets are becoming more and more
+601.68s: always on, but as of right now markets
+604.88s: still don't trade on the weekends and
+607.72s: futures don't turn on until Sunday. So
+611.04s: the the cool opportunity here is just
+613.96s: another pricing anomaly.
+616.00s: This is a risk premium though. You are
+619.20s: being compensated for taking a risk for
+621.20s: somebody else.
+622.60s: Again, this is to give you ideas on
+625.16s: specific profit mechanisms that are tied
+627.28s: to selling options. Remember, selling an
+629.84s: option by itself is not an edge. You
+632.76s: need a profit mechanism. Here's another
+635.36s: one. You can literally trade momentum
+637.76s: with options if you want to trade
+638.96s: directionally. Now, more often than not,
+641.48s: momentum is better suited for long
+643.52s: premium strategies to capture that
+645.40s: uncapped upside. But this is just to
+647.68s: show you a way that you could trade
+649.00s: short put spreads in something like SPX,
+653.44s: and you can easily capture a fair upside
+657.72s: drift, or you can target large cap, mid
+660.24s: cap, small cap names by the the top
+663.84s: third. You can just rank them and then
+666.48s: measure momentum by the trailing
+668.08s: 12-month returns less the most recent
+670.00s: month. That's just a common convention
+671.40s: for momentum. Those work well.
+673.96s: I'm just showing you that even stuff
+675.84s: that's directional that normally for
+677.64s: myself I'm broadly going to trade those
+680.60s: via long premium of some sort or just
+682.96s: long equity you can still use short
+685.60s: options there if it fits your portfolio.
+688.24s: But remember, you're accepting that
+691.12s: you're using a suboptimal expression for
+693.56s: that profit mechanism, and sometimes
+695.20s: that's okay. But you need to acknowledge
+697.08s: it's sub-optimal, not just pretending
+700.40s: it's the best because it's what works
+701.92s: for you. That's what leads to gaps in
+703.72s: our process.
+705.20s: So,
+706.36s: let's go through something a little bit
+708.36s: more in detail. This is looking at that
+710.12s: VRP thing.
+711.60s: We looked at this a couple times so far,
+713.92s: but we need to now think about how we
+717.40s: might make it better. So, we know that
+720.04s: VRP is there and we know that sometimes
+722.48s: it hurts. So, then are there specific
+725.00s: signals that we can use to help us
+729.96s: make this trade easier to hold.
+733.68s: So, the rule is easy. We're going to
+735.68s: sell out of the money index puts here
+738.32s: and it's not going to be the at the
+739.68s: money straddle.
+741.08s: And we need to be aware of the tail.
+744.68s: That's what we're doing here.
+746.60s: And what I'm saying with this kind of
+749.80s: strategy
+751.16s: is you can think about the credit you
+753.88s: receive as a little bit of a warning
+758.16s: signal. So, you can base things based on
+760.20s: how much credit you get or you can apply
+762.76s: a simple trend momentum to something.
+764.92s: So, in this case, it's using short put
+767.64s: spreads on this side and it's only
+771.20s: trading those if S&P is above the
+774.08s: 200-day moving average. And you can see
+775.84s: how big of a difference that makes on
+778.12s: the risk per trade. What I'm showing you
+780.52s: here is a way to try and capture a
+783.28s: little bit of that risk premium, a
+784.68s: little bit of put skew, but not directly
+787.84s: put yourself in front of the train
+790.56s: unless you really need to.
+793.24s: This is showing you different structures
+796.00s: that help you test this. This is step
+797.72s: three of the outlier strategy process. I
+799.44s: videos that go through this stuff in
+800.64s: detail. That's why we're going pretty
+802.12s: quick through this part.
+803.84s: And the the main thing is you can see
+806.80s: that the put spread and the short put,
+808.56s: they behave pretty similarly. And
+811.48s: getting, having a cheap wing, actually
+813.96s: can help you because of the crash risk
+816.92s: that can hurt these short puts again,
+818.72s: depending on when you're actually
+820.24s: implementing it. But the short straddle
+822.56s: tends to not do that great, and it's
+824.24s: because at the money vault tends to be
+825.80s: pretty fair, and you don't want to sell
+828.40s: the call side more often than not
+830.00s: because the market tends to go up.
+831.44s: Again, this is more of just a
+833.44s: standardized short option approach in
+835.52s: SPX.
+837.36s: Then this shows different management
+839.28s: approaches and what they do to the
+842.92s: strategy. This is just for context. The
+845.52s: cliff notes is more often than not just
+848.56s: let the thing go and it's because in the
+851.56s: case of using a put spread
+853.92s: you don't really benefit
+856.04s: from pulling in stuff early or having a
+858.68s: stop. It's already risk defined just let
+860.96s: the bet go.
+862.56s: All right, let's talk about some common
+863.52s: problems. The first one is high win rate
+865.72s: focus. The way we fix this is by
+868.16s: focusing on expected return.
+870.72s: The summary here is that you can have
+873.24s: high win rates and negative expected
+875.20s: value. That means you can win a lot and
+877.12s: still lose money.
+878.80s: We need to focus on expected value which
+880.88s: is shown to you here exactly how how to
+883.68s: calculate it. That's what you got to
+885.20s: focus on not a win rate.
+887.56s: Next thing.
+888.84s: If you just blindly sell premium, you're
+891.96s: not probably going to like the results
+893.80s: because you're going to experience some
+895.00s: tail events and you're not always being
+896.52s: compensated well.
+898.16s: Now another issue is only selling
+901.12s: premium when it's high. It's not quite
+903.08s: that simple but a very reasonable
+906.08s: starting point is focusing on when
+908.72s: premium is high. So you can use selling
+911.96s: implied volatility percentile when
+914.84s: things are in the elevated band. The
+917.92s: reason for doing that is you do get a
+921.20s: little more compensation for the risk
+923.00s: that you're taking, but the reason why
+925.20s: this isn't fully optimal is because a
+927.16s: lot of times some of the best periods to
+929.00s: sell vol is when it's low, but not
+931.72s: perpetually low. That's why you can go
+934.44s: down the rabbit hole of finding
+936.48s: something that works pretty well like
+938.00s: this and being happy with that or taking
+940.52s: it a step further and figuring out the
+942.56s: right periods to sell, not just a
+944.92s: blanket rule like this, but this is a
+946.52s: great starting point for consideration.
+950.16s: This is using
+952.16s: the top quintile and this generally is
+957.12s: easy to approach. You can build easy
+959.44s: scans to find stuff like this and this
+961.20s: is
+962.00s: just looking at if you did it just in
+964.52s: SPX, which is easy to track, it's not a
+966.96s: bad gig.
+968.32s: Next one, not respecting the tail. The
+971.44s: way we need to think about the tail is
+974.44s: it happens frequently. You can oversize
+977.76s: for tails because if you size everything
+979.96s: to be the tail size, you won't put
+981.68s: enough risk on. This is when you can use
+983.88s: something like a Kelly betting system,
+986.00s: but remember if something is infrequent
+988.56s: tails, a Kelly bet sizing is
+991.12s: automatically going to have you probably
+992.72s: a little too big. That's why normally we
+994.88s: would use quarter Kelly, half Kelly,
+996.88s: stuff like that. I've a video in the
+999.28s: channel you can just search for Kelly
+1002.32s: and you'll see it on the channel that
+1004.12s: goes through bet sizing and how to use
+1006.88s: Kelly criterion. The name here is you
+1009.96s: have to respect the tails, but
+1011.36s: understand their shape, how frequently
+1013.00s: they they happen because if you
+1014.84s: automatically always cap your your risk,
+1017.68s: you're probably overpaying.
+1020.04s: Next.
+1022.04s: Once we go through
+1024.36s: applying different fixes like I just
+1026.80s: showed you,
+1028.00s: we need to see how we perform.
+1031.16s: So in the first scenario that I showed
+1033.84s: you of only being in trend when selling,
+1037.56s: you can see helps you.
+1040.00s: It just helps you.
+1041.60s: You can see that adding a wing to your
+1043.88s: short put does help you. It takes the
+1048.60s: largest down size relative to the
+1050.24s: portfolio and it sucks it in a little
+1053.20s: bit. So, what I'm showing you is that
+1055.80s: after you apply these different kind of
+1057.52s: fixes, you want to measure things and
+1060.48s: see how it impacts you. Another common
+1062.64s: problem is not paying attention to
+1064.24s: costs, especially with complex order
+1066.52s: types, additional legs. They're harder
+1069.00s: to fill in general. You just have to pay
+1070.92s: attention to that. When you're a smaller
+1072.36s: account, it's not a huge deal. You're
+1074.32s: kind of okay if you stay in liquid
+1075.88s: stuff. As your account starts to scale,
+1078.64s: you care about this cost more and more.
+1082.12s: If you size your trades off of things
+1086.40s: that normally are pretty calm
+1089.28s: and you don't respect the tail like we
+1091.56s: talked about before, you're going to get
+1093.32s: punched in the face.
+1095.12s: The way that we want to try to size
+1097.40s: things is taking as much history as we
+1099.16s: can to understand what it can look like.
+1103.20s: So, for example, if you were back
+1105.32s: testing from 2015 to 2026 and that was
+1109.28s: going to be your benchmark, you can see
+1111.84s: how big of a difference sizing you would
+1114.76s: have relative than if '07 to '26 was in
+1119.24s: here.
+1120.36s: You want to try to understand what
+1122.92s: something can look like because Kelly
+1125.80s: here would put you at 0.99 repeating,
+1130.04s: but Kelly here, if you include '07 to
+1133.08s: '26, it's going to pull you back
+1136.04s: significantly. This is going to say put
+1137.76s: 100%of your portfolio here. This is
+1139.40s: going to say put 68%of your portfolio
+1141.32s: here. Huge difference. And it's based on
+1144.12s: those tails. When you're using something
+1146.24s: like Kelly criterion, which is great for
+1148.32s: sizing, it needs that data.
+1151.84s: Six,
+1153.16s: just defaulting to some habit or
+1156.08s: something that you heard.
+1158.20s: The note here is just measure. Sometimes
+1162.40s: these can help. Sometimes exiting early,
+1164.76s: having a stop, there are no blanket
+1166.52s: rules.
+1167.48s: In this specific strategy with the SPX
+1170.12s: put spread, it hurts you.
+1172.56s: The problem here is just taking one
+1174.96s: thing and blindly applying it to
+1176.88s: everything. Measure. That's all you
+1179.08s: should do to get to a better answer.
+1181.76s: If you do these, you can build stuff
+1185.36s: that actually works pretty well. This is
+1187.92s: using that put spread in the indices,
+1191.36s: and it's just showing you the changes
+1194.16s: based on that trend change alone.
+1196.56s: How much it improves just by that one
+1199.32s: thing. This isn't adding anything else.
+1202.04s: That one change takes your worst year
+1204.76s: 15%better, 15 percentage points better.
+1207.64s: It takes your compound annual growth
+1209.32s: rate almost up an entire percent doing
+1211.12s: something really, really simple.
+1213.96s: When you take your profit mechanism, you
+1216.68s: profile it, and then you build something
+1219.00s: that makes sense, you can have something
+1221.68s: that performs well. But remember,
+1223.64s: selling options by itself is not an
+1226.44s: edge. If you like this kind of stuff and
+1229.28s: you want to go further, check out
+1231.20s: Outlier Pro in the notes below. Be an
+1233.04s: outlier. See you guys later.
